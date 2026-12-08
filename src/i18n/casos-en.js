@@ -21,5 +21,6 @@ const lote1 = require('./casos-en-lote1.js');
 const lote2 = require('./casos-en-lote2.js');
 const lote3 = require('./casos-en-lote3.js');
 const lote4 = require('./casos-en-lote4.js');
+const lote5 = require('./casos-en-lote5.js');
 
-module.exports = { META, casos: [].concat(lote1, lote2, lote3, lote4) };
+module.exports = { META, casos: [].concat(lote1, lote2, lote3, lote4, lote5) };
