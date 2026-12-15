@@ -6,6 +6,8 @@
 ```
 docs/podcast/
 ├── README.md                    estrategia, formato, distribución, 360, comunidad, KPIs
+├── Adulto-Protector-Manual-de-Produccion-T01.pdf   manual para producir los episodios (94 págs.)
+├── herramientas/generar-manual.py                 regenera el PDF desde los .md (python3 generar-manual.py <repo> <salida.pdf>)
 ├── metadatos-serie.md           ficha del show: títulos, descripciones, categorías, keywords, arte
 ├── salvaguarda-y-produccion.md  reglas editoriales, ficha técnica de audio, flujo Focow
 ├── calendario.md                lanzamiento, cadencia, piezas por semana
