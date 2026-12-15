@@ -1,0 +1,894 @@
+{
+  "nombre": "Adulto Protector · Prevención de la violencia infantil",
+  "publicador": "SOS Infante",
+  "productora": "Focow",
+  "idioma": "es",
+  "temporada": {
+    "numero": 1,
+    "nombre": "El peligro no toca el timbre"
+  },
+  "web": "https://www.sosinfante.org/podcast/",
+  "episodios": [
+    {
+      "temporada": 1,
+      "episodio": 0,
+      "tipo": "trailer",
+      "archivo": "episodios/T01E00-trailer.md",
+      "titulo": "Tráiler · Adulto Protector: el podcast para proteger a los niños de tu entorno",
+      "titulo_youtube": "Adulto Protector | Podcast sobre prevención del abuso y la violencia infantil (Tráiler)",
+      "fecha": "2027-01-12",
+      "hora": "06:00 America/Guayaquil",
+      "duracion_objetivo": "1:45",
+      "descripcion": "El peligro no toca el timbre: en casi nueve de cada diez casos, quien agrede a un niño es de su familia o de su círculo. Adulto Protector es el podcast de SOS Infante que, cada martes y en doce minutos, te da una herramienta concreta para proteger a un niño de tu entorno. Datos reales de Ecuador, Venezuela y Miami; producido por Focow.",
+      "palabras_clave": [
+        "adulto protector",
+        "prevención del abuso infantil",
+        "podcast para padres",
+        "violencia infantil",
+        "protección de la niñez",
+        "SOS Infante"
+      ],
+      "hashtags": [
+        "#AdultoProtector",
+        "#SOSInfante",
+        "#ElPeligroNoTocaElTimbre",
+        "#PodcastEnEspañol"
+      ],
+      "capitulos": [],
+      "casos_fuente": [
+        "https://www.sosinfante.org/proyectos/adulto-protector/"
+      ],
+      "cta": [
+        "https://www.sosinfante.org/proyectos/adulto-protector/"
+      ],
+      "pregunta_comunidad": "¿Quién fue el adulto que te cuidó cuando eras niña o niño? Una palabra para describirlo.",
+      "utm": "utm_source={spotify|youtube|apple}&utm_medium=podcast&utm_campaign=t01&utm_content=e00",
+      "produccion": "Focow",
+      "publicador": "SOS Infante"
+    },
+    {
+      "temporada": 1,
+      "episodio": 1,
+      "tipo": "full",
+      "archivo": "episodios/T01E01-el-peligro-no-toca-el-timbre.md",
+      "titulo": "¿Quién abusa de los niños? El peligro no toca el timbre",
+      "titulo_youtube": "¿Quién abusa de los niños? El 85 % es de la familia o del círculo cercano | Adulto Protector #1",
+      "fecha": "2027-01-12",
+      "hora": "06:00 America/Guayaquil",
+      "duracion_objetivo": "12 min",
+      "descripcion": "Entre el 85 % y el 90 % de quienes agreden sexualmente a un niño en Ecuador son de su familia o de su círculo cercano, según la Fiscalía. Con una denuncia cada 90 minutos y apenas un 4,15 % de casos con sentencia, la protección no puede esperar al juez: depende del adulto que ya está cerca. Qué significa esto para tu casa y qué hacer desde hoy.",
+      "palabras_clave": [
+        "quién abusa de los niños",
+        "abuso sexual infantil Ecuador",
+        "agresor familiar",
+        "violencia intrafamiliar",
+        "denuncias Fiscalía Ecuador",
+        "impunidad abuso infantil",
+        "prevención del abuso sexual infantil",
+        "adulto protector"
+      ],
+      "hashtags": [
+        "#AdultoProtector",
+        "#ElPeligroNoTocaElTimbre",
+        "#PrevencionDelAbuso",
+        "#Ecuador",
+        "#SOSInfante"
+      ],
+      "capitulos": [
+        {
+          "t": "00:00",
+          "titulo": "El miedo equivocado"
+        },
+        {
+          "t": "00:45",
+          "titulo": "Aviso de contenido"
+        },
+        {
+          "t": "01:10",
+          "titulo": "¿Quién agrede a los niños?"
+        },
+        {
+          "t": "03:00",
+          "titulo": "Una denuncia cada 90 minutos"
+        },
+        {
+          "t": "05:00",
+          "titulo": "El 4,15 %: lo que no llega a juicio"
+        },
+        {
+          "t": "06:30",
+          "titulo": "Por qué casi nadie denuncia"
+        },
+        {
+          "t": "08:30",
+          "titulo": "Qué hacer: tres acuerdos para tu familia"
+        },
+        {
+          "t": "11:00",
+          "titulo": "La pregunta de la semana"
+        },
+        {
+          "t": "11:40",
+          "titulo": "Cierre"
+        }
+      ],
+      "casos_fuente": [
+        "https://www.sosinfante.org/casos-reales/ecuador-agresor-de-casa/",
+        "https://www.sosinfante.org/casos-reales/ecuador-denuncia-cada-90-minutos/",
+        "https://www.sosinfante.org/casos-reales/quienes-quedan-atras/"
+      ],
+      "cta": [
+        "https://www.sosinfante.org/proyectos/adulto-protector/"
+      ],
+      "pregunta_comunidad": "¿Qué frase te enseñaron de niña o niño sobre los «extraños»? ¿Y quién te habló de los conocidos?",
+      "utm": "utm_source={spotify|youtube|apple}&utm_medium=podcast&utm_campaign=t01&utm_content=e01",
+      "produccion": "Focow",
+      "publicador": "SOS Infante"
+    },
+    {
+      "temporada": 1,
+      "episodio": 2,
+      "tipo": "full",
+      "archivo": "episodios/T01E02-senales-edad-por-edad.md",
+      "titulo": "Señales de abuso infantil, edad por edad: de 0 a 17 años",
+      "titulo_youtube": "¿Cómo saber si un niño sufre abuso? Señales de alerta por edad (0-5, 6-11, 12-17) | Adulto Protector #2",
+      "fecha": "2027-01-12",
+      "hora": "06:00 America/Guayaquil",
+      "duracion_objetivo": "13 min",
+      "descripcion": "Lo que en un niño de cuatro años es una señal de alerta, en uno de doce puede ser normal. Repasamos qué mirar de 0 a 5, de 6 a 11 y de 12 a 17 años, las dos señales que vienen del adulto y no del niño, y cuatro cosas que puedes enseñar antes de que tu hijo sepa leer. Con datos de Cecodap.",
+      "palabras_clave": [
+        "señales de abuso infantil",
+        "señales de abuso sexual en niños",
+        "cómo saber si mi hijo fue abusado",
+        "cambios de conducta en niños",
+        "regresión infantil",
+        "enseñar partes del cuerpo a niños",
+        "secreto y sorpresa",
+        "prevención primera infancia"
+      ],
+      "hashtags": [
+        "#AdultoProtector",
+        "#SeñalesDeAlerta",
+        "#PrevencionDelAbuso",
+        "#CrianzaConsciente",
+        "#SOSInfante"
+      ],
+      "capitulos": [
+        {
+          "t": "00:00",
+          "titulo": "La señal es el cambio"
+        },
+        {
+          "t": "00:40",
+          "titulo": "Aviso de contenido"
+        },
+        {
+          "t": "01:00",
+          "titulo": "La regla de oro: ninguna señal prueba nada sola"
+        },
+        {
+          "t": "02:00",
+          "titulo": "De 0 a 5 años: el cuerpo habla antes que las palabras"
+        },
+        {
+          "t": "04:30",
+          "titulo": "De 6 a 11 años"
+        },
+        {
+          "t": "06:00",
+          "titulo": "De 12 a 17 años"
+        },
+        {
+          "t": "07:30",
+          "titulo": "Las dos señales que vienen del adulto"
+        },
+        {
+          "t": "08:30",
+          "titulo": "Cuatro cosas antes de los cinco"
+        },
+        {
+          "t": "11:00",
+          "titulo": "Qué hacer cuando ves el patrón"
+        },
+        {
+          "t": "12:10",
+          "titulo": "Pregunta de la semana y cierre"
+        }
+      ],
+      "casos_fuente": [
+        "https://www.sosinfante.org/casos-reales/senales-por-edad/",
+        "https://www.sosinfante.org/casos-reales/primera-infancia-cero-cinco/"
+      ],
+      "cta": [
+        "https://www.sosinfante.org/proyectos/adulto-protector/"
+      ],
+      "pregunta_comunidad": "¿Tu familia usaba apodos para las partes del cuerpo? ¿Cuál es la que más te cuesta decir por su nombre?",
+      "utm": "utm_source={spotify|youtube|apple}&utm_medium=podcast&utm_campaign=t01&utm_content=e02",
+      "produccion": "Focow",
+      "publicador": "SOS Infante"
+    },
+    {
+      "temporada": 1,
+      "episodio": 3,
+      "tipo": "full",
+      "archivo": "episodios/T01E03-las-primeras-24-horas.md",
+      "titulo": "Qué hacer si un niño te cuenta que lo abusaron: las primeras 24 horas",
+      "titulo_youtube": "Mi hijo me contó que lo tocaron: qué decir, qué NO decir y qué hacer en 24 horas | Adulto Protector #3",
+      "fecha": "2027-01-12",
+      "hora": "06:00 America/Guayaquil",
+      "duracion_objetivo": "13 min",
+      "descripcion": "Un niño que decide contar suele hacerlo una sola vez, en una frase corta y en el momento menos pensado. Lo que haga el primer adulto que escucha decide si vuelve a hablar, si el caso llega a juicio y cómo se recupera. Qué decir, qué evitar y qué hacer en las primeras horas, paso a paso.",
+      "palabras_clave": [
+        "qué hacer si un niño te cuenta que lo abusaron",
+        "revelación de abuso infantil",
+        "cómo reaccionar ante abuso sexual infantil",
+        "denunciar abuso infantil Ecuador",
+        "ruta de denuncia",
+        "testimonio infantil",
+        "no revictimizar"
+      ],
+      "hashtags": [
+        "#AdultoProtector",
+        "#TeCreo",
+        "#PrevencionDelAbuso",
+        "#RutaDeDenuncia",
+        "#SOSInfante"
+      ],
+      "capitulos": [
+        {
+          "t": "00:00",
+          "titulo": "Una frase en el auto"
+        },
+        {
+          "t": "00:40",
+          "titulo": "Aviso de contenido"
+        },
+        {
+          "t": "01:00",
+          "titulo": "Por qué la primera reacción decide todo"
+        },
+        {
+          "t": "02:30",
+          "titulo": "Lo que ayuda en los primeros minutos"
+        },
+        {
+          "t": "05:00",
+          "titulo": "Lo que daña aunque la intención sea buena"
+        },
+        {
+          "t": "07:30",
+          "titulo": "Lo que hay que hacer en las primeras horas"
+        },
+        {
+          "t": "09:30",
+          "titulo": "Las palabras que encubren"
+        },
+        {
+          "t": "11:00",
+          "titulo": "El adulto que escuchó también necesita apoyo"
+        },
+        {
+          "t": "11:50",
+          "titulo": "Pregunta de la semana y cierre"
+        }
+      ],
+      "casos_fuente": [
+        "https://www.sosinfante.org/casos-reales/primeras-24-horas/",
+        "https://www.sosinfante.org/casos-reales/lenguaje-que-encubre/"
+      ],
+      "cta": [
+        "https://www.sosinfante.org/proyectos/adulto-protector/"
+      ],
+      "pregunta_comunidad": "Si un niño te contara algo así mañana, ¿cuál sería tu primera reacción honesta? ¿Y cuál quieres que sea después de este episodio?",
+      "utm": "utm_source={spotify|youtube|apple}&utm_medium=podcast&utm_campaign=t01&utm_content=e03",
+      "produccion": "Focow",
+      "publicador": "SOS Infante"
+    },
+    {
+      "temporada": 1,
+      "episodio": 4,
+      "tipo": "full",
+      "archivo": "episodios/T01E04-a-mi-me-pegaron.md",
+      "titulo": "«A mí me pegaron y no salí tan mal»: castigo físico y crianza sin golpes",
+      "titulo_youtube": "¿Pegar educa? Qué hacer en lugar del golpe (crianza sin violencia) | Adulto Protector #4",
+      "fecha": "2027-01-19",
+      "hora": "06:00 America/Guayaquil",
+      "duracion_objetivo": "12 min",
+      "descripcion": "El 38 % de los niños de 1 a 14 años en América Latina y el Caribe recibe castigo físico, según UNICEF y la OPS (2026). Respondemos con calma la frase que cierra toda conversación sobre crianza, explicamos por qué el golpe funciona hoy y falla mañana, y damos cinco alternativas que sí ponen límites. Sin culpa y sin sermón.",
+      "palabras_clave": [
+        "castigo físico",
+        "crianza sin golpes",
+        "disciplina positiva",
+        "crianza respetuosa",
+        "pegar a los niños",
+        "alternativas al castigo",
+        "límites sin violencia",
+        "castigo corporal Ecuador",
+        "UNICEF castigo físico América Latina"
+      ],
+      "hashtags": [
+        "#AdultoProtector",
+        "#CrianzaSinViolencia",
+        "#CrianzaRespetuosa",
+        "#DisciplinaPositiva",
+        "#SOSInfante"
+      ],
+      "capitulos": [
+        {
+          "t": "00:00",
+          "titulo": "La frase"
+        },
+        {
+          "t": "00:40",
+          "titulo": "Aviso de contenido"
+        },
+        {
+          "t": "01:00",
+          "titulo": "Cuando el golpe es paisaje: el 38 %"
+        },
+        {
+          "t": "03:00",
+          "titulo": "Prohibido en la escuela, tolerado en casa"
+        },
+        {
+          "t": "04:30",
+          "titulo": "Por qué el golpe camufla otras violencias"
+        },
+        {
+          "t": "06:00",
+          "titulo": "Tres respuestas a «no salí tan mal»"
+        },
+        {
+          "t": "08:30",
+          "titulo": "Cinco alternativas al golpe"
+        },
+        {
+          "t": "10:30",
+          "titulo": "Niños con discapacidad: más castigo, menos voz"
+        },
+        {
+          "t": "11:20",
+          "titulo": "Pregunta de la semana y cierre"
+        }
+      ],
+      "casos_fuente": [
+        "https://www.sosinfante.org/casos-reales/a-mi-me-pegaron/",
+        "https://www.sosinfante.org/casos-reales/castigo-fisico-38/",
+        "https://www.sosinfante.org/casos-reales/ecuador-ley-escuela-casa/",
+        "https://www.sosinfante.org/casos-reales/discapacidad-y-castigo/"
+      ],
+      "cta": [
+        "https://www.sosinfante.org/proyectos/adulto-protector/"
+      ],
+      "pregunta_comunidad": "¿Qué te funciona a ti en el momento en que sientes que vas a explotar con tu hijo?",
+      "utm": "utm_source={spotify|youtube|apple}&utm_medium=podcast&utm_campaign=t01&utm_content=e04",
+      "produccion": "Focow",
+      "publicador": "SOS Infante"
+    },
+    {
+      "temporada": 1,
+      "episodio": 5,
+      "tipo": "full",
+      "archivo": "episodios/T01E05-el-peligro-en-el-bolsillo.md",
+      "titulo": "Grooming y sextorsión: qué son y qué hacer si le pasa a tu hijo",
+      "titulo_youtube": "Grooming y sextorsión: 3 frases que salvan a un adolescente (y lo que NO debes hacer) | Adulto Protector #5",
+      "fecha": "2027-01-26",
+      "hora": "06:00 America/Guayaquil",
+      "duracion_objetivo": "13 min",
+      "descripcion": "Las denuncias por grooming en Ecuador pasaron de 22 en 2014 a 124 en 2024, y UNICEF estima 20 millones de adolescentes afectados por explotación sexual en línea en un año. El primer contacto ya no ocurre en el parque: ocurre en un chat de videojuego. Cómo opera, qué hacer en la primera hora y las tres frases que un adulto tiene que decir.",
+      "palabras_clave": [
+        "grooming qué es",
+        "sextorsión qué hacer",
+        "acoso sexual en internet a menores",
+        "seguridad digital niños",
+        "control parental",
+        "chantaje con fotos íntimas adolescentes",
+        "explotación sexual en línea",
+        "ciberacoso",
+        "denunciar grooming Ecuador"
+      ],
+      "hashtags": [
+        "#AdultoProtector",
+        "#Grooming",
+        "#Sextorsion",
+        "#SeguridadDigital",
+        "#TodoPosi",
+        "#SOSInfante"
+      ],
+      "capitulos": [
+        {
+          "t": "00:00",
+          "titulo": "El chat del videojuego"
+        },
+        {
+          "t": "00:40",
+          "titulo": "Aviso de contenido"
+        },
+        {
+          "t": "01:00",
+          "titulo": "Qué es el grooming"
+        },
+        {
+          "t": "02:30",
+          "titulo": "De 22 a 124: el primer contacto se mudó"
+        },
+        {
+          "t": "04:00",
+          "titulo": "Veinte millones: uno de cada cinco"
+        },
+        {
+          "t": "05:00",
+          "titulo": "Ocho de cada diez son niñas (y por qué los varones callan)"
+        },
+        {
+          "t": "06:30",
+          "titulo": "Cómo opera la sextorsión"
+        },
+        {
+          "t": "08:00",
+          "titulo": "Qué hacer: cuatro pasos en la primera hora"
+        },
+        {
+          "t": "09:30",
+          "titulo": "El error más común de los padres"
+        },
+        {
+          "t": "10:30",
+          "titulo": "Las tres frases"
+        },
+        {
+          "t": "11:30",
+          "titulo": "Pregunta de la semana y cierre"
+        }
+      ],
+      "casos_fuente": [
+        "https://www.sosinfante.org/casos-reales/grooming-ecuador/",
+        "https://www.sosinfante.org/casos-reales/sextorsion-adolescentes/",
+        "https://www.sosinfante.org/casos-reales/veinte-millones/",
+        "https://www.sosinfante.org/casos-reales/oea-ninas-81/",
+        "https://www.sosinfante.org/casos-reales/venezuela-captacion-en-linea/"
+      ],
+      "cta": [
+        "https://www.sosinfante.org/proyectos/todo-posi/"
+      ],
+      "pregunta_comunidad": "¿Qué app o juego usa tu hijo donde un desconocido puede escribirle? ¿Lo revisaron juntos?",
+      "utm": "utm_source={spotify|youtube|apple}&utm_medium=podcast&utm_campaign=t01&utm_content=e05",
+      "produccion": "Focow",
+      "publicador": "SOS Infante"
+    },
+    {
+      "temporada": 1,
+      "episodio": 6,
+      "tipo": "full",
+      "archivo": "episodios/T01E06-cuatro-preguntas-en-recepcion.md",
+      "titulo": "¿Es seguro el colegio, el club o la iglesia de tu hijo? Cuatro preguntas que lo revelan todo",
+      "titulo_youtube": "Antes de dejar a tu hijo en un club, colegio o parroquia: 4 preguntas + la regla de 2 adultos | Adulto Protector #6",
+      "fecha": "2027-02-02",
+      "hora": "06:00 America/Guayaquil",
+      "duracion_objetivo": "12 min",
+      "descripcion": "No hace falta ser especialista para saber si un colegio, un club deportivo o una parroquia protegen a los niños: bastan cuatro preguntas hechas en recepción, y la reacción ya es parte de la respuesta. Más la regla de dos adultos, la medida más barata y eficaz que existe, y seis condiciones que puedes verificar en una tarde.",
+      "palabras_clave": [
+        "abuso en instituciones",
+        "protección infantil en colegios",
+        "salvaguarda infantil",
+        "regla de dos adultos",
+        "abuso en clubes deportivos",
+        "abuso en la iglesia prevención",
+        "protocolo de protección infantil",
+        "cómo elegir un club seguro para mi hijo",
+        "política de salvaguarda"
+      ],
+      "hashtags": [
+        "#AdultoProtector",
+        "#NuncaASolas",
+        "#Salvaguarda",
+        "#EscuelaSegura",
+        "#SOSInfante"
+      ],
+      "capitulos": [
+        {
+          "t": "00:00",
+          "titulo": "Dejas a tu hijo en la puerta"
+        },
+        {
+          "t": "00:40",
+          "titulo": "Aviso de contenido"
+        },
+        {
+          "t": "01:00",
+          "titulo": "Acceso, confianza y privacidad"
+        },
+        {
+          "t": "02:30",
+          "titulo": "Pregunta 1: antecedentes de todos los adultos"
+        },
+        {
+          "t": "03:30",
+          "titulo": "Pregunta 2: la regla escrita de dos adultos"
+        },
+        {
+          "t": "04:30",
+          "titulo": "Pregunta 3: a quién se avisa y en qué plazo"
+        },
+        {
+          "t": "05:30",
+          "titulo": "Pregunta 4: de quién depende quien recibe denuncias"
+        },
+        {
+          "t": "06:30",
+          "titulo": "Nunca a solas: dónde aplica la regla"
+        },
+        {
+          "t": "08:30",
+          "titulo": "La lista del club: seis condiciones sin costo"
+        },
+        {
+          "t": "10:30",
+          "titulo": "Si la institución se ofende"
+        },
+        {
+          "t": "11:10",
+          "titulo": "Pregunta de la semana y cierre"
+        }
+      ],
+      "casos_fuente": [
+        "https://www.sosinfante.org/casos-reales/cuatro-preguntas-institucion/",
+        "https://www.sosinfante.org/casos-reales/dos-adultos-siempre/",
+        "https://www.sosinfante.org/casos-reales/club-de-tu-hijo/",
+        "https://www.sosinfante.org/casos-reales/pedirle-a-tu-comunidad/"
+      ],
+      "cta": [
+        "https://www.sosinfante.org/aliados/"
+      ],
+      "pregunta_comunidad": "¿Te animaste a hacer una de las cuatro preguntas? ¿Qué te respondieron?",
+      "utm": "utm_source={spotify|youtube|apple}&utm_medium=podcast&utm_campaign=t01&utm_content=e06",
+      "produccion": "Focow",
+      "publicador": "SOS Infante"
+    },
+    {
+      "temporada": 1,
+      "episodio": 7,
+      "tipo": "full",
+      "archivo": "episodios/T01E07-los-que-se-van-y-los-que-se-quedan.md",
+      "titulo": "Niñez migrante: los riesgos de los que se van y de los que se quedan",
+      "titulo_youtube": "Migrar con niños: 7 cosas para preparar en una tarde (y los hijos que se quedan) | Adulto Protector #7",
+      "fecha": "2027-02-09",
+      "hora": "06:00 America/Guayaquil",
+      "duracion_objetivo": "13 min",
+      "descripcion": "Entre un cuarto y un tercio de la población migrante venezolana son niñas, niños y adolescentes, y dos de cada tres familias en ruta declaran riesgos de protección. Hablamos de quienes viajan, de quienes viajan solos y de quienes se quedan con la abuela cuando mamá y papá migran. Siete medidas que se preparan en una tarde.",
+      "palabras_clave": [
+        "niñez migrante",
+        "niños migrantes riesgos",
+        "migración venezolana niños",
+        "menores no acompañados",
+        "trata de personas niños",
+        "migrar con niños consejos",
+        "hijos de padres migrantes",
+        "familias transnacionales",
+        "diáspora venezolana Miami",
+        "abuelos cuidadores"
+      ],
+      "hashtags": [
+        "#AdultoProtector",
+        "#NiñezMigrante",
+        "#MigracionSegura",
+        "#LatinosEnMiami",
+        "#Venezuela",
+        "#SOSInfante"
+      ],
+      "capitulos": [
+        {
+          "t": "00:00",
+          "titulo": "Una mochila y una foto"
+        },
+        {
+          "t": "00:40",
+          "titulo": "Aviso de contenido"
+        },
+        {
+          "t": "01:00",
+          "titulo": "Un tercio son niños"
+        },
+        {
+          "t": "02:30",
+          "titulo": "Dos de cada tres familias en riesgo"
+        },
+        {
+          "t": "03:30",
+          "titulo": "Viajar solo lo multiplica todo"
+        },
+        {
+          "t": "05:00",
+          "titulo": "Una tarde antes de salir: siete medidas"
+        },
+        {
+          "t": "08:00",
+          "titulo": "Los que se quedan"
+        },
+        {
+          "t": "10:00",
+          "titulo": "Acuerdos para una familia transnacional"
+        },
+        {
+          "t": "11:00",
+          "titulo": "Miami, Quito, Valera: un mismo circuito"
+        },
+        {
+          "t": "11:40",
+          "titulo": "Pregunta de la semana y cierre"
+        }
+      ],
+      "casos_fuente": [
+        "https://www.sosinfante.org/casos-reales/ninez-en-movimiento/",
+        "https://www.sosinfante.org/casos-reales/viajar-no-acompanado/",
+        "https://www.sosinfante.org/casos-reales/familia-en-ruta/",
+        "https://www.sosinfante.org/casos-reales/quienes-quedan-atras/"
+      ],
+      "cta": [
+        "https://www.sosinfante.org/acopio/",
+        "https://www.sosinfante.org/sedes/miami/"
+      ],
+      "pregunta_comunidad": "Si migraste o alguien de tu familia migró, ¿quién se quedó cuidando a los niños? ¿Qué acuerdo les hubiera servido?",
+      "utm": "utm_source={spotify|youtube|apple}&utm_medium=podcast&utm_campaign=t01&utm_content=e07",
+      "produccion": "Focow",
+      "publicador": "SOS Infante"
+    },
+    {
+      "temporada": 1,
+      "episodio": 8,
+      "tipo": "full",
+      "archivo": "episodios/T01E08-la-primera-causa.md",
+      "titulo": "Cómo preguntarle a tu hijo si está pensando en hacerse daño: salud mental de 10 a 14 años",
+      "titulo_youtube": "Salud mental adolescente: cómo preguntar, qué hacer y qué protege | Adulto Protector #8",
+      "fecha": "2027-02-16",
+      "hora": "06:00 America/Guayaquil",
+      "duracion_objetivo": "13 min",
+      "descripcion": "Entre los 10 y los 14 años, el suicidio es la primera causa de muerte en Ecuador según el INEC, y la edad del punto crítico es más temprana de lo que casi todos creen. Preguntar no induce: alivia. Cómo hacer la pregunta, qué hacer con la respuesta y los cuatro factores que protegen, ninguno de los cuales exige un hospital.",
+      "palabras_clave": [
+        "prevención del suicidio adolescente",
+        "salud mental adolescente",
+        "cómo hablar de suicidio con mi hijo",
+        "señales de riesgo suicida en niños",
+        "depresión infantil",
+        "factores protectores",
+        "salud mental Ecuador",
+        "protocolo escolar salud mental"
+      ],
+      "hashtags": [
+        "#AdultoProtector",
+        "#SaludMentalAdolescente",
+        "#HablemosDeSaludMental",
+        "#PedirAyudaEsValiente",
+        "#SOSInfante"
+      ],
+      "capitulos": [
+        {
+          "t": "00:00",
+          "titulo": "«No me pasa nada»"
+        },
+        {
+          "t": "00:30",
+          "titulo": "Aviso de contenido y líneas de ayuda"
+        },
+        {
+          "t": "01:10",
+          "titulo": "La primera causa, no la segunda"
+        },
+        {
+          "t": "03:00",
+          "titulo": "Por qué tan temprano"
+        },
+        {
+          "t": "04:00",
+          "titulo": "Preguntar no induce"
+        },
+        {
+          "t": "05:30",
+          "titulo": "Cómo preguntar"
+        },
+        {
+          "t": "06:30",
+          "titulo": "Qué hacer con la respuesta"
+        },
+        {
+          "t": "08:00",
+          "titulo": "Qué no hacer"
+        },
+        {
+          "t": "09:00",
+          "titulo": "Lo que sí protege"
+        },
+        {
+          "t": "10:30",
+          "titulo": "El protocolo que nadie leyó"
+        },
+        {
+          "t": "11:30",
+          "titulo": "El adulto también necesita apoyo · cierre"
+        }
+      ],
+      "casos_fuente": [
+        "https://www.sosinfante.org/casos-reales/primera-causa-10-14/",
+        "https://www.sosinfante.org/casos-reales/preguntar-no-induce/",
+        "https://www.sosinfante.org/casos-reales/factores-protectores/",
+        "https://www.sosinfante.org/casos-reales/protocolo-escolar-suicidio/",
+        "https://www.sosinfante.org/casos-reales/curva-que-sube/"
+      ],
+      "cta": [
+        "https://www.sosinfante.org/proyectos/shungo-corazon/"
+      ],
+      "pregunta_comunidad": "¿Quién fue la persona con la que podías hablar de verdad cuando tenías 12 años?",
+      "utm": "utm_source={spotify|youtube|apple}&utm_medium=podcast&utm_campaign=t01&utm_content=e08",
+      "produccion": "Focow",
+      "publicador": "SOS Infante"
+    },
+    {
+      "temporada": 1,
+      "episodio": 9,
+      "tipo": "full",
+      "archivo": "episodios/T01E09-cuatro-partos-al-dia.md",
+      "titulo": "Embarazo infantil en Ecuador: 1.388 niñas madres y por qué no es «embarazo adolescente»",
+      "titulo_youtube": "1.388 niñas de 10 a 14 años fueron madres en Ecuador en 2025: lo que ese dato significa | Adulto Protector #9",
+      "fecha": "2027-02-23",
+      "hora": "06:00 America/Guayaquil",
+      "duracion_objetivo": "12 min",
+      "descripcion": "En 2025 hubo 1.388 nacimientos de madres de 10 a 14 años en Ecuador, según el INEC: casi cuatro partos al día. Es la tasa más baja desde 2006 y sigue siendo una emergencia, porque cada uno es la prueba de un delito. Por qué el lenguaje importa, por qué la Amazonía triplica la media y qué puede hacer un adulto.",
+      "palabras_clave": [
+        "embarazo infantil Ecuador",
+        "niñas madres",
+        "embarazo en niñas de 10 a 14 años",
+        "violación infantil",
+        "INEC nacidos vivos 2025",
+        "embarazo adolescente Ecuador",
+        "Amazonía Morona Santiago",
+        "política embarazo adolescente 2026-2035"
+      ],
+      "hashtags": [
+        "#AdultoProtector",
+        "#NiñasNoMadres",
+        "#EmbarazoInfantil",
+        "#Ecuador",
+        "#SOSInfante"
+      ],
+      "capitulos": [
+        {
+          "t": "00:00",
+          "titulo": "Cuatro al día"
+        },
+        {
+          "t": "00:40",
+          "titulo": "Aviso de contenido"
+        },
+        {
+          "t": "01:00",
+          "titulo": "1.388: lo que mide el INEC"
+        },
+        {
+          "t": "02:30",
+          "titulo": "Mejoró, y sigue siendo emergencia"
+        },
+        {
+          "t": "03:30",
+          "titulo": "No es embarazo adolescente: es violación"
+        },
+        {
+          "t": "05:00",
+          "titulo": "Nacidos vivos no son embarazos"
+        },
+        {
+          "t": "06:00",
+          "titulo": "El mapa del riesgo: la Amazonía"
+        },
+        {
+          "t": "08:00",
+          "titulo": "La meta 2035 que ya se cumplió (y la pregunta pendiente)"
+        },
+        {
+          "t": "09:30",
+          "titulo": "Qué puede hacer un adulto"
+        },
+        {
+          "t": "11:00",
+          "titulo": "Pregunta de la semana y cierre"
+        }
+      ],
+      "casos_fuente": [
+        "https://www.sosinfante.org/casos-reales/ecuador-1388-ninas-madres/",
+        "https://www.sosinfante.org/casos-reales/ecuador-amazonia-tasa/",
+        "https://www.sosinfante.org/casos-reales/meta-2035/",
+        "https://www.sosinfante.org/casos-reales/lenguaje-que-encubre/"
+      ],
+      "cta": [
+        "https://www.sosinfante.org/proyectos/embarazo-infantil/"
+      ],
+      "pregunta_comunidad": "¿Qué expresión has escuchado en tu entorno que esconde lo que realmente pasó? Ayúdanos a hacer la lista.",
+      "utm": "utm_source={spotify|youtube|apple}&utm_medium=podcast&utm_campaign=t01&utm_content=e09",
+      "produccion": "Focow",
+      "publicador": "SOS Infante"
+    },
+    {
+      "temporada": 1,
+      "episodio": 10,
+      "tipo": "full",
+      "archivo": "episodios/T01E10-el-adulto-que-mira.md",
+      "titulo": "Qué es un adulto protector y cómo convertirte en uno (cierre de temporada)",
+      "titulo_youtube": "Cómo ayudar a prevenir el abuso infantil sin ser experto: hazte adulto protector | Adulto Protector #10",
+      "fecha": "2027-03-02",
+      "hora": "06:00 America/Guayaquil",
+      "duracion_objetivo": "12 min",
+      "descripcion": "En casi todos los casos de esta temporada había un adulto cerca que no supo qué estaba viendo. Eso se entrena en seis sesiones. Cerramos con el método Adulto Protector, cómo ayudar sin ser experto, qué paga una donación de 40 dólares y cinco reglas para compartir un caso sin hacer daño.",
+      "palabras_clave": [
+        "qué es un adulto protector",
+        "cómo ayudar a niños víctimas de violencia",
+        "voluntariado protección infantil",
+        "voluntariado Quito",
+        "voluntariado Miami",
+        "donar a fundación de niños",
+        "cómo prevenir el abuso infantil",
+        "SOS Infante",
+        "formación para padres y docentes"
+      ],
+      "hashtags": [
+        "#AdultoProtector",
+        "#YoSoyAdultoProtector",
+        "#Voluntariado",
+        "#SOSInfante",
+        "#ElPeligroNoTocaElTimbre"
+      ],
+      "capitulos": [
+        {
+          "t": "00:00",
+          "titulo": "El denominador común"
+        },
+        {
+          "t": "00:40",
+          "titulo": "Lo que aprendimos en diez episodios"
+        },
+        {
+          "t": "02:30",
+          "titulo": "El método: seis sesiones"
+        },
+        {
+          "t": "04:30",
+          "titulo": "Los noventa segundos que importan"
+        },
+        {
+          "t": "05:30",
+          "titulo": "No necesitas ser experto"
+        },
+        {
+          "t": "07:00",
+          "titulo": "Cuarenta dólares, veinte al mes"
+        },
+        {
+          "t": "08:30",
+          "titulo": "Compartir sin dañar: cinco reglas"
+        },
+        {
+          "t": "10:00",
+          "titulo": "Tu siguiente paso"
+        },
+        {
+          "t": "11:00",
+          "titulo": "Gracias, y lo que viene en la temporada 2"
+        }
+      ],
+      "casos_fuente": [
+        "https://www.sosinfante.org/casos-reales/adulto-protector-que-es/",
+        "https://www.sosinfante.org/casos-reales/sin-experiencia-previa/",
+        "https://www.sosinfante.org/casos-reales/cuarenta-dolares/",
+        "https://www.sosinfante.org/casos-reales/donante-mensual/",
+        "https://www.sosinfante.org/casos-reales/hablarlo-sin-romper/"
+      ],
+      "cta": [
+        "https://www.sosinfante.org/proyectos/adulto-protector/",
+        "https://www.sosinfante.org/voluntariado/",
+        "https://www.sosinfante.org/dona/"
+      ],
+      "pregunta_comunidad": "¿Qué tema quieres que tratemos en la temporada 2?",
+      "utm": "utm_source={spotify|youtube|apple}&utm_medium=podcast&utm_campaign=t01&utm_content=e10",
+      "produccion": "Focow",
+      "publicador": "SOS Infante"
+    }
+  ]
+}

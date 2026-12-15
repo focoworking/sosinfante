@@ -1,0 +1,383 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "PodcastSeries",
+      "@id": "https://www.sosinfante.org/podcast/#serie",
+      "name": "Adulto Protector · Prevención de la violencia infantil",
+      "url": "https://www.sosinfante.org/podcast/",
+      "inLanguage": "es",
+      "description": "Podcast de SOS Infante sobre prevención de la violencia física, psicológica y sexual contra la niñez: señales de alerta, qué hacer ante una revelación, grooming, crianza sin golpes, salud mental, niñez migrante y embarazo infantil. Producido por Focow.",
+      "publisher": {
+        "@type": "NGO",
+        "@id": "https://www.sosinfante.org/#org",
+        "name": "SOS Infante",
+        "url": "https://www.sosinfante.org"
+      },
+      "productionCompany": {
+        "@type": "Organization",
+        "name": "Focow"
+      },
+      "author": {
+        "@id": "https://www.sosinfante.org/#org"
+      },
+      "sameAs": [
+        "[URL del show en Spotify]",
+        "[URL de la lista en YouTube]",
+        "[URL del show en Apple Podcasts]"
+      ],
+      "webFeed": "[URL del RSS de Spotify for Creators]",
+      "keywords": "adulto protector, prevención del abuso infantil, violencia infantil, crianza sin violencia, grooming, sextorsión, salud mental adolescente, Ecuador, Venezuela, Miami"
+    },
+    {
+      "@type": "CreativeWorkSeason",
+      "@id": "https://www.sosinfante.org/podcast/#t01",
+      "name": "Temporada 1: El peligro no toca el timbre",
+      "seasonNumber": 1,
+      "numberOfEpisodes": 11,
+      "partOfSeries": {
+        "@id": "https://www.sosinfante.org/podcast/#serie"
+      },
+      "productionCompany": {
+        "@type": "Organization",
+        "name": "Focow"
+      }
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Tráiler · Adulto Protector: el podcast para proteger a los niños de tu entorno",
+      "episodeNumber": 0,
+      "datePublished": "2027-01-12",
+      "description": "El peligro no toca el timbre: en casi nueve de cada diez casos, quien agrede a un niño es de su familia o de su círculo. Adulto Protector es el podcast de SOS Infante que, cada martes y en doce minutos, te da una herramienta concreta para proteger a un niño de tu entorno. Datos reales de Ecuador, Venezuela y Miami; producido por Focow.",
+      "url": "https://www.sosinfante.org/podcast/t01e00/",
+      "inLanguage": "es",
+      "partOfSeries": {
+        "@id": "https://www.sosinfante.org/podcast/#serie"
+      },
+      "partOfSeason": {
+        "@id": "https://www.sosinfante.org/podcast/#t01"
+      },
+      "associatedMedia": {
+        "@type": "MediaObject",
+        "contentUrl": "[URL del MP3]",
+        "encodingFormat": "audio/mpeg"
+      },
+      "keywords": "adulto protector, prevención del abuso infantil, podcast para padres, violencia infantil, protección de la niñez, SOS Infante",
+      "citation": [
+        "https://www.sosinfante.org/proyectos/adulto-protector/"
+      ],
+      "productionCompany": {
+        "@type": "Organization",
+        "name": "Focow"
+      }
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "¿Quién abusa de los niños? El peligro no toca el timbre",
+      "episodeNumber": 1,
+      "datePublished": "2027-01-12",
+      "description": "Entre el 85 % y el 90 % de quienes agreden sexualmente a un niño en Ecuador son de su familia o de su círculo cercano, según la Fiscalía. Con una denuncia cada 90 minutos y apenas un 4,15 % de casos con sentencia, la protección no puede esperar al juez: depende del adulto que ya está cerca. Qué significa esto para tu casa y qué hacer desde hoy.",
+      "url": "https://www.sosinfante.org/podcast/t01e01/",
+      "inLanguage": "es",
+      "partOfSeries": {
+        "@id": "https://www.sosinfante.org/podcast/#serie"
+      },
+      "partOfSeason": {
+        "@id": "https://www.sosinfante.org/podcast/#t01"
+      },
+      "associatedMedia": {
+        "@type": "MediaObject",
+        "contentUrl": "[URL del MP3]",
+        "encodingFormat": "audio/mpeg"
+      },
+      "keywords": "quién abusa de los niños, abuso sexual infantil Ecuador, agresor familiar, violencia intrafamiliar, denuncias Fiscalía Ecuador, impunidad abuso infantil, prevención del abuso sexual infantil, adulto protector",
+      "citation": [
+        "https://www.sosinfante.org/casos-reales/ecuador-agresor-de-casa/",
+        "https://www.sosinfante.org/casos-reales/ecuador-denuncia-cada-90-minutos/",
+        "https://www.sosinfante.org/casos-reales/quienes-quedan-atras/"
+      ],
+      "productionCompany": {
+        "@type": "Organization",
+        "name": "Focow"
+      }
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Señales de abuso infantil, edad por edad: de 0 a 17 años",
+      "episodeNumber": 2,
+      "datePublished": "2027-01-12",
+      "description": "Lo que en un niño de cuatro años es una señal de alerta, en uno de doce puede ser normal. Repasamos qué mirar de 0 a 5, de 6 a 11 y de 12 a 17 años, las dos señales que vienen del adulto y no del niño, y cuatro cosas que puedes enseñar antes de que tu hijo sepa leer. Con datos de Cecodap.",
+      "url": "https://www.sosinfante.org/podcast/t01e02/",
+      "inLanguage": "es",
+      "partOfSeries": {
+        "@id": "https://www.sosinfante.org/podcast/#serie"
+      },
+      "partOfSeason": {
+        "@id": "https://www.sosinfante.org/podcast/#t01"
+      },
+      "associatedMedia": {
+        "@type": "MediaObject",
+        "contentUrl": "[URL del MP3]",
+        "encodingFormat": "audio/mpeg"
+      },
+      "keywords": "señales de abuso infantil, señales de abuso sexual en niños, cómo saber si mi hijo fue abusado, cambios de conducta en niños, regresión infantil, enseñar partes del cuerpo a niños, secreto y sorpresa, prevención primera infancia",
+      "citation": [
+        "https://www.sosinfante.org/casos-reales/senales-por-edad/",
+        "https://www.sosinfante.org/casos-reales/primera-infancia-cero-cinco/"
+      ],
+      "productionCompany": {
+        "@type": "Organization",
+        "name": "Focow"
+      }
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Qué hacer si un niño te cuenta que lo abusaron: las primeras 24 horas",
+      "episodeNumber": 3,
+      "datePublished": "2027-01-12",
+      "description": "Un niño que decide contar suele hacerlo una sola vez, en una frase corta y en el momento menos pensado. Lo que haga el primer adulto que escucha decide si vuelve a hablar, si el caso llega a juicio y cómo se recupera. Qué decir, qué evitar y qué hacer en las primeras horas, paso a paso.",
+      "url": "https://www.sosinfante.org/podcast/t01e03/",
+      "inLanguage": "es",
+      "partOfSeries": {
+        "@id": "https://www.sosinfante.org/podcast/#serie"
+      },
+      "partOfSeason": {
+        "@id": "https://www.sosinfante.org/podcast/#t01"
+      },
+      "associatedMedia": {
+        "@type": "MediaObject",
+        "contentUrl": "[URL del MP3]",
+        "encodingFormat": "audio/mpeg"
+      },
+      "keywords": "qué hacer si un niño te cuenta que lo abusaron, revelación de abuso infantil, cómo reaccionar ante abuso sexual infantil, denunciar abuso infantil Ecuador, ruta de denuncia, testimonio infantil, no revictimizar",
+      "citation": [
+        "https://www.sosinfante.org/casos-reales/primeras-24-horas/",
+        "https://www.sosinfante.org/casos-reales/lenguaje-que-encubre/"
+      ],
+      "productionCompany": {
+        "@type": "Organization",
+        "name": "Focow"
+      }
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "«A mí me pegaron y no salí tan mal»: castigo físico y crianza sin golpes",
+      "episodeNumber": 4,
+      "datePublished": "2027-01-19",
+      "description": "El 38 % de los niños de 1 a 14 años en América Latina y el Caribe recibe castigo físico, según UNICEF y la OPS (2026). Respondemos con calma la frase que cierra toda conversación sobre crianza, explicamos por qué el golpe funciona hoy y falla mañana, y damos cinco alternativas que sí ponen límites. Sin culpa y sin sermón.",
+      "url": "https://www.sosinfante.org/podcast/t01e04/",
+      "inLanguage": "es",
+      "partOfSeries": {
+        "@id": "https://www.sosinfante.org/podcast/#serie"
+      },
+      "partOfSeason": {
+        "@id": "https://www.sosinfante.org/podcast/#t01"
+      },
+      "associatedMedia": {
+        "@type": "MediaObject",
+        "contentUrl": "[URL del MP3]",
+        "encodingFormat": "audio/mpeg"
+      },
+      "keywords": "castigo físico, crianza sin golpes, disciplina positiva, crianza respetuosa, pegar a los niños, alternativas al castigo, límites sin violencia, castigo corporal Ecuador, UNICEF castigo físico América Latina",
+      "citation": [
+        "https://www.sosinfante.org/casos-reales/a-mi-me-pegaron/",
+        "https://www.sosinfante.org/casos-reales/castigo-fisico-38/",
+        "https://www.sosinfante.org/casos-reales/ecuador-ley-escuela-casa/",
+        "https://www.sosinfante.org/casos-reales/discapacidad-y-castigo/"
+      ],
+      "productionCompany": {
+        "@type": "Organization",
+        "name": "Focow"
+      }
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Grooming y sextorsión: qué son y qué hacer si le pasa a tu hijo",
+      "episodeNumber": 5,
+      "datePublished": "2027-01-26",
+      "description": "Las denuncias por grooming en Ecuador pasaron de 22 en 2014 a 124 en 2024, y UNICEF estima 20 millones de adolescentes afectados por explotación sexual en línea en un año. El primer contacto ya no ocurre en el parque: ocurre en un chat de videojuego. Cómo opera, qué hacer en la primera hora y las tres frases que un adulto tiene que decir.",
+      "url": "https://www.sosinfante.org/podcast/t01e05/",
+      "inLanguage": "es",
+      "partOfSeries": {
+        "@id": "https://www.sosinfante.org/podcast/#serie"
+      },
+      "partOfSeason": {
+        "@id": "https://www.sosinfante.org/podcast/#t01"
+      },
+      "associatedMedia": {
+        "@type": "MediaObject",
+        "contentUrl": "[URL del MP3]",
+        "encodingFormat": "audio/mpeg"
+      },
+      "keywords": "grooming qué es, sextorsión qué hacer, acoso sexual en internet a menores, seguridad digital niños, control parental, chantaje con fotos íntimas adolescentes, explotación sexual en línea, ciberacoso, denunciar grooming Ecuador",
+      "citation": [
+        "https://www.sosinfante.org/casos-reales/grooming-ecuador/",
+        "https://www.sosinfante.org/casos-reales/sextorsion-adolescentes/",
+        "https://www.sosinfante.org/casos-reales/veinte-millones/",
+        "https://www.sosinfante.org/casos-reales/oea-ninas-81/",
+        "https://www.sosinfante.org/casos-reales/venezuela-captacion-en-linea/"
+      ],
+      "productionCompany": {
+        "@type": "Organization",
+        "name": "Focow"
+      }
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "¿Es seguro el colegio, el club o la iglesia de tu hijo? Cuatro preguntas que lo revelan todo",
+      "episodeNumber": 6,
+      "datePublished": "2027-02-02",
+      "description": "No hace falta ser especialista para saber si un colegio, un club deportivo o una parroquia protegen a los niños: bastan cuatro preguntas hechas en recepción, y la reacción ya es parte de la respuesta. Más la regla de dos adultos, la medida más barata y eficaz que existe, y seis condiciones que puedes verificar en una tarde.",
+      "url": "https://www.sosinfante.org/podcast/t01e06/",
+      "inLanguage": "es",
+      "partOfSeries": {
+        "@id": "https://www.sosinfante.org/podcast/#serie"
+      },
+      "partOfSeason": {
+        "@id": "https://www.sosinfante.org/podcast/#t01"
+      },
+      "associatedMedia": {
+        "@type": "MediaObject",
+        "contentUrl": "[URL del MP3]",
+        "encodingFormat": "audio/mpeg"
+      },
+      "keywords": "abuso en instituciones, protección infantil en colegios, salvaguarda infantil, regla de dos adultos, abuso en clubes deportivos, abuso en la iglesia prevención, protocolo de protección infantil, cómo elegir un club seguro para mi hijo, política de salvaguarda",
+      "citation": [
+        "https://www.sosinfante.org/casos-reales/cuatro-preguntas-institucion/",
+        "https://www.sosinfante.org/casos-reales/dos-adultos-siempre/",
+        "https://www.sosinfante.org/casos-reales/club-de-tu-hijo/",
+        "https://www.sosinfante.org/casos-reales/pedirle-a-tu-comunidad/"
+      ],
+      "productionCompany": {
+        "@type": "Organization",
+        "name": "Focow"
+      }
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Niñez migrante: los riesgos de los que se van y de los que se quedan",
+      "episodeNumber": 7,
+      "datePublished": "2027-02-09",
+      "description": "Entre un cuarto y un tercio de la población migrante venezolana son niñas, niños y adolescentes, y dos de cada tres familias en ruta declaran riesgos de protección. Hablamos de quienes viajan, de quienes viajan solos y de quienes se quedan con la abuela cuando mamá y papá migran. Siete medidas que se preparan en una tarde.",
+      "url": "https://www.sosinfante.org/podcast/t01e07/",
+      "inLanguage": "es",
+      "partOfSeries": {
+        "@id": "https://www.sosinfante.org/podcast/#serie"
+      },
+      "partOfSeason": {
+        "@id": "https://www.sosinfante.org/podcast/#t01"
+      },
+      "associatedMedia": {
+        "@type": "MediaObject",
+        "contentUrl": "[URL del MP3]",
+        "encodingFormat": "audio/mpeg"
+      },
+      "keywords": "niñez migrante, niños migrantes riesgos, migración venezolana niños, menores no acompañados, trata de personas niños, migrar con niños consejos, hijos de padres migrantes, familias transnacionales, diáspora venezolana Miami, abuelos cuidadores",
+      "citation": [
+        "https://www.sosinfante.org/casos-reales/ninez-en-movimiento/",
+        "https://www.sosinfante.org/casos-reales/viajar-no-acompanado/",
+        "https://www.sosinfante.org/casos-reales/familia-en-ruta/",
+        "https://www.sosinfante.org/casos-reales/quienes-quedan-atras/"
+      ],
+      "productionCompany": {
+        "@type": "Organization",
+        "name": "Focow"
+      }
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Cómo preguntarle a tu hijo si está pensando en hacerse daño: salud mental de 10 a 14 años",
+      "episodeNumber": 8,
+      "datePublished": "2027-02-16",
+      "description": "Entre los 10 y los 14 años, el suicidio es la primera causa de muerte en Ecuador según el INEC, y la edad del punto crítico es más temprana de lo que casi todos creen. Preguntar no induce: alivia. Cómo hacer la pregunta, qué hacer con la respuesta y los cuatro factores que protegen, ninguno de los cuales exige un hospital.",
+      "url": "https://www.sosinfante.org/podcast/t01e08/",
+      "inLanguage": "es",
+      "partOfSeries": {
+        "@id": "https://www.sosinfante.org/podcast/#serie"
+      },
+      "partOfSeason": {
+        "@id": "https://www.sosinfante.org/podcast/#t01"
+      },
+      "associatedMedia": {
+        "@type": "MediaObject",
+        "contentUrl": "[URL del MP3]",
+        "encodingFormat": "audio/mpeg"
+      },
+      "keywords": "prevención del suicidio adolescente, salud mental adolescente, cómo hablar de suicidio con mi hijo, señales de riesgo suicida en niños, depresión infantil, factores protectores, salud mental Ecuador, protocolo escolar salud mental",
+      "citation": [
+        "https://www.sosinfante.org/casos-reales/primera-causa-10-14/",
+        "https://www.sosinfante.org/casos-reales/preguntar-no-induce/",
+        "https://www.sosinfante.org/casos-reales/factores-protectores/",
+        "https://www.sosinfante.org/casos-reales/protocolo-escolar-suicidio/",
+        "https://www.sosinfante.org/casos-reales/curva-que-sube/"
+      ],
+      "productionCompany": {
+        "@type": "Organization",
+        "name": "Focow"
+      }
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Embarazo infantil en Ecuador: 1.388 niñas madres y por qué no es «embarazo adolescente»",
+      "episodeNumber": 9,
+      "datePublished": "2027-02-23",
+      "description": "En 2025 hubo 1.388 nacimientos de madres de 10 a 14 años en Ecuador, según el INEC: casi cuatro partos al día. Es la tasa más baja desde 2006 y sigue siendo una emergencia, porque cada uno es la prueba de un delito. Por qué el lenguaje importa, por qué la Amazonía triplica la media y qué puede hacer un adulto.",
+      "url": "https://www.sosinfante.org/podcast/t01e09/",
+      "inLanguage": "es",
+      "partOfSeries": {
+        "@id": "https://www.sosinfante.org/podcast/#serie"
+      },
+      "partOfSeason": {
+        "@id": "https://www.sosinfante.org/podcast/#t01"
+      },
+      "associatedMedia": {
+        "@type": "MediaObject",
+        "contentUrl": "[URL del MP3]",
+        "encodingFormat": "audio/mpeg"
+      },
+      "keywords": "embarazo infantil Ecuador, niñas madres, embarazo en niñas de 10 a 14 años, violación infantil, INEC nacidos vivos 2025, embarazo adolescente Ecuador, Amazonía Morona Santiago, política embarazo adolescente 2026-2035",
+      "citation": [
+        "https://www.sosinfante.org/casos-reales/ecuador-1388-ninas-madres/",
+        "https://www.sosinfante.org/casos-reales/ecuador-amazonia-tasa/",
+        "https://www.sosinfante.org/casos-reales/meta-2035/",
+        "https://www.sosinfante.org/casos-reales/lenguaje-que-encubre/"
+      ],
+      "productionCompany": {
+        "@type": "Organization",
+        "name": "Focow"
+      }
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Qué es un adulto protector y cómo convertirte en uno (cierre de temporada)",
+      "episodeNumber": 10,
+      "datePublished": "2027-03-02",
+      "description": "En casi todos los casos de esta temporada había un adulto cerca que no supo qué estaba viendo. Eso se entrena en seis sesiones. Cerramos con el método Adulto Protector, cómo ayudar sin ser experto, qué paga una donación de 40 dólares y cinco reglas para compartir un caso sin hacer daño.",
+      "url": "https://www.sosinfante.org/podcast/t01e10/",
+      "inLanguage": "es",
+      "partOfSeries": {
+        "@id": "https://www.sosinfante.org/podcast/#serie"
+      },
+      "partOfSeason": {
+        "@id": "https://www.sosinfante.org/podcast/#t01"
+      },
+      "associatedMedia": {
+        "@type": "MediaObject",
+        "contentUrl": "[URL del MP3]",
+        "encodingFormat": "audio/mpeg"
+      },
+      "keywords": "qué es un adulto protector, cómo ayudar a niños víctimas de violencia, voluntariado protección infantil, voluntariado Quito, voluntariado Miami, donar a fundación de niños, cómo prevenir el abuso infantil, SOS Infante, formación para padres y docentes",
+      "citation": [
+        "https://www.sosinfante.org/casos-reales/adulto-protector-que-es/",
+        "https://www.sosinfante.org/casos-reales/sin-experiencia-previa/",
+        "https://www.sosinfante.org/casos-reales/cuarenta-dolares/",
+        "https://www.sosinfante.org/casos-reales/donante-mensual/",
+        "https://www.sosinfante.org/casos-reales/hablarlo-sin-romper/"
+      ],
+      "productionCompany": {
+        "@type": "Organization",
+        "name": "Focow"
+      }
+    }
+  ]
+}
