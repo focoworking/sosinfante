@@ -29,7 +29,7 @@ Entre el 85 % y el 90 % de quienes agreden sexualmente a un niño en Ecuador son
 ```
 
 **Palabras clave:** quién abusa de los niños, abuso sexual infantil Ecuador, agresor familiar, violencia intrafamiliar, denuncias Fiscalía Ecuador, impunidad abuso infantil, prevención del abuso sexual infantil, adulto protector
-**Hashtags:** #AdultoProtector #ElPeligroNoTocaElTimbre #PrevencionDelAbuso #Ecuador #SOSInfante
+**Hashtags:** #AdultoProtector #TienesQueCreerme #PrevencionDelAbuso #Ecuador #SOSInfante
 
 **Pregunta de la semana (Q&A):** ¿Qué frase te enseñaron de niña o niño sobre los «extraños»? ¿Y quién te habló de los conocidos?
 **Encuesta:** Antes de escuchar, ¿quién creías que era el agresor más frecuente? · Un desconocido · Alguien de la familia o conocido · No lo sabía

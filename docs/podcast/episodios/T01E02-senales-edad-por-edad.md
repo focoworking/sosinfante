@@ -106,7 +106,7 @@ En la adolescencia muchos cambios son normales. Por eso hay que mirar los que no
 - Relaciones con adultos que le llevan muchos años.
 - Y pensamientos suicidas.
 
-En Venezuela, Cecodap registró un aumento del 31,5 % en la ideación suicida adolescente, y señala la violencia sexual como la forma de violencia asociada a mayor riesgo. Sobre cómo preguntar por eso hablaremos en el episodio ocho.
+En Venezuela, Cecodap registró un aumento del 31,5 % en la ideación suicida adolescente, y señala la violencia sexual como la forma de violencia asociada a mayor riesgo. Sobre cómo preguntar por eso hablaremos en el episodio diez.
 
 ### Las dos señales que vienen del adulto
 

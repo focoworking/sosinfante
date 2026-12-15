@@ -13,6 +13,7 @@ Producción: **Focow**. Todos los campos listos para pegar.
 | Créditos (`podcast:person`) | Producción, guion y dirección: Focow · Conducción: [nombre de la voz] · Contenido y revisión técnica: SOS Infante |
 | Idioma | es (español, Latinoamérica) |
 | Tipo de show (`itunes:type`) | serial *por temporadas* → usar **episodic** con número de temporada y episodio |
+| Temporada 1 | **#TienesQueCreerme** · tráiler + 12 episodios + previa (bonus) · 12 ene – 16 mar 2027 |
 | Contenido explícito | No (contenido sensible tratado sin detalle gráfico) |
 | Web | https://www.sosinfante.org/podcast/ |
 | Correo del propietario del feed | correo institucional de SOS Infante (no personal) |
@@ -64,7 +65,7 @@ adulto protector,abuso infantil,violencia infantil,crianza,crianza positiva,groo
 
 ## Hashtags fijos
 
-`#AdultoProtector` (marca de comunidad, siempre) · `#SOSInfante` · `#ElPeligroNoTocaElTimbre` (temporada) · `#PrevencionDelAbuso` · `#CrianzaSinViolencia` · `#NiñezProtegida` · `#PodcastEnEspañol`
+`#AdultoProtector` (marca de comunidad, siempre) · `#SOSInfante` · `#TienesQueCreerme` (temporada 1) · `#PrevencionDelAbuso` · `#CrianzaSinViolencia` · `#NiñezProtegida` · `#PodcastEnEspañol`
 
 Por país: `#Ecuador` `#Quito` · `#Venezuela` `#Valera` · `#Miami` `#LatinosEnMiami`
 

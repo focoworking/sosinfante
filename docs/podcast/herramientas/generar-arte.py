@@ -37,6 +37,7 @@ def cover(size=3000, num=None, title=None):
     if num is not None:
         d.text((150 * u, 330 * u), f'{num:02d}', font=font('black', int(620 * u)), fill=WHITE)
         d.text((165 * u, 1010 * u), 'TRÁILER' if num == 0 else 'EPISODIO', font=font('bold', int(90 * u)), fill=TEAL)
+        d.text((165 * u, 1140 * u), 'T1 · #TienesQueCreerme', font=font('semi', int(72 * u)), fill=WHITE)
     d.rectangle([0, 0, size, 70 * u], fill=TEAL)
     d.text((160 * u, 200 * u), 'PODCAST', font=font('bold', int(96 * u)), fill=TEAL)
     y = 1880 * u if num is None else 1700 * u

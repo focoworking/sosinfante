@@ -32,9 +32,9 @@
     {
       "@type": "CreativeWorkSeason",
       "@id": "https://www.sosinfante.org/podcast/#t01",
-      "name": "Temporada 1: El peligro no toca el timbre",
+      "name": "Temporada 1: #TienesQueCreerme",
       "seasonNumber": 1,
-      "numberOfEpisodes": 11,
+      "numberOfEpisodes": 13,
       "partOfSeries": {
         "@id": "https://www.sosinfante.org/podcast/#serie"
       },
@@ -48,7 +48,7 @@
       "name": "Tráiler · Adulto Protector: el podcast para proteger a los niños de tu entorno",
       "episodeNumber": 0,
       "datePublished": "2027-01-12",
-      "description": "El peligro no toca el timbre: en casi nueve de cada diez casos, quien agrede a un niño es de su familia o de su círculo. Adulto Protector es el podcast de SOS Infante que, cada martes y en doce minutos, te da una herramienta concreta para proteger a un niño de tu entorno. Datos reales de Ecuador, Venezuela y Miami; producido por Focow.",
+      "description": "El peligro no toca el timbre: en casi nueve de cada diez casos, quien agrede a un niño es de su familia o de su círculo. Adulto Protector es el podcast de SOS Infante que, cada martes y en doce minutos, te da una herramienta concreta para proteger a un niño de tu entorno. Temporada 1: #TienesQueCreerme, doce episodios. Datos reales de Ecuador, Venezuela y Miami; producido por Focow.",
       "url": "https://www.sosinfante.org/podcast/t01e00/",
       "inLanguage": "es",
       "partOfSeries": {
@@ -255,11 +255,43 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Niñez migrante: los riesgos de los que se van y de los que se quedan",
+      "name": "Abuso sexual en la escuela: qué pasa cuando una familia denuncia (17 de 647)",
       "episodeNumber": 7,
       "datePublished": "2027-02-09",
-      "description": "Entre un cuarto y un tercio de la población migrante venezolana son niñas, niños y adolescentes, y dos de cada tres familias en ruta declaran riesgos de protección. Hablamos de quienes viajan, de quienes viajan solos y de quienes se quedan con la abuela cuando mamá y papá migran. Siete medidas que se preparan en una tarde.",
+      "description": "De 647 denuncias de violencia sexual en escuelas ecuatorianas entre 2020 y 2022, 17 llegaron a juicio y una terminó en condena, según Human Rights Watch. Contamos el caso de Paola Guzmán Albarracín, la sentencia que cambió la regla, por qué la mitad de las familias no denuncia y qué puede pedir hoy una comunidad escolar.",
       "url": "https://www.sosinfante.org/podcast/t01e07/",
+      "inLanguage": "es",
+      "partOfSeries": {
+        "@id": "https://www.sosinfante.org/podcast/#serie"
+      },
+      "partOfSeason": {
+        "@id": "https://www.sosinfante.org/podcast/#t01"
+      },
+      "associatedMedia": {
+        "@type": "MediaObject",
+        "contentUrl": "[URL del MP3]",
+        "encodingFormat": "audio/mpeg"
+      },
+      "keywords": "abuso sexual en escuelas, violencia sexual en el sistema educativo Ecuador, denunciar abuso en el colegio, caso Paola Guzmán Albarracín, Corte Interamericana, educación sexual integral, impunidad, acompañamiento a víctimas, protocolo escolar",
+      "citation": [
+        "https://www.sosinfante.org/casos-reales/dos-coma-seis-por-ciento/",
+        "https://www.sosinfante.org/casos-reales/treinta-mil-novecientas-ochenta/",
+        "https://www.sosinfante.org/casos-reales/una-sentencia-historica/",
+        "https://www.sosinfante.org/casos-reales/la-destitucion-que-se-revierte/",
+        "https://www.sosinfante.org/casos-reales/el-cupo-como-rehen/"
+      ],
+      "productionCompany": {
+        "@type": "Organization",
+        "name": "Focow"
+      }
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Niñez migrante: los riesgos de los que se van y de los que se quedan",
+      "episodeNumber": 8,
+      "datePublished": "2027-02-16",
+      "description": "Entre un cuarto y un tercio de la población migrante venezolana son niñas, niños y adolescentes, y dos de cada tres familias en ruta declaran riesgos de protección. Hablamos de quienes viajan, de quienes viajan solos y de quienes se quedan con la abuela cuando mamá y papá migran. Siete medidas que se preparan en una tarde.",
+      "url": "https://www.sosinfante.org/podcast/t01e08/",
       "inLanguage": "es",
       "partOfSeries": {
         "@id": "https://www.sosinfante.org/podcast/#serie"
@@ -286,11 +318,41 @@
     },
     {
       "@type": "PodcastEpisode",
+      "name": "Reclutamiento de adolescentes y trata: el perfil que buscan y la oferta falsa",
+      "episodeNumber": 9,
+      "datePublished": "2027-02-23",
+      "description": "Medios de Ecuador reportaron 305 homicidios de menores de edad en el primer semestre de 2026, con el reclutamiento criminal de fondo. Nadie se lleva a un adolescente a la fuerza: le hacen una oferta. Qué perfil buscan, qué le ofrecen de verdad, las señales en casa, las cinco señales de una oferta de trabajo falsa y qué no hacer.",
+      "url": "https://www.sosinfante.org/podcast/t01e09/",
+      "inLanguage": "es",
+      "partOfSeries": {
+        "@id": "https://www.sosinfante.org/podcast/#serie"
+      },
+      "partOfSeason": {
+        "@id": "https://www.sosinfante.org/podcast/#t01"
+      },
+      "associatedMedia": {
+        "@type": "MediaObject",
+        "contentUrl": "[URL del MP3]",
+        "encodingFormat": "audio/mpeg"
+      },
+      "keywords": "reclutamiento de adolescentes, reclutamiento criminal Ecuador, trata de personas menores, oferta de trabajo falsa, señales de que mi hijo está en una banda, prevención de la violencia juvenil, permanencia escolar, explotación laboral infantil",
+      "citation": [
+        "https://www.sosinfante.org/casos-reales/reclutamiento-adolescentes/",
+        "https://www.sosinfante.org/casos-reales/la-promesa-de-empleo/",
+        "https://www.sosinfante.org/casos-reales/ninos-arrastradores/"
+      ],
+      "productionCompany": {
+        "@type": "Organization",
+        "name": "Focow"
+      }
+    },
+    {
+      "@type": "PodcastEpisode",
       "name": "Cómo preguntarle a tu hijo si está pensando en hacerse daño: salud mental de 10 a 14 años",
-      "episodeNumber": 8,
-      "datePublished": "2027-02-16",
+      "episodeNumber": 10,
+      "datePublished": "2027-03-02",
       "description": "Entre los 10 y los 14 años, el suicidio es la primera causa de muerte en Ecuador según el INEC, y la edad del punto crítico es más temprana de lo que casi todos creen. Preguntar no induce: alivia. Cómo hacer la pregunta, qué hacer con la respuesta y los cuatro factores que protegen, ninguno de los cuales exige un hospital.",
-      "url": "https://www.sosinfante.org/podcast/t01e08/",
+      "url": "https://www.sosinfante.org/podcast/t01e10/",
       "inLanguage": "es",
       "partOfSeries": {
         "@id": "https://www.sosinfante.org/podcast/#serie"
@@ -319,10 +381,10 @@
     {
       "@type": "PodcastEpisode",
       "name": "Embarazo infantil en Ecuador: 1.388 niñas madres y por qué no es «embarazo adolescente»",
-      "episodeNumber": 9,
-      "datePublished": "2027-02-23",
+      "episodeNumber": 11,
+      "datePublished": "2027-03-09",
       "description": "En 2025 hubo 1.388 nacimientos de madres de 10 a 14 años en Ecuador, según el INEC: casi cuatro partos al día. Es la tasa más baja desde 2006 y sigue siendo una emergencia, porque cada uno es la prueba de un delito. Por qué el lenguaje importa, por qué la Amazonía triplica la media y qué puede hacer un adulto.",
-      "url": "https://www.sosinfante.org/podcast/t01e09/",
+      "url": "https://www.sosinfante.org/podcast/t01e11/",
       "inLanguage": "es",
       "partOfSeries": {
         "@id": "https://www.sosinfante.org/podcast/#serie"
@@ -350,10 +412,10 @@
     {
       "@type": "PodcastEpisode",
       "name": "Qué es un adulto protector y cómo convertirte en uno (cierre de temporada)",
-      "episodeNumber": 10,
-      "datePublished": "2027-03-02",
+      "episodeNumber": 12,
+      "datePublished": "2027-03-16",
       "description": "En casi todos los casos de esta temporada había un adulto cerca que no supo qué estaba viendo. Eso se entrena en seis sesiones. Cerramos con el método Adulto Protector, cómo ayudar sin ser experto, qué paga una donación de 40 dólares y cinco reglas para compartir un caso sin hacer daño.",
-      "url": "https://www.sosinfante.org/podcast/t01e10/",
+      "url": "https://www.sosinfante.org/podcast/t01e12/",
       "inLanguage": "es",
       "partOfSeries": {
         "@id": "https://www.sosinfante.org/podcast/#serie"

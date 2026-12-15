@@ -270,7 +270,7 @@ def cama_cierre(cycles=6):
 
 
 def colchon_aviso(sec=32):
-    """Neutro, sin pulso, para el aviso de contenido y momentos delicados (E08)."""
+    """Neutro, sin pulso, para el aviso de contenido y momentos delicados (E10)."""
     x = buf(sec + 4); seg = sec / 2
     place(x, pad(CHORD['Dsus2'], seg + 2, a=3, r=3) * 0.3, 0)
     place(x, pad(CHORD['Asus4'], seg + 2, a=3, r=3) * 0.3, seg - 1)

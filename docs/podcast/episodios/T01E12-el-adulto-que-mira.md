@@ -1,14 +1,14 @@
-# T01E10 · El adulto que mira
+# T01E12 · El adulto que mira
 
 ## Metadatos
 
 | Campo | Valor |
 |---|---|
 | Título (Spotify / Apple) | Qué es un adulto protector y cómo convertirte en uno (cierre de temporada) |
-| Título YouTube | Cómo ayudar a prevenir el abuso infantil sin ser experto: hazte adulto protector | Adulto Protector #10 |
-| Temporada / episodio | 1 / 10 · final de temporada |
+| Título YouTube | Cómo ayudar a prevenir el abuso infantil sin ser experto: hazte adulto protector | Adulto Protector #12 |
+| Temporada / episodio | 1 / 12 · final de temporada |
 | Duración objetivo | 12 min |
-| Publicación | Martes 2 de marzo de 2027, 06:00 |
+| Publicación | Martes 16 de marzo de 2027, 06:00 |
 | Casos fuente | https://www.sosinfante.org/casos-reales/adulto-protector-que-es/ · https://www.sosinfante.org/casos-reales/sin-experiencia-previa/ · https://www.sosinfante.org/casos-reales/cuarenta-dolares/ · https://www.sosinfante.org/casos-reales/donante-mensual/ · https://www.sosinfante.org/casos-reales/hablarlo-sin-romper/ |
 | CTA | https://www.sosinfante.org/proyectos/adulto-protector/ · https://www.sosinfante.org/voluntariado/ · https://www.sosinfante.org/dona/ |
 
@@ -18,7 +18,7 @@ En casi todos los casos de esta temporada había un adulto cerca que no supo qu�
 **Capítulos:**
 ```
 00:00 El denominador común
-00:40 Lo que aprendimos en diez episodios
+00:40 Lo que aprendimos en doce episodios
 02:30 El método: seis sesiones
 04:30 Los noventa segundos que importan
 05:30 No necesitas ser experto
@@ -29,7 +29,7 @@ En casi todos los casos de esta temporada había un adulto cerca que no supo qu�
 ```
 
 **Palabras clave:** qué es un adulto protector, cómo ayudar a niños víctimas de violencia, voluntariado protección infantil, voluntariado Quito, voluntariado Miami, donar a fundación de niños, cómo prevenir el abuso infantil, SOS Infante, formación para padres y docentes
-**Hashtags:** #AdultoProtector #YoSoyAdultoProtector #Voluntariado #SOSInfante #ElPeligroNoTocaElTimbre
+**Hashtags:** #AdultoProtector #YoSoyAdultoProtector #Voluntariado #SOSInfante #TienesQueCreerme
 
 **Pregunta de la semana (cierre):** ¿Qué tema quieres que tratemos en la temporada 2?
 **Encuesta:** ¿Cuál será tu siguiente paso? · Hacer la formación de 6 sesiones · Ser voluntario · Donar · Compartir el podcast
@@ -63,7 +63,7 @@ Este episodio es para que la próxima vez sí lo sepas.
 
 **[CORTINILLA]** Soy [nombre] y esto es Adulto Protector, el podcast de SOS Infante. Último episodio de la temporada.
 
-### Lo que aprendimos en diez episodios
+### Lo que aprendimos en doce episodios
 
 **VOZ:**
 Repasemos en un minuto:
@@ -73,7 +73,9 @@ Repasemos en un minuto:
 - **Límites sin golpes:** el golpe camufla otras violencias.
 - **El peligro en el bolsillo:** no es tu culpa, no estás en problemas, esto se arregla.
 - **Cuatro preguntas en recepción** y nunca a solas.
+- **17 de 647:** denunciar sin acompañamiento casi no sirve.
 - **Los que se van y los que se quedan.**
+- **El perfil que buscan:** compite por la pertenencia, no por el dinero.
 - **Preguntar no induce.**
 - **Una niña embarazada no es un embarazo adolescente.**
 
@@ -145,7 +147,7 @@ Todo está en sosinfante.org.
 ### Gracias, y la temporada 2
 
 **VOZ:**
-Gracias por estos diez martes. Por las respuestas, las preguntas y las veces que mandaste un episodio a alguien.
+Gracias por estos doce martes. Y gracias por creer. Por las respuestas, las preguntas y las veces que mandaste un episodio a alguien.
 
 La temporada 2 la vamos a construir con lo que nos preguntes. Déjanos en los comentarios **qué tema quieres que tratemos**.
 

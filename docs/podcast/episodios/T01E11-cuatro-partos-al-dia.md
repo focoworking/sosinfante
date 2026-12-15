@@ -1,14 +1,14 @@
-# T01E09 · Cuatro partos al día
+# T01E11 · Cuatro partos al día
 
 ## Metadatos
 
 | Campo | Valor |
 |---|---|
 | Título (Spotify / Apple) | Embarazo infantil en Ecuador: 1.388 niñas madres y por qué no es «embarazo adolescente» |
-| Título YouTube | 1.388 niñas de 10 a 14 años fueron madres en Ecuador en 2025: lo que ese dato significa | Adulto Protector #9 |
-| Temporada / episodio | 1 / 9 |
+| Título YouTube | 1.388 niñas de 10 a 14 años fueron madres en Ecuador en 2025: lo que ese dato significa | Adulto Protector #11 |
+| Temporada / episodio | 1 / 11 |
 | Duración objetivo | 12 min |
-| Publicación | Martes 23 de febrero de 2027, 06:00 |
+| Publicación | Martes 9 de marzo de 2027, 06:00 |
 | Casos fuente | https://www.sosinfante.org/casos-reales/ecuador-1388-ninas-madres/ · https://www.sosinfante.org/casos-reales/ecuador-amazonia-tasa/ · https://www.sosinfante.org/casos-reales/meta-2035/ · https://www.sosinfante.org/casos-reales/lenguaje-que-encubre/ |
 | CTA | https://www.sosinfante.org/proyectos/embarazo-infantil/ |
 

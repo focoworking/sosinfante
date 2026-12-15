@@ -26,7 +26,7 @@ Formatos: `.flac` máster 48 kHz / 24 bits (para la edición) y `.mp3` 320 kbps 
 | `02-cortinillas/cortina-cierre-creditos` | 26 s | −18 | Cierre fijo + créditos; termina en el audio logo | −8 a −12 dB bajo la voz |
 | `03-camas/cama-gancho-si-menor-70bpm` | 54,9 s · **bucle** | −20 | Escena del gancho | Voz arriba; cama a −22/−26 LUFS |
 | `03-camas/cama-cierre-re-mayor-92bpm` | 62,6 s · **bucle** | −20 | «Qué hacer», promos, episodio de respuestas | −28/−30 LUFS bajo la voz |
-| `03-camas/colchon-aviso-y-temas-delicados` | 32 s · **bucle** | −24 | Aviso de contenido; gancho y cierre de E08 | −30 LUFS o menos |
+| `03-camas/colchon-aviso-y-temas-delicados` | 32 s · **bucle** | −24 | Aviso de contenido; gancho y cierre de E10 | −30 LUFS o menos |
 | `04-separadores/separador-bloque` | 2,0 s | −19 | Cambio de bloque neutro | Pleno, sin voz encima |
 | `04-separadores/stinger-el-dato` | 2,0 s | −19 | Antes del dato (latido + campana) | Pleno |
 | `04-separadores/stinger-que-hacer` | 2,6 s | −18 | Entrada a la herramienta práctica (arpegio ascendente) | Pleno |
@@ -52,8 +52,8 @@ Las **camas en bucle** empalman sin corte (la cola de reverberación está envue
 
 ## Reglas por tema
 
-- **E08 (salud mental y suicidio):** sin `cama-gancho` ni `stinger-el-dato` (el latido puede leerse como dramatización). Usar `colchon-aviso` en el gancho y el cierre, y `separador-bloque` en las transiciones.
-- **E09 (embarazo infantil):** cama del gancho a −28 LUFS como máximo.
+- **E10 (salud mental y suicidio):** sin `cama-gancho` ni `stinger-el-dato` (el latido puede leerse como dramatización). Usar `colchon-aviso` en el gancho y el cierre, y `separador-bloque` en las transiciones.
+- **E11 (embarazo infantil):** cama del gancho a −28 LUFS como máximo.
 - Nada de efectos de suspense, golpes de tensión, llantos, sirenas ni sonidos de niños. La salvaguarda manda sobre la ambientación.
 
 ## Arte (carpeta `../arte/`)
@@ -64,7 +64,7 @@ Las **camas en bucle** empalman sin corte (la cola de reverberación está envue
 | `portada-show-1400.jpg` | Versión liviana para web y prensa |
 | `youtube-imagen-fija-1280x720.jpg` | Imagen fija de los videos que YouTube crea desde el RSS |
 | `youtube-banner-lista-1920x1080.jpg` | Portada de la lista de reproducción del podcast |
-| `episodios/T01E00…E10-arte-3000.jpg` | Arte por episodio (número + título) |
+| `episodios/T01E00…E12-arte-3000.jpg` | Arte por episodio (número + título) |
 | `audiograma-plantilla-1080x1920.png` | Fondo para clips verticales; franja libre para la onda entre y = 1510 y 1680 px |
 | `audiograma-demo-15s.mp4` | Ejemplo terminado: plantilla + onda animada + cama de promo de 15 s |
 

@@ -59,21 +59,29 @@ Duración de lectura: unas 140 palabras por minuto. Los ganchos de 30 s tienen e
 - **B · Dato:** «La medida más eficaz contra el abuso en colegios, clubes y parroquias no cuesta un dólar: que ningún adulto quede nunca a solas con un niño. Donde esa regla no está escrita, no se aplica.»
 - **C · Pregunta:** «¿Sabes si el entrenador de tu hijo puede quedarse a solas con él? ¿Sabes a quién se avisa si alguien denuncia? Cuatro preguntas en recepción te dicen si ese lugar protege o solo promete.»
 
-### E07 · Los que se van y los que se quedan
+### E07 · 17 de 647
+- **B · Dato:** «Seiscientas cuarenta y siete denuncias de violencia sexual en escuelas de Ecuador entre 2020 y 2022. Diecisiete llegaron a juicio. Una terminó en condena.»
+- **C · Pregunta:** «Si una niña denunciara a un docente en la escuela de tu hijo, ¿sabes qué pasaría al día siguiente? ¿Quién la acompaña? ¿Dónde estudia ella? ¿Dónde da clases él?»
+
+### E08 · Los que se van y los que se quedan
 - **B · Dato:** «Entre un cuarto y un tercio de la población migrante venezolana son niñas, niños y adolescentes. Y dos de cada tres familias en ruta con niños declaran riesgos de protección en su paso por Centroamérica y México.»
 - **C · Pregunta:** «Cuando mamá o papá migran, ¿quién cuida a los que se quedan? ¿Y quién cuida a quien cuida?»
 
-### E08 · La primera causa *(sin cama musical en el gancho; colchón de aviso o seco)*
+### E09 · El perfil que buscan
+- **B · Dato:** «Trescientos cinco homicidios de menores de edad en Ecuador en solo seis meses de 2026. Muchas de esas historias empezaron con una conversación amable.»
+- **C · Pregunta:** «¿Quién le ha dicho a tu hijo, este mes, que tiene futuro? Si no fuiste tú, puede que alguien ya se lo esté diciendo con otra intención.»
+
+### E10 · La primera causa *(sin cama musical en el gancho; colchón de aviso o seco)*
 - **B · Dato:** «En Ecuador, entre los diez y los catorce años, la primera causa de muerte no es un accidente ni una enfermedad. Hoy hablamos de eso con cuidado, y con algo que sí protege.»
 - **C · Pregunta:** «¿Le has preguntado alguna vez a un niño de doce años cómo está, y de verdad, no de pasada? Hoy aprendemos a hacer esa pregunta. Y a sostener la respuesta.»
 
-### E09 · Cuatro partos al día
+### E11 · Cuatro partos al día
 - **B · Dato:** «1.388 niñas de entre diez y catorce años dieron a luz en Ecuador en 2025, según el INEC. En Ecuador, una niña de esa edad no puede consentir. Cada uno de esos partos es la prueba de un delito.»
 - **C · Pregunta:** «¿Por qué decimos “embarazo adolescente” cuando hablamos de una niña de doce años? Las palabras que elegimos deciden a quién vemos y a quién dejamos de ver.»
 
-### E10 · El adulto que mira
+### E12 · El adulto que mira
 - **B · Dato:** «Una cohorte de seis sesiones forma a veinticinco adultos. No produce una foto conmovedora ni un rescate. Produce veinticinco personas que la próxima vez van a saber qué hacer.»
-- **C · Pregunta:** «Diez episodios después, ¿qué vas a hacer distinto? No hace falta ser experto. Hace falta una decisión.»
+- **C · Pregunta:** «Doce episodios después, ¿qué vas a hacer distinto? No hace falta ser experto. Hace falta una decisión.»
 
 ---
 
@@ -84,17 +92,19 @@ Formato del spot de 15 s: **gancho (7 s) → llamada a la acción (5 s) → audi
 
 | Ep. | Spot 30 s | Spot 15 s |
 |---|---|---|
-| E00 | «Casi nueve de cada diez veces, quien agrede a un niño es de su círculo cercano. El peligro no toca el timbre: ya está dentro. Adulto Protector: doce minutos cada martes para aprender a proteger a un niño de tu entorno. Escúchalo en Spotify y YouTube. Si hay riesgo inmediato, 911 o ECU 911.» | «El peligro no toca el timbre. Ya está dentro. Adulto Protector, el podcast de SOS Infante. Cada martes en Spotify.» |
+| E00 | «Casi nueve de cada diez veces, quien agrede a un niño es de su círculo cercano. El peligro no toca el timbre: ya está dentro. #TienesQueCreerme. Adulto Protector: doce minutos cada martes para aprender a proteger a un niño de tu entorno. Escúchalo en Spotify y YouTube. Si hay riesgo inmediato, 911 o ECU 911.» | «El peligro no toca el timbre. Ya está dentro. Adulto Protector, el podcast de SOS Infante. Cada martes en Spotify.» |
 | E01 | «No hables con extraños: el consejo que nos dieron a todos apunta al lugar equivocado. En casi nueve de cada diez casos el agresor es alguien conocido. Hoy, tres acuerdos para tu familia. Adulto Protector, episodio uno. En Spotify y YouTube. Riesgo inmediato: 911 o ECU 911.» | «Cambia “no hables con extraños” por esto: en esta casa no hay secretos con adultos. Episodio uno de Adulto Protector.» |
 | E02 | «Volver a mojar la cama, rechazar a una persona, una caída brusca de notas. Una señal a los cuatro años no se parece a una a los catorce. Hoy: qué mirar, edad por edad. Adulto Protector, en Spotify y YouTube. Riesgo inmediato: 911 o ECU 911.» | «La señal no es una conducta: es un cambio. Señales edad por edad, en Adulto Protector.» |
 | E03 | «Un niño que cuenta algo suele hacerlo una sola vez. Lo que digas en los primeros noventa segundos decide si vuelve a hablar. Qué decir, qué no decir y qué hacer en las primeras 24 horas. Adulto Protector. Riesgo inmediato: 911 o ECU 911.» | «Te creo. No es tu culpa. Hiciste bien en contármelo. Las primeras 24 horas, en Adulto Protector.» |
 | E04 | «“A mí me pegaron y no salí tan mal.” Hoy no discutimos esa frase: la entendemos. Y te damos cinco formas de poner límites sin golpes. Adulto Protector, en Spotify y YouTube. Riesgo inmediato: 911 o ECU 911.» | «Treinta segundos antes de reaccionar. Crianza sin golpes, en Adulto Protector.» |
 | E05 | «Un chat de videojuego, un regalo, un secreto. Así empieza el grooming. Y si llega la sextorsión, el primer impulso, pagar o ceder, es el que más daña. Los cuatro pasos de la primera hora, en Adulto Protector. Riesgo inmediato: 911 o ECU 911.» | «No es tu culpa. No estás en problemas. Esto se arregla. Grooming y sextorsión, en Adulto Protector.» |
 | E06 | «Cuatro preguntas hechas en recepción revelan si un colegio, un club o una parroquia protegen de verdad a tu hijo. Y una regla que no cuesta nada: nunca a solas. Adulto Protector. Riesgo inmediato: 911 o ECU 911.» | «Si se ofenden por la pregunta, ya te respondieron. Cuatro preguntas en recepción, en Adulto Protector.» |
-| E07 | «Un tercio de quienes migran son niños. Y los que se quedan con la abuela no aparecen en ninguna estadística. Siete cosas que se preparan en una tarde antes de salir. Adulto Protector, desde Miami, Quito y Valera. Riesgo inmediato: 911 o ECU 911.» | «Un código familiar: una palabra que significa “ven por mí”. Niñez migrante, en Adulto Protector.» |
-| E08 | «Preguntar no mete la idea: alivia. Cómo preguntarle a un adolescente si está pensando en hacerse daño, y qué hacer con la respuesta. Adulto Protector. Si estás en riesgo: 988 en Estados Unidos, ECU 911 en Ecuador, 911 en Venezuela.» *(sin cama; voz sobre colchón de aviso)* | «Preguntar no induce. Alivia. Salud mental adolescente, en Adulto Protector. En EE. UU., 988.» |
-| E09 | «1.388 niñas de diez a catorce años fueron madres en Ecuador en 2025. No es embarazo adolescente: es la prueba de un delito. El mapa, las palabras y lo que puede hacer un adulto. Adulto Protector. Riesgo inmediato: 911 o ECU 911.» | «Una niña embarazada no es un embarazo adolescente. Cuatro partos al día, en Adulto Protector.» |
-| E10 | «En casi todos los casos había un adulto cerca que no supo qué estaba viendo. Eso se entrena en seis sesiones. Cierre de temporada: cómo convertirte en adulto protector. En Spotify y YouTube. Riesgo inmediato: 911 o ECU 911.» | «No necesitas ser experto. Necesitas decidir. Hazte adulto protector.» |
+| E07 | «De 647 denuncias de abuso en escuelas, 17 llegaron a juicio. Una terminó en condena. El caso de Paola Guzmán Albarracín y lo que una comunidad escolar puede pedir hoy. Adulto Protector. Riesgo inmediato: 911 o ECU 911.» | «Denunciar sin acompañamiento casi no sirve. 17 de 647, en Adulto Protector.» |
+| E08 | «Un tercio de quienes migran son niños. Y los que se quedan con la abuela no aparecen en ninguna estadística. Siete cosas que se preparan en una tarde antes de salir. Adulto Protector, desde Miami, Quito y Valera. Riesgo inmediato: 911 o ECU 911.» | «Un código familiar: una palabra que significa “ven por mí”. Niñez migrante, en Adulto Protector.» |
+| E09 | «Nadie lo secuestró: le hicieron una oferta. El perfil que buscan las bandas y la trata, las señales en casa y cinco señales de una oferta de trabajo falsa. Adulto Protector. Riesgo inmediato: 911 o ECU 911.» | «Lo que le ofrecen no es dinero: es pertenecer. El perfil que buscan, en Adulto Protector.» |
+| E10 | «Preguntar no mete la idea: alivia. Cómo preguntarle a un adolescente si está pensando en hacerse daño, y qué hacer con la respuesta. Adulto Protector. Si estás en riesgo: 988 en Estados Unidos, ECU 911 en Ecuador, 911 en Venezuela.» *(sin cama; voz sobre colchón de aviso)* | «Preguntar no induce. Alivia. Salud mental adolescente, en Adulto Protector. En EE. UU., 988.» |
+| E11 | «1.388 niñas de diez a catorce años fueron madres en Ecuador en 2025. No es embarazo adolescente: es la prueba de un delito. El mapa, las palabras y lo que puede hacer un adulto. Adulto Protector. Riesgo inmediato: 911 o ECU 911.» | «Una niña embarazada no es un embarazo adolescente. Cuatro partos al día, en Adulto Protector.» |
+| E12 | «En casi todos los casos había un adulto cerca que no supo qué estaba viendo. Eso se entrena en seis sesiones. Cierre de temporada: cómo convertirte en adulto protector. En Spotify y YouTube. Riesgo inmediato: 911 o ECU 911.» | «No necesitas ser experto. Necesitas decidir. Hazte adulto protector.» |
 
 ---
 
@@ -108,11 +118,13 @@ Formato del spot de 15 s: **gancho (7 s) → llamada a la acción (5 s) → audi
 | E03 | «El martes que viene, la frase que cierra toda conversación sobre crianza: “a mí me pegaron y no salí tan mal”.» |
 | E04 | «Próximo martes: el peligro que tu hijo lleva en el bolsillo. Grooming y sextorsión.» |
 | E05 | «La semana que viene salimos de casa: cuatro preguntas para el colegio, el club y la parroquia.» |
-| E06 | «Próximo episodio: los niños que migran, y los que se quedan cuando sus padres se van.» |
-| E07 | «El martes que viene, el episodio más delicado de la temporada: salud mental de diez a catorce años. Lo haremos con cuidado.» |
-| E08 | «Próximo martes: cuatro partos al día. Por qué el embarazo infantil es violencia.» |
-| E09 | «Y la semana que viene cerramos la temporada con la pregunta más importante: ¿qué puedes hacer tú?» |
-| E10 | «Volvemos con la temporada 2, construida con tus preguntas.» |
+| E06 | «Próximo martes volvemos a la escuela, pero desde otro lado: qué pasa cuando una familia denuncia. 17 de 647.» |
+| E07 | «Próximo episodio: los niños que migran, y los que se quedan cuando sus padres se van.» |
+| E08 | «El martes que viene: nadie se lleva a un adolescente a la fuerza. Le hacen una oferta. El perfil que buscan.» |
+| E09 | «El martes que viene, el episodio más delicado de la temporada: salud mental de diez a catorce años. Lo haremos con cuidado.» |
+| E10 | «Próximo martes: cuatro partos al día. Por qué el embarazo infantil es violencia.» |
+| E11 | «Y la semana que viene cerramos la temporada con la pregunta más importante: ¿qué puedes hacer tú?» |
+| E12 | «Volvemos con la temporada 2, construida con tus preguntas.» |
 
 ---
 
@@ -149,6 +161,7 @@ Si hay riesgo inmediato: 911 (EE. UU. y Venezuela) · ECU 911 (Ecuador)
 ### Publicación de lanzamiento (Instagram, Facebook, LinkedIn)
 
 ```
+#TienesQueCreerme
 El peligro no toca el timbre. Ya está dentro.
 
 Casi 9 de cada 10 veces, quien agrede a un niño es alguien de su familia o de su círculo.
@@ -159,7 +172,7 @@ con una herramienta concreta para proteger a un niño de tu entorno.
 Mándaselo a alguien que cuide a un niño.
 
 Producción: Focow.
-#AdultoProtector #SOSInfante #ElPeligroNoTocaElTimbre #PrevencionDelAbuso #PodcastEnEspañol
+#AdultoProtector #SOSInfante #TienesQueCreerme #PrevencionDelAbuso #PodcastEnEspañol
 ```
 
 ### Copy semanal (plantilla)
@@ -172,15 +185,15 @@ Episodio [N] de Adulto Protector: [título]. [Qué te llevas, 1 línea].
 
 🎧 Spotify y YouTube · enlace en la bio
 💬 Pregunta de la semana: [pregunta]
-#AdultoProtector #SOSInfante [2–3 hashtags del episodio]
+#AdultoProtector #TienesQueCreerme #SOSInfante [1–2 hashtags del episodio]
 ```
 
 ### Correo a la base de SOS Infante (lanzamiento)
 
-**Asunto:** El peligro no toca el timbre (nuevo podcast de SOS Infante)
+**Asunto:** #TienesQueCreerme: el nuevo podcast de SOS Infante
 **Preencabezado:** 12 minutos cada martes para proteger a un niño de tu entorno.
 
-> Hoy lanzamos **Adulto Protector**, el podcast de SOS Infante. Cada martes tomamos un caso documentado, con datos de la Fiscalía, el INEC, UNICEF o Cecodap, y lo convertimos en una herramienta práctica: qué señales mirar, qué decir si un niño te cuenta algo, cómo responder al grooming, cómo poner límites sin golpes.
+> Hoy lanzamos **Adulto Protector**, el podcast de SOS Infante, con su primera temporada: **#TienesQueCreerme**, doce episodios. Cada martes tomamos un caso documentado, con datos de la Fiscalía, el INEC, UNICEF o Cecodap, y lo convertimos en una herramienta práctica: qué señales mirar, qué decir si un niño te cuenta algo, cómo responder al grooming, cómo poner límites sin golpes.
 >
 > Empieza por el episodio 1, «El peligro no toca el timbre». Y si te sirve, reenvía este correo a una persona que cuide a un niño.
 >

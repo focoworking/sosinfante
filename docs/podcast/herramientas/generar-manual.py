@@ -226,15 +226,15 @@ def cover(c, doc):
     c.setFont('Sans-B', 46); c.drawString(LM, H * 0.40, 'ADULTO')
     c.drawString(LM, H * 0.40 - 50, 'PROTECTOR')
     c.setFillColor(TEAL); c.setFont('Sans-B', 16)
-    c.drawString(LM, H * 0.40 - 84, 'Temporada 1 · «El peligro no toca el timbre»')
+    c.drawString(LM, H * 0.40 - 84, 'Temporada 1 · #TienesQueCreerme')
     c.setFillColor(colors.white); c.setFont('Sans', 12)
-    c.drawString(LM, H * 0.40 - 108, 'Tráiler + 10 episodios · guiones, fichas, metadatos y hojas de control')
+    c.drawString(LM, H * 0.40 - 108, 'Previa + tráiler + 12 episodios · guiones, fichas, metadatos y hojas de control')
     c.setFont('Sans', 10); c.setFillColor(colors.HexColor('#9FC9D0'))
     c.drawString(LM, 30 * mm, 'El podcast de SOS Infante')
     c.setFillColor(colors.white); c.setFont('Sans-B', 12)
     c.drawString(LM, 22 * mm, 'Producción integral: Focow')
     c.setFont('Sans', 9); c.setFillColor(colors.HexColor('#9FC9D0'))
-    c.drawRightString(W - RM, 22 * mm, 'Diciembre 2026 · v1')
+    c.drawRightString(W - RM, 22 * mm, 'Diciembre 2026 · v2')
     c.restoreState()
 
 def normal(c, doc):
@@ -287,7 +287,7 @@ story += [PageBreak(), Marker('Índice'), Paragraph('Índice', S['h1']), toc]
 
 # 1 Cómo usar
 story += H1('Cómo usar este manual', 'SECCIÓN 1')
-story += md('''Este documento contiene **todo lo necesario para producir los 11 episodios** de la temporada 1 sin abrir otro archivo: reglas, ficha técnica, flujo de trabajo, cómo publicar y, por cada episodio, su ficha de metadatos, su guion listo para cabina y sus hojas de control.
+story += md('''Este documento contiene **todo lo necesario para producir la previa, el tráiler y los 12 episodios** de la temporada 1 sin abrir otro archivo: reglas, ficha técnica, flujo de trabajo, cómo publicar y, por cada episodio, su ficha de metadatos, su guion listo para cabina y sus hojas de control.
 
 **Orden de trabajo por episodio:**
 
@@ -314,7 +314,7 @@ story += md('''Todos los episodios siguen la misma estructura. La audiencia apre
 story.append(mdtable([['Bloque', 'Tiempo aprox.', 'Contenido'],
                       ['Gancho', '0:00–0:40', 'Escena o pregunta. Cama musical suave. Sin datos todavía.'],
                       ['Cortinilla + presentación', '0:40–0:50', '«Soy [nombre] y esto es Adulto Protector, el podcast de SOS Infante.»'],
-                      ['Aviso de contenido', '0:50–1:10', 'Texto fijo. En E08, versión reforzada con líneas de ayuda.'],
+                      ['Aviso de contenido', '0:50–1:10', 'Texto fijo. En E10, versión reforzada con líneas de ayuda.'],
                       ['Respuesta directa (AEO)', '1:10–2:00', 'La pregunta del episodio, respondida en 40–60 palabras.'],
                       ['El dato', '2:00–5:00', 'Cifra + organismo + año. Siempre igual que en la web.'],
                       ['Qué significa', '5:00–8:00', 'Por qué importa, qué mecanismo revela.'],
@@ -402,6 +402,23 @@ story.append(mdtable([['#', 'Fecha', 'Título', 'Duración']] +
                      [CW * 0.06, CW * 0.14, CW * 0.66, CW * 0.14]))
 story += md(read('calendario.md'), skip_h1=True)
 
+# 7b Previa
+pv = read('previa/T01-previa-presentacion.md')
+STATE['cur'] = 'T01 · Previa — Presentación'
+story += H1('Previa · Presentación de Adulto Protector', 'PREVIA · MARTES 5 DE ENERO DE 2027 · 4:45–5:00')
+story += [Paragraph('FICHA DE LA PREVIA', S['kicker'])] + md(pv, skip_h1=True)
+story += [PageBreak(), Paragraph('HOJAS DE CONTROL · PREVIA', S['kicker'])]
+story += checklist('Antes de grabar', [
+    ('Nombre y presentación de una línea del presentador completados', 'Guion'),
+    ('Revisión técnica SOS Infante aprobada', 'Cuenta'),
+    ('Cifras verificadas contra los casos fuente', 'Guion')])
+story += checklist('Grabación, edición y publicación', [
+    ('Grabado, editado y masterizado a −16 LUFS / ≤ −1 dBTP', 'Audio'),
+    ('Cues de identidad sonora en su lugar', 'Audio'),
+    ('Publicada como bonus el 5 de enero a las 06:00 + YouTube público', 'Distribución'),
+    ('Pregunta de comunidad, encuesta y #TienesQueCreerme activos', 'Comunidad')])
+story += [CondPageBreak(110 * mm)] + take_log()
+
 # 8 Episodios
 for e in eps:
     t = read(e['archivo'])
@@ -426,7 +443,7 @@ for e in eps:
         ('Cifras del guion verificadas contra los casos fuente en sosinfante.org', 'Guion'),
         ('Revisión técnica SOS Infante (psicología / legal) aprobada', 'Cuenta'),
         ('Pronunciación de cifras y nombres propios ensayada', 'Voz'),
-    ] + ([('Líneas de ayuda de cada país verificadas esta semana', 'Cuenta')] if e['episodio'] == 8 else []))
+    ] + ([('Líneas de ayuda de cada país verificadas esta semana', 'Cuenta')] if e['episodio'] == 10 else []))
     story += checklist('Grabación y edición', [
         ('Grabado con 30 s de silencio de sala', 'Audio'),
         ('Editado: errores, silencios, respiraciones', 'Audio'),

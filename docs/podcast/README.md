@@ -1,27 +1,28 @@
 # Adulto Protector — el podcast de SOS Infante
 
-**Temporada 1: «El peligro no toca el timbre»** · 11 episodios (tráiler + 10) · solo audio · Spotify primero, YouTube y YouTube Music por RSS.
+**Temporada 1: #TienesQueCreerme** · previa + tráiler + 12 episodios · solo audio · Spotify primero, YouTube y YouTube Music por RSS.
 **Producción integral: Focow.** Estrategia, guion, dirección, grabación, edición, mezcla, metadatos, distribución, comunidad y medición.
 
 ```
 docs/podcast/
 ├── README.md                    estrategia, formato, distribución, 360, comunidad, KPIs
-├── Adulto-Protector-Manual-de-Produccion-T01.pdf   manual para producir los episodios (94 págs.)
+├── Adulto-Protector-Manual-de-Produccion-T01.pdf   manual para producir los episodios (117 págs., incluye la previa)
 ├── previa/                      episodio de presentación (5 ene): guion .md + PDF de cabina
 ├── ganchos-y-promos.md          ganchos alternativos, promos 30/15 s, avances y kit de conexión
 ├── audio/                       identidad sonora: audio logo, cortinillas, camas, separadores, promos, maqueta
 ├── arte/                        portada, YouTube, arte por episodio, plantilla y demo de audiograma
 ├── herramientas/generar-manual.py                 regenera el PDF desde los .md (python3 generar-manual.py <repo> <salida.pdf>)
+├── herramientas/generar-episodios-json.js         regenera episodios.json y schema-podcast.jsonld (node generar-episodios-json.js . .)
 ├── metadatos-serie.md           ficha del show: títulos, descripciones, categorías, keywords, arte
 ├── salvaguarda-y-produccion.md  reglas editoriales, ficha técnica de audio, flujo Focow
 ├── calendario.md                lanzamiento, cadencia, piezas por semana
-├── episodios.json               metadatos de los 11 episodios en un solo archivo (carga masiva / web / schema)
+├── episodios.json               metadatos del tráiler y los 12 episodios en un solo archivo (carga masiva / web / schema)
 ├── schema-podcast.jsonld        PodcastSeries + PodcastEpisode para la futura página /podcast/
 └── episodios/
     ├── T01E00-trailer.md
     ├── T01E01-el-peligro-no-toca-el-timbre.md
     ├── …
-    └── T01E10-el-adulto-que-mira.md
+    └── T01E12-el-adulto-que-mira.md
 ```
 
 Cada archivo de episodio trae: metadatos listos para pegar en Spotify for Creators y YouTube Studio, capítulos, palabras clave, hashtags, pregunta de comunidad, encuesta, clips para redes y **guion completo para locución**.
@@ -51,6 +52,8 @@ Cada archivo de episodio trae: metadatos listos para pegar en Spotify for Creato
 
 ## 2. Arco de la temporada
 
+**Concepto: #TienesQueCreerme.** Es la frase que un niño dice, o no se atreve a decir, cuando cuenta lo que le pasa. Toda la temporada gira alrededor de la respuesta adulta: «te creo» (E03). Cada episodio muestra un lugar donde esa frase choca con un adulto, una institución o un sistema que duda, y qué hacer para que no choque. El hashtag funciona como marca de temporada, pregunta de comunidad («¿a quién no le creyeron?», moderado) y gancho de búsqueda en TikTok, Instagram y YouTube Shorts.
+
 Cada episodio responde **una** pregunta que la gente ya busca, y remite a **una** página de la web.
 
 | # | Título | Pregunta que responde | Página de la web |
@@ -62,12 +65,14 @@ Cada episodio responde **una** pregunta que la gente ya busca, y remite a **una*
 | 04 | «A mí me pegaron y no salí tan mal» | ¿Pegar educa? ¿Qué hago en su lugar? | `/casos-reales/a-mi-me-pegaron/` |
 | 05 | El peligro en el bolsillo | ¿Qué es el grooming y la sextorsión? | `/casos-reales/grooming-ecuador/` |
 | 06 | Cuatro preguntas en recepción | ¿Es seguro el colegio, el club, la iglesia? | `/casos-reales/cuatro-preguntas-institucion/` |
-| 07 | Los que se van y los que se quedan | ¿Qué riesgos corre la niñez migrante? | `/casos-reales/ninez-en-movimiento/` |
-| 08 | La primera causa | ¿Cómo hablo de suicidio con mi hijo? | `/casos-reales/primera-causa-10-14/` |
-| 09 | Cuatro partos al día | ¿Por qué el embarazo infantil es violencia? | `/casos-reales/ecuador-1388-ninas-madres/` |
-| 10 | El adulto que mira | ¿Qué puedo hacer yo? | `/casos-reales/adulto-protector-que-es/` |
+| 07 | 17 de 647 | ¿Qué pasa si denuncio un abuso en la escuela? | `/casos-reales/dos-coma-seis-por-ciento/` |
+| 08 | Los que se van y los que se quedan | ¿Qué riesgos corre la niñez migrante? | `/casos-reales/ninez-en-movimiento/` |
+| 09 | El perfil que buscan | ¿Cómo captan a los adolescentes las bandas y la trata? | `/casos-reales/reclutamiento-adolescentes/` |
+| 10 | La primera causa | ¿Cómo hablo de suicidio con mi hijo? | `/casos-reales/primera-causa-10-14/` |
+| 11 | Cuatro partos al día | ¿Por qué el embarazo infantil es violencia? | `/casos-reales/ecuador-1388-ninas-madres/` |
+| 12 | El adulto que mira | ¿Qué puedo hacer yo? | `/casos-reales/adulto-protector-que-es/` |
 
-El arco va de **mirar** (1–2) a **actuar** (3–4), a **entornos** (5–7), a **lo más duro** (8–9) y cierra en **sumarse** (10). El último episodio es el embudo: voluntariado, cohorte de 6 sesiones, donación.
+El arco va de **mirar** (1–2) a **actuar** (3–4), a **entornos** (5–9: pantalla, instituciones, escuela y justicia, migración, reclutamiento), a **lo más duro** (10–11) y cierra en **sumarse** (12). El último episodio es el embudo: voluntariado, cohorte de 6 sesiones, donación.
 
 ---
 

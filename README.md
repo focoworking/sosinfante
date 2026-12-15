@@ -17,7 +17,7 @@ npx serve site         # o cualquier servidor estático
 - `docs/modelo-negocio.md` — marketplace, centro de acopio Miami, unit economics y ruta aduanera.
 - `docs/motor-de-captacion.md` — motor voluntario → donante → embajador con benchmarks 2026.
 - `docs/reconstruccion-y-proyeccion.md` — auditoría del sitio 2022, plan de migración sin perder SEO y proyección de resultados.
-- `docs/podcast/` — podcast «Adulto Protector» T01 (producción Focow): estrategia 360, metadatos, 11 guiones, calendario, JSON y schema.
+- `docs/podcast/` — podcast «Adulto Protector» T01 #TienesQueCreerme (producción Focow): estrategia 360, metadatos, previa + tráiler + 12 guiones, calendario, JSON y schema.
 
 ## Antes de publicar
 

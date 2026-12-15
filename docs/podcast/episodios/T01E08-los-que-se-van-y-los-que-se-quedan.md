@@ -1,14 +1,14 @@
-# T01E07 · Los que se van y los que se quedan
+# T01E08 · Los que se van y los que se quedan
 
 ## Metadatos
 
 | Campo | Valor |
 |---|---|
 | Título (Spotify / Apple) | Niñez migrante: los riesgos de los que se van y de los que se quedan |
-| Título YouTube | Migrar con niños: 7 cosas para preparar en una tarde (y los hijos que se quedan) | Adulto Protector #7 |
-| Temporada / episodio | 1 / 7 |
+| Título YouTube | Migrar con niños: 7 cosas para preparar en una tarde (y los hijos que se quedan) | Adulto Protector #8 |
+| Temporada / episodio | 1 / 8 |
 | Duración objetivo | 13 min |
-| Publicación | Martes 9 de febrero de 2027, 06:00 |
+| Publicación | Martes 16 de febrero de 2027, 06:00 |
 | Casos fuente | https://www.sosinfante.org/casos-reales/ninez-en-movimiento/ · https://www.sosinfante.org/casos-reales/viajar-no-acompanado/ · https://www.sosinfante.org/casos-reales/familia-en-ruta/ · https://www.sosinfante.org/casos-reales/quienes-quedan-atras/ |
 | CTA | https://www.sosinfante.org/acopio/ · https://www.sosinfante.org/sedes/miami/ |
 

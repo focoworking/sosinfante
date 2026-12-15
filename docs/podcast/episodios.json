@@ -5,7 +5,7 @@
   "idioma": "es",
   "temporada": {
     "numero": 1,
-    "nombre": "El peligro no toca el timbre"
+    "nombre": "#TienesQueCreerme"
   },
   "web": "https://www.sosinfante.org/podcast/",
   "episodios": [
@@ -19,7 +19,7 @@
       "fecha": "2027-01-12",
       "hora": "06:00 America/Guayaquil",
       "duracion_objetivo": "1:45",
-      "descripcion": "El peligro no toca el timbre: en casi nueve de cada diez casos, quien agrede a un niño es de su familia o de su círculo. Adulto Protector es el podcast de SOS Infante que, cada martes y en doce minutos, te da una herramienta concreta para proteger a un niño de tu entorno. Datos reales de Ecuador, Venezuela y Miami; producido por Focow.",
+      "descripcion": "El peligro no toca el timbre: en casi nueve de cada diez casos, quien agrede a un niño es de su familia o de su círculo. Adulto Protector es el podcast de SOS Infante que, cada martes y en doce minutos, te da una herramienta concreta para proteger a un niño de tu entorno. Temporada 1: #TienesQueCreerme, doce episodios. Datos reales de Ecuador, Venezuela y Miami; producido por Focow.",
       "palabras_clave": [
         "adulto protector",
         "prevención del abuso infantil",
@@ -31,7 +31,7 @@
       "hashtags": [
         "#AdultoProtector",
         "#SOSInfante",
-        "#ElPeligroNoTocaElTimbre",
+        "#TienesQueCreerme",
         "#PodcastEnEspañol"
       ],
       "capitulos": [],
@@ -69,7 +69,7 @@
       ],
       "hashtags": [
         "#AdultoProtector",
-        "#ElPeligroNoTocaElTimbre",
+        "#TienesQueCreerme",
         "#PrevencionDelAbuso",
         "#Ecuador",
         "#SOSInfante"
@@ -549,10 +549,92 @@
       "temporada": 1,
       "episodio": 7,
       "tipo": "full",
-      "archivo": "episodios/T01E07-los-que-se-van-y-los-que-se-quedan.md",
-      "titulo": "Niñez migrante: los riesgos de los que se van y de los que se quedan",
-      "titulo_youtube": "Migrar con niños: 7 cosas para preparar en una tarde (y los hijos que se quedan) | Adulto Protector #7",
+      "archivo": "episodios/T01E07-17-de-647.md",
+      "titulo": "Abuso sexual en la escuela: qué pasa cuando una familia denuncia (17 de 647)",
+      "titulo_youtube": "De 647 denuncias de abuso en escuelas, 17 llegaron a juicio: el caso Paola Guzmán y qué hacer | Adulto Protector #7",
       "fecha": "2027-02-09",
+      "hora": "06:00 America/Guayaquil",
+      "duracion_objetivo": "13 min",
+      "descripcion": "De 647 denuncias de violencia sexual en escuelas ecuatorianas entre 2020 y 2022, 17 llegaron a juicio y una terminó en condena, según Human Rights Watch. Contamos el caso de Paola Guzmán Albarracín, la sentencia que cambió la regla, por qué la mitad de las familias no denuncia y qué puede pedir hoy una comunidad escolar.",
+      "palabras_clave": [
+        "abuso sexual en escuelas",
+        "violencia sexual en el sistema educativo Ecuador",
+        "denunciar abuso en el colegio",
+        "caso Paola Guzmán Albarracín",
+        "Corte Interamericana",
+        "educación sexual integral",
+        "impunidad",
+        "acompañamiento a víctimas",
+        "protocolo escolar"
+      ],
+      "hashtags": [
+        "#AdultoProtector",
+        "#TienesQueCreerme",
+        "#EscuelaSegura",
+        "#PaolaGuzmanAlbarracin",
+        "#SOSInfante"
+      ],
+      "capitulos": [
+        {
+          "t": "00:00",
+          "titulo": "Tienes que creerme"
+        },
+        {
+          "t": "00:40",
+          "titulo": "Aviso de contenido"
+        },
+        {
+          "t": "01:00",
+          "titulo": "Siete cada día"
+        },
+        {
+          "t": "02:30",
+          "titulo": "17 de 647"
+        },
+        {
+          "t": "04:00",
+          "titulo": "Vuelve al aula"
+        },
+        {
+          "t": "05:30",
+          "titulo": "El cupo como rehén"
+        },
+        {
+          "t": "07:00",
+          "titulo": "Paola cambió la regla"
+        },
+        {
+          "t": "09:00",
+          "titulo": "Qué hacer: lo que una comunidad escolar puede pedir hoy"
+        },
+        {
+          "t": "11:30",
+          "titulo": "Pregunta de la semana y cierre"
+        }
+      ],
+      "casos_fuente": [
+        "https://www.sosinfante.org/casos-reales/dos-coma-seis-por-ciento/",
+        "https://www.sosinfante.org/casos-reales/treinta-mil-novecientas-ochenta/",
+        "https://www.sosinfante.org/casos-reales/una-sentencia-historica/",
+        "https://www.sosinfante.org/casos-reales/la-destitucion-que-se-revierte/",
+        "https://www.sosinfante.org/casos-reales/el-cupo-como-rehen/"
+      ],
+      "cta": [
+        "https://www.sosinfante.org/aliados/"
+      ],
+      "pregunta_comunidad": "Si una niña denunciara a un docente en la escuela de tu hijo, ¿sabes qué pasaría al día siguiente?",
+      "utm": "utm_source={spotify|youtube|apple}&utm_medium=podcast&utm_campaign=t01&utm_content=e07",
+      "produccion": "Focow",
+      "publicador": "SOS Infante"
+    },
+    {
+      "temporada": 1,
+      "episodio": 8,
+      "tipo": "full",
+      "archivo": "episodios/T01E08-los-que-se-van-y-los-que-se-quedan.md",
+      "titulo": "Niñez migrante: los riesgos de los que se van y de los que se quedan",
+      "titulo_youtube": "Migrar con niños: 7 cosas para preparar en una tarde (y los hijos que se quedan) | Adulto Protector #8",
+      "fecha": "2027-02-16",
       "hora": "06:00 America/Guayaquil",
       "duracion_objetivo": "13 min",
       "descripcion": "Entre un cuarto y un tercio de la población migrante venezolana son niñas, niños y adolescentes, y dos de cada tres familias en ruta declaran riesgos de protección. Hablamos de quienes viajan, de quienes viajan solos y de quienes se quedan con la abuela cuando mamá y papá migran. Siete medidas que se preparan en una tarde.",
@@ -629,18 +711,101 @@
         "https://www.sosinfante.org/sedes/miami/"
       ],
       "pregunta_comunidad": "Si migraste o alguien de tu familia migró, ¿quién se quedó cuidando a los niños? ¿Qué acuerdo les hubiera servido?",
-      "utm": "utm_source={spotify|youtube|apple}&utm_medium=podcast&utm_campaign=t01&utm_content=e07",
+      "utm": "utm_source={spotify|youtube|apple}&utm_medium=podcast&utm_campaign=t01&utm_content=e08",
       "produccion": "Focow",
       "publicador": "SOS Infante"
     },
     {
       "temporada": 1,
-      "episodio": 8,
+      "episodio": 9,
       "tipo": "full",
-      "archivo": "episodios/T01E08-la-primera-causa.md",
+      "archivo": "episodios/T01E09-el-perfil-que-buscan.md",
+      "titulo": "Reclutamiento de adolescentes y trata: el perfil que buscan y la oferta falsa",
+      "titulo_youtube": "Así captan a los adolescentes: señales de reclutamiento y 5 señales de una oferta de trabajo falsa | Adulto Protector #9",
+      "fecha": "2027-02-23",
+      "hora": "06:00 America/Guayaquil",
+      "duracion_objetivo": "13 min",
+      "descripcion": "Medios de Ecuador reportaron 305 homicidios de menores de edad en el primer semestre de 2026, con el reclutamiento criminal de fondo. Nadie se lleva a un adolescente a la fuerza: le hacen una oferta. Qué perfil buscan, qué le ofrecen de verdad, las señales en casa, las cinco señales de una oferta de trabajo falsa y qué no hacer.",
+      "palabras_clave": [
+        "reclutamiento de adolescentes",
+        "reclutamiento criminal Ecuador",
+        "trata de personas menores",
+        "oferta de trabajo falsa",
+        "señales de que mi hijo está en una banda",
+        "prevención de la violencia juvenil",
+        "permanencia escolar",
+        "explotación laboral infantil"
+      ],
+      "hashtags": [
+        "#AdultoProtector",
+        "#TienesQueCreerme",
+        "#PrevencionDeLaViolencia",
+        "#TrataDePersonas",
+        "#SOSInfante"
+      ],
+      "capitulos": [
+        {
+          "t": "00:00",
+          "titulo": "Nadie lo secuestró"
+        },
+        {
+          "t": "00:40",
+          "titulo": "Aviso de contenido"
+        },
+        {
+          "t": "01:00",
+          "titulo": "305 en seis meses"
+        },
+        {
+          "t": "02:30",
+          "titulo": "El perfil que buscan"
+        },
+        {
+          "t": "04:00",
+          "titulo": "Lo que le ofrecen no es dinero"
+        },
+        {
+          "t": "05:30",
+          "titulo": "Señales en casa"
+        },
+        {
+          "t": "07:00",
+          "titulo": "La oferta falsa: cinco señales"
+        },
+        {
+          "t": "09:00",
+          "titulo": "El chico que capta a otros"
+        },
+        {
+          "t": "10:30",
+          "titulo": "Qué hacer y qué no hacer"
+        },
+        {
+          "t": "11:40",
+          "titulo": "Pregunta de la semana y cierre"
+        }
+      ],
+      "casos_fuente": [
+        "https://www.sosinfante.org/casos-reales/reclutamiento-adolescentes/",
+        "https://www.sosinfante.org/casos-reales/la-promesa-de-empleo/",
+        "https://www.sosinfante.org/casos-reales/ninos-arrastradores/"
+      ],
+      "cta": [
+        "https://www.sosinfante.org/voluntariado/"
+      ],
+      "pregunta_comunidad": "¿Dónde puede sentir un adolescente de tu barrio que su nombre importa, aparte de su casa?",
+      "utm": "utm_source={spotify|youtube|apple}&utm_medium=podcast&utm_campaign=t01&utm_content=e09",
+      "produccion": "Focow",
+      "publicador": "SOS Infante"
+    },
+    {
+      "temporada": 1,
+      "episodio": 10,
+      "tipo": "full",
+      "archivo": "episodios/T01E10-la-primera-causa.md",
       "titulo": "Cómo preguntarle a tu hijo si está pensando en hacerse daño: salud mental de 10 a 14 años",
-      "titulo_youtube": "Salud mental adolescente: cómo preguntar, qué hacer y qué protege | Adulto Protector #8",
-      "fecha": "2027-02-16",
+      "titulo_youtube": "Salud mental adolescente: cómo preguntar, qué hacer y qué protege | Adulto Protector #10",
+      "fecha": "2027-03-02",
       "hora": "06:00 America/Guayaquil",
       "duracion_objetivo": "13 min",
       "descripcion": "Entre los 10 y los 14 años, el suicidio es la primera causa de muerte en Ecuador según el INEC, y la edad del punto crítico es más temprana de lo que casi todos creen. Preguntar no induce: alivia. Cómo hacer la pregunta, qué hacer con la respuesta y los cuatro factores que protegen, ninguno de los cuales exige un hospital.",
@@ -718,18 +883,18 @@
         "https://www.sosinfante.org/proyectos/shungo-corazon/"
       ],
       "pregunta_comunidad": "¿Quién fue la persona con la que podías hablar de verdad cuando tenías 12 años?",
-      "utm": "utm_source={spotify|youtube|apple}&utm_medium=podcast&utm_campaign=t01&utm_content=e08",
+      "utm": "utm_source={spotify|youtube|apple}&utm_medium=podcast&utm_campaign=t01&utm_content=e10",
       "produccion": "Focow",
       "publicador": "SOS Infante"
     },
     {
       "temporada": 1,
-      "episodio": 9,
+      "episodio": 11,
       "tipo": "full",
-      "archivo": "episodios/T01E09-cuatro-partos-al-dia.md",
+      "archivo": "episodios/T01E11-cuatro-partos-al-dia.md",
       "titulo": "Embarazo infantil en Ecuador: 1.388 niñas madres y por qué no es «embarazo adolescente»",
-      "titulo_youtube": "1.388 niñas de 10 a 14 años fueron madres en Ecuador en 2025: lo que ese dato significa | Adulto Protector #9",
-      "fecha": "2027-02-23",
+      "titulo_youtube": "1.388 niñas de 10 a 14 años fueron madres en Ecuador en 2025: lo que ese dato significa | Adulto Protector #11",
+      "fecha": "2027-03-09",
       "hora": "06:00 America/Guayaquil",
       "duracion_objetivo": "12 min",
       "descripcion": "En 2025 hubo 1.388 nacimientos de madres de 10 a 14 años en Ecuador, según el INEC: casi cuatro partos al día. Es la tasa más baja desde 2006 y sigue siendo una emergencia, porque cada uno es la prueba de un delito. Por qué el lenguaje importa, por qué la Amazonía triplica la media y qué puede hacer un adulto.",
@@ -802,18 +967,18 @@
         "https://www.sosinfante.org/proyectos/embarazo-infantil/"
       ],
       "pregunta_comunidad": "¿Qué expresión has escuchado en tu entorno que esconde lo que realmente pasó? Ayúdanos a hacer la lista.",
-      "utm": "utm_source={spotify|youtube|apple}&utm_medium=podcast&utm_campaign=t01&utm_content=e09",
+      "utm": "utm_source={spotify|youtube|apple}&utm_medium=podcast&utm_campaign=t01&utm_content=e11",
       "produccion": "Focow",
       "publicador": "SOS Infante"
     },
     {
       "temporada": 1,
-      "episodio": 10,
+      "episodio": 12,
       "tipo": "full",
-      "archivo": "episodios/T01E10-el-adulto-que-mira.md",
+      "archivo": "episodios/T01E12-el-adulto-que-mira.md",
       "titulo": "Qué es un adulto protector y cómo convertirte en uno (cierre de temporada)",
-      "titulo_youtube": "Cómo ayudar a prevenir el abuso infantil sin ser experto: hazte adulto protector | Adulto Protector #10",
-      "fecha": "2027-03-02",
+      "titulo_youtube": "Cómo ayudar a prevenir el abuso infantil sin ser experto: hazte adulto protector | Adulto Protector #12",
+      "fecha": "2027-03-16",
       "hora": "06:00 America/Guayaquil",
       "duracion_objetivo": "12 min",
       "descripcion": "En casi todos los casos de esta temporada había un adulto cerca que no supo qué estaba viendo. Eso se entrena en seis sesiones. Cerramos con el método Adulto Protector, cómo ayudar sin ser experto, qué paga una donación de 40 dólares y cinco reglas para compartir un caso sin hacer daño.",
@@ -833,7 +998,7 @@
         "#YoSoyAdultoProtector",
         "#Voluntariado",
         "#SOSInfante",
-        "#ElPeligroNoTocaElTimbre"
+        "#TienesQueCreerme"
       ],
       "capitulos": [
         {
@@ -842,7 +1007,7 @@
         },
         {
           "t": "00:40",
-          "titulo": "Lo que aprendimos en diez episodios"
+          "titulo": "Lo que aprendimos en doce episodios"
         },
         {
           "t": "02:30",
@@ -886,7 +1051,7 @@
         "https://www.sosinfante.org/dona/"
       ],
       "pregunta_comunidad": "¿Qué tema quieres que tratemos en la temporada 2?",
-      "utm": "utm_source={spotify|youtube|apple}&utm_medium=podcast&utm_campaign=t01&utm_content=e10",
+      "utm": "utm_source={spotify|youtube|apple}&utm_medium=podcast&utm_campaign=t01&utm_content=e12",
       "produccion": "Focow",
       "publicador": "SOS Infante"
     }

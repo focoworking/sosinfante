@@ -13,10 +13,10 @@
 | UTM | `utm_source={plataforma}&utm_medium=podcast&utm_campaign=t01&utm_content=e00` |
 
 **Descripción Spotify (≤ 3 frases):**
-El peligro no toca el timbre: en casi nueve de cada diez casos, quien agrede a un niño es de su familia o de su círculo. Adulto Protector es el podcast de SOS Infante que, cada martes y en doce minutos, te da una herramienta concreta para proteger a un niño de tu entorno. Datos reales de Ecuador, Venezuela y Miami; producido por Focow.
+El peligro no toca el timbre: en casi nueve de cada diez casos, quien agrede a un niño es de su familia o de su círculo. Adulto Protector es el podcast de SOS Infante que, cada martes y en doce minutos, te da una herramienta concreta para proteger a un niño de tu entorno. Temporada 1: #TienesQueCreerme, doce episodios. Datos reales de Ecuador, Venezuela y Miami; producido por Focow.
 
 **Palabras clave:** adulto protector, prevención del abuso infantil, podcast para padres, violencia infantil, protección de la niñez, SOS Infante
-**Hashtags:** #AdultoProtector #SOSInfante #ElPeligroNoTocaElTimbre #PodcastEnEspañol
+**Hashtags:** #AdultoProtector #SOSInfante #TienesQueCreerme #PodcastEnEspañol
 
 **Pregunta de comunidad (Spotify Q&A):** ¿Quién fue el adulto que te cuidó cuando eras niña o niño? Una palabra para describirlo.
 **Encuesta:** ¿Desde dónde nos escuchas? · Ecuador · Venezuela · Estados Unidos · Otro país
@@ -49,6 +49,8 @@ Cada martes, en unos doce minutos, tomamos un caso real —con datos de la Fisca
 No vamos a contar detalles que no hacen falta. No vamos a usar voces de niños. Vamos a hablar claro y a darte una salida al final de cada episodio.
 
 **[PAUSA]**
+
+La primera temporada se llama **#TienesQueCreerme**: lo que dice un niño cuando por fin se atreve a contar. Doce episodios para que, cuando te lo diga a ti, sepas qué hacer.
 
 Empezamos con una idea que lo cambia todo: el peligro no toca el timbre. Ya está dentro.
 

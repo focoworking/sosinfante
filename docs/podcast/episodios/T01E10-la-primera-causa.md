@@ -1,4 +1,4 @@
-# T01E08 · La primera causa
+# T01E10 · La primera causa
 
 > **Episodio con protocolo reforzado.** Sigue las pautas de comunicación responsable sobre suicidio (OMS): sin métodos, sin lugares, sin presentar el suicidio como solución o desenlace inevitable, con líneas de ayuda al inicio y al final. Revisión obligatoria de psicología SOS Infante antes de grabar. Focow verifica las líneas de ayuda de cada país la semana de publicación.
 
@@ -7,10 +7,10 @@
 | Campo | Valor |
 |---|---|
 | Título (Spotify / Apple) | Cómo preguntarle a tu hijo si está pensando en hacerse daño: salud mental de 10 a 14 años |
-| Título YouTube | Salud mental adolescente: cómo preguntar, qué hacer y qué protege | Adulto Protector #8 |
-| Temporada / episodio | 1 / 8 |
+| Título YouTube | Salud mental adolescente: cómo preguntar, qué hacer y qué protege | Adulto Protector #10 |
+| Temporada / episodio | 1 / 10 |
 | Duración objetivo | 13 min |
-| Publicación | Martes 16 de febrero de 2027, 06:00 |
+| Publicación | Martes 2 de marzo de 2027, 06:00 |
 | Casos fuente | https://www.sosinfante.org/casos-reales/primera-causa-10-14/ · https://www.sosinfante.org/casos-reales/preguntar-no-induce/ · https://www.sosinfante.org/casos-reales/factores-protectores/ · https://www.sosinfante.org/casos-reales/protocolo-escolar-suicidio/ · https://www.sosinfante.org/casos-reales/curva-que-sube/ |
 | CTA | https://www.sosinfante.org/proyectos/shungo-corazon/ |
 
