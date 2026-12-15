@@ -1,0 +1,15 @@
+1.000	21.000	VOZ · GANCHO (escena o pregunta, 30–40 s reales) sobre cama-gancho a −22/−26 LUFS
+22.500	27.100	AUDIO LOGO completo (latido + SOS·In·fan·te)
+31.500	36.100	VOZ · «Soy [nombre] y esto es Adulto Protector, el podcast de SOS Infante» sobre la cola
+36.600	51.100	VOZ · AVISO DE CONTENIDO (texto fijo) sobre colchón-aviso
+52.100	60.100	VOZ SECA · respuesta directa en 40–60 palabras (sin música)
+60.100	62.100	STINGER · el dato
+62.300	72.300	VOZ SECA · el dato (cifra + organismo + año)
+72.300	74.300	SEPARADOR · cambio de bloque
+74.500	84.500	VOZ SECA · qué significa
+84.500	87.100	STINGER · qué hacer
+86.900	104.900	VOZ · lista de pasos sobre cama-cierre a −28/−30 LUFS (opcional; seco si el tema es delicado)
+104.900	107.700	STINGER · pregunta de la semana
+107.500	116.500	VOZ SECA · pregunta de la semana + invitación a responder
+117.000	137.000	VOZ · cierre fijo (fuentes, compartir, emergencias, crédito Focow) sobre cortina-cierre
+137.500	143.000	AUDIO LOGO final

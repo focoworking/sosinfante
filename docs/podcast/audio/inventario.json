@@ -1,0 +1,86 @@
+[
+  {
+    "archivo": "01-audio-logo/audio-logo-completo",
+    "duracion_s": 4.6,
+    "lufs": -16,
+    "bucle": false
+  },
+  {
+    "archivo": "01-audio-logo/audio-logo-corto",
+    "duracion_s": 2.8,
+    "lufs": -16,
+    "bucle": false
+  },
+  {
+    "archivo": "01-audio-logo/audio-logo-firma",
+    "duracion_s": 2.0,
+    "lufs": -17,
+    "bucle": false
+  },
+  {
+    "archivo": "02-cortinillas/cortinilla-apertura",
+    "duracion_s": 9.6,
+    "lufs": -16,
+    "bucle": false
+  },
+  {
+    "archivo": "02-cortinillas/cortina-cierre-creditos",
+    "duracion_s": 26.0,
+    "lufs": -18,
+    "bucle": false
+  },
+  {
+    "archivo": "03-camas/cama-gancho-si-menor-70bpm",
+    "duracion_s": 54.86,
+    "lufs": -20,
+    "bucle": true
+  },
+  {
+    "archivo": "03-camas/cama-cierre-re-mayor-92bpm",
+    "duracion_s": 62.61,
+    "lufs": -20,
+    "bucle": true
+  },
+  {
+    "archivo": "03-camas/colchon-aviso-y-temas-delicados",
+    "duracion_s": 32.0,
+    "lufs": -24,
+    "bucle": true
+  },
+  {
+    "archivo": "04-separadores/separador-bloque",
+    "duracion_s": 2.0,
+    "lufs": -19,
+    "bucle": false
+  },
+  {
+    "archivo": "04-separadores/stinger-el-dato",
+    "duracion_s": 2.0,
+    "lufs": -19,
+    "bucle": false
+  },
+  {
+    "archivo": "04-separadores/stinger-que-hacer",
+    "duracion_s": 2.6,
+    "lufs": -18,
+    "bucle": false
+  },
+  {
+    "archivo": "04-separadores/stinger-pregunta-de-la-semana",
+    "duracion_s": 2.8,
+    "lufs": -18,
+    "bucle": false
+  },
+  {
+    "archivo": "05-promos/cama-promo-30s",
+    "duracion_s": 30.0,
+    "lufs": -16,
+    "bucle": false
+  },
+  {
+    "archivo": "05-promos/cama-promo-15s",
+    "duracion_s": 15.0,
+    "lufs": -16,
+    "bucle": false
+  }
+]
