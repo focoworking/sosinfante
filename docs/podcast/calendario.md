@@ -12,6 +12,7 @@
 
 | Fecha | Episodio | Foco de comunidad |
 |---|---|---|
+| Mar 5 ene | **Previa · Presentación** (bonus, 4:30) — `previa/T01-previa-presentacion.md` | Expectativa: pedir seguir/suscribirse; pregunta «¿qué tema quieres primero?» |
 | **Mar 12 ene** | E00 Tráiler + E01 + E02 + E03 | Lanzamiento: marcar E01 «Mejor lugar para empezar». Post en todas las redes de SOS Infante. Correo a base de voluntarios y donantes |
 | Mar 19 ene | E04 «A mí me pegaron…» | Encuesta: ¿te pegaron de niño? |
 | Mar 26 ene | E05 Grooming y sextorsión | Reto: revisar las apps juntos |

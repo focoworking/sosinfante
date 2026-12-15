@@ -7,6 +7,7 @@
 docs/podcast/
 ├── README.md                    estrategia, formato, distribución, 360, comunidad, KPIs
 ├── Adulto-Protector-Manual-de-Produccion-T01.pdf   manual para producir los episodios (94 págs.)
+├── previa/                      episodio de presentación (5 ene): guion .md + PDF de cabina
 ├── ganchos-y-promos.md          ganchos alternativos, promos 30/15 s, avances y kit de conexión
 ├── audio/                       identidad sonora: audio logo, cortinillas, camas, separadores, promos, maqueta
 ├── arte/                        portada, YouTube, arte por episodio, plantilla y demo de audiograma
