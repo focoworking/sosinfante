@@ -9,7 +9,7 @@ const site = {
   description:
     'SOS Infante es una organización sin fines de lucro que previene y atiende la violencia física, psicológica y sexual contra niñas, niños y adolescentes. Opera en Miami (EE.UU.), Quito (Ecuador) y Valera (Venezuela).',
   founded: '2018',
-  email: 'accion@sosinfante.org',
+  email: 'sosinfante@gmail.com',
   direccionUS: 'Miami, FL, Estados Unidos',
   horario: 'Lunes a viernes, 08h00 a 17h00',
   color: '#1EB5C4',
@@ -36,7 +36,7 @@ const sedes = [
     resumen:
       'Miami es el nodo diáspora: conecta a familias latinas, empresas y fundaciones de Florida con los programas de protección en Ecuador y Venezuela.',
     programas: ['Adulto Protector en escuelas bilingues', 'Alianzas corporativas', 'Fondo de emergencia regional'],
-    contacto: 'accion@sosinfante.org',
+    contacto: 'sosinfante@gmail.com',
     idioma: 'es / en'
   },
   {
@@ -52,7 +52,7 @@ const sedes = [
     resumen:
       'Desde Quito coordinamos talleres en unidades educativas, atención psicológica a sobrevivientes y las campañas públicas de prevención.',
     programas: ['Shungo Corazón', 'Todo Posi', 'Adulto Protector', 'Embarazo infantil: cero tolerancia'],
-    contacto: 'accion@sosinfante.org',
+    contacto: 'sosinfante@gmail.com',
     idioma: 'es'
   },
   {
@@ -68,7 +68,7 @@ const sedes = [
     resumen:
       'Valera (estado Trujillo) abre como base andina para atender niñez en riesgo por migración, desnutrición y violencia intrafamiliar.',
     programas: ['Shungo Corazón Venezuela', 'Brigadas médicas comunitarias', 'Red de adultos protectores'],
-    contacto: 'accion@sosinfante.org',
+    contacto: 'sosinfante@gmail.com',
     idioma: 'es'
   }
 ];
@@ -205,11 +205,11 @@ const faqs = [
   },
   {
     q: '¿SOS Infante es deducible de impuestos?',
-    a: 'Las donaciones procesadas por la sede de Miami se realizan a traves de una entidad sin fines de lucro registrada en Estados Unidos y reciben recibo deducible. En Ecuador se emite comprobante de donación según normativa local. Escribe a accion@sosinfante.org para el detalle de tu caso.'
+    a: 'Las donaciones procesadas por la sede de Miami se realizan a traves de una entidad sin fines de lucro registrada en Estados Unidos y reciben recibo deducible. En Ecuador se emite comprobante de donación según normativa local. Escribe a sosinfante@gmail.com para el detalle de tu caso.'
   },
   {
     q: '¿Que hago si sospecho de un caso de violencia contra un niño o niña?',
-    a: 'Si hay riesgo inmediato, llama a emergencias: 911 en Estados Unidos, ECU 911 en Ecuador, 911 en Venezuela. Luego escribe a accion@sosinfante.org o al correo de la sede mas cercana: acompañamos la ruta de denuncia y damos contención psicológica inicial. Nunca confrontes sola o solo al agresor.'
+    a: 'Si hay riesgo inmediato, llama a emergencias: 911 en Estados Unidos, ECU 911 en Ecuador, 911 en Venezuela. Luego escribe a sosinfante@gmail.com o al correo de la sede mas cercana: acompañamos la ruta de denuncia y damos contención psicológica inicial. Nunca confrontes sola o solo al agresor.'
   },
   {
     q: '¿Como puedo ser voluntario o voluntaria?',
@@ -370,7 +370,7 @@ const legales = [
       ['Cookies', 'Usamos cookies propias para preferencias basicas y cookies de analitica para entender el uso del sitio. Puedes bloquearlas desde tu navegador sin perder el acceso al contenido.'],
       ['Con quien lo compartimos', 'Solo con proveedores necesarios para operar: pasarela de pagos, correo transaccional, analitica y alojamiento. No vendemos ni cedemos datos personales con fines comerciales.'],
       ['Niñez', 'No solicitamos datos personales a menores de edad sin consentimiento de su representante. Las imagenes de niñas y niños se publican solo con consentimiento informado y con protección del rostro por defecto.'],
-      ['Tus derechos', 'Puedes pedir acceso, rectificacion, eliminacion o portabilidad de tus datos escribiendo a accion@sosinfante.org. Respondemos en un plazo máximo de 30 días.']
+      ['Tus derechos', 'Puedes pedir acceso, rectificacion, eliminacion o portabilidad de tus datos escribiendo a sosinfante@gmail.com. Respondemos en un plazo máximo de 30 días.']
     ]
   },
   {
@@ -391,7 +391,7 @@ const legales = [
     resumen: 'Política de retornos y reembolsos del marketplace de SOS Infante.',
     secciones: [
       ['Plazo', 'Tienes 14 días calendario desde la recepción para solicitar un retorno de productos fisicos en estado original y sin uso.'],
-      ['Como solicitarlo', 'Escribe a accion@sosinfante.org con número de pedido, motivo y fotografias. Respondemos en 72 horas hábiles con la guia de retorno.'],
+      ['Como solicitarlo', 'Escribe a sosinfante@gmail.com con número de pedido, motivo y fotografias. Respondemos en 72 horas hábiles con la guia de retorno.'],
       ['Reembolsos', 'Aprobada la devolución, el reembolso se emite al medio de pago original en un plazo de 10 días hábiles. Los costos de envio no son reembolsables salvo error nuestro o producto defectuoso.'],
       ['Excepciones', 'No aplican retornos sobre donaciones, apadrinamientos, servicios ya prestados ni productos personalizados.'],
       ['Producto defectuoso', 'Si el producto llega dañado o incorrecto, lo reponemos sin costo o reembolsamos el total, a tu eleccion.']

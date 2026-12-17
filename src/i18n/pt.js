@@ -11,7 +11,7 @@ const site = {
   description:
     'O SOS Infante é uma organização sem fins lucrativos que previne e enfrenta a violência física, psicológica e sexual contra crianças e adolescentes. Mantém um centro de coleta no sul da Flórida e atende diretamente em Quito, no Equador, e em Valera, na Venezuela.',
   founded: '2018',
-  email: 'accion@sosinfante.org',
+  email: 'sosinfante@gmail.com',
   direccionUS: 'Miami, FL, Estados Unidos',
   horario: 'De segunda a sexta, das 8h às 17h',
   color: '#1EB5C4',
@@ -52,7 +52,7 @@ const sedes = [
     resumen:
       'O sul da Flórida é onde a diáspora latina, as empresas e as fundações encontram o trabalho de campo. O que é arrecadado no condado de Broward chega às famílias no Equador e na Venezuela em poucas semanas.',
     programas: ['Oficinas Adulto Protetor em escolas bilíngues', 'Parcerias com empresas', 'Fundo de emergência regional'],
-    contacto: 'accion@sosinfante.org',
+    contacto: 'sosinfante@gmail.com',
     idioma: 'Inglês / espanhol / português'
   },
   {
@@ -68,7 +68,7 @@ const sedes = [
     resumen:
       'De Quito saem as oficinas nas escolas, o atendimento psicológico a sobreviventes e as campanhas públicas que colocam a proteção da infância no debate nacional.',
     programas: ['Shungo Coração', 'Todo Posi', 'Adulto Protetor', 'Gravidez infantil: tolerância zero'],
-    contacto: 'accion@sosinfante.org',
+    contacto: 'sosinfante@gmail.com',
     idioma: 'Espanhol'
   },
   {
@@ -84,7 +84,7 @@ const sedes = [
     resumen:
       'Valera, no estado de Trujillo, abre como base andina para atender crianças em risco por causa da migração, da desnutrição e da violência dentro de casa.',
     programas: ['Shungo Coração Venezuela', 'Brigadas médicas comunitárias', 'Rede de adultos protetores'],
-    contacto: 'accion@sosinfante.org',
+    contacto: 'sosinfante@gmail.com',
     idioma: 'Espanhol'
   }
 ];
@@ -367,11 +367,11 @@ const faqs = [
   },
   {
     q: 'A doação é dedutível do imposto?',
-    a: 'As doações processadas pela unidade da Flórida vão para uma entidade sem fins lucrativos registrada nos Estados Unidos e recebem recibo dedutível na declaração norte-americana. Para doadores no Brasil não há dedução automática: escreva para accion@sosinfante.org e enviamos a documentação da sua contribuição.'
+    a: 'As doações processadas pela unidade da Flórida vão para uma entidade sem fins lucrativos registrada nos Estados Unidos e recebem recibo dedutível na declaração norte-americana. Para doadores no Brasil não há dedução automática: escreva para sosinfante@gmail.com e enviamos a documentação da sua contribuição.'
   },
   {
     q: 'O que fazer diante de uma suspeita de violência contra uma criança?',
-    a: 'No Brasil: em risco imediato, ligue 190. Para denunciar, ligue 100 (Disque Direitos Humanos), que funciona 24 horas e aceita denúncia anônima, ou procure o Conselho Tutelar do município. Nos Estados Unidos, 911 e a linha da Flórida 1-800-962-2873; no Equador, ECU 911. Depois escreva para accion@sosinfante.org: acompanhamos a família no processo. Nunca confronte o suspeito sozinho.'
+    a: 'No Brasil: em risco imediato, ligue 190. Para denunciar, ligue 100 (Disque Direitos Humanos), que funciona 24 horas e aceita denúncia anônima, ou procure o Conselho Tutelar do município. Nos Estados Unidos, 911 e a linha da Flórida 1-800-962-2873; no Equador, ECU 911. Depois escreva para sosinfante@gmail.com: acompanhamos a família no processo. Nunca confronte o suspeito sozinho.'
   },
   {
     q: 'Como faço para ser voluntário?',
@@ -462,7 +462,7 @@ const legales = [
       ['Cookies', 'Usamos cookies próprios para preferências básicas e cookies de análise para entender o uso do site. Você pode bloqueá-los no navegador sem perder acesso ao conteúdo.'],
       ['Com quem compartilhamos', 'Apenas com os fornecedores necessários à operação: processadora de pagamentos, e-mail transacional, análise e hospedagem. Não vendemos nem cedemos dados pessoais.'],
       ['Crianças e adolescentes', 'Não coletamos dados pessoais de menores de idade sem consentimento de quem é responsável. Imagens de crianças são publicadas apenas com consentimento informado e com a identidade preservada.'],
-      ['Seus direitos', 'Conforme a LGPD, você pode solicitar acesso, correção, eliminação, portabilidade e informação sobre o compartilhamento dos seus dados, além de revogar o consentimento, escrevendo para accion@sosinfante.org. Respondemos em até 30 dias.']
+      ['Seus direitos', 'Conforme a LGPD, você pode solicitar acesso, correção, eliminação, portabilidade e informação sobre o compartilhamento dos seus dados, além de revogar o consentimento, escrevendo para sosinfante@gmail.com. Respondemos em até 30 dias.']
     ]
   },
   {
@@ -483,7 +483,7 @@ const legales = [
     resumen: 'Política de trocas e reembolsos da loja do SOS Infante.',
     secciones: [
       ['Prazo', 'Você tem 14 dias corridos a partir do recebimento para solicitar a devolução de produtos físicos em estado original e sem uso.'],
-      ['Como solicitar', 'Escreva para accion@sosinfante.org com número do pedido, motivo e fotografias. Respondemos em 72 horas úteis com as instruções de envio.'],
+      ['Como solicitar', 'Escreva para sosinfante@gmail.com com número do pedido, motivo e fotografias. Respondemos em 72 horas úteis com as instruções de envio.'],
       ['Reembolsos', 'Aprovada a devolução, o reembolso é feito no meio de pagamento original em até 10 dias úteis. O frete não é reembolsável, salvo erro nosso ou produto com defeito.'],
       ['Exceções', 'Não se aplicam devoluções a doações, apadrinhamentos, serviços já prestados ou produtos personalizados.'],
       ['Produto com defeito', 'Se o produto chegar danificado ou trocado, repomos sem custo ou devolvemos o valor integral, como você preferir.']

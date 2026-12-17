@@ -11,7 +11,7 @@ const site = {
   description:
     'SOS Infante is a nonprofit working to prevent and respond to physical, psychological and sexual violence against children. It runs a donation center in South Florida and delivers care on the ground in Quito, Ecuador and Valera, Venezuela.',
   founded: '2018',
-  email: 'accion@sosinfante.org',
+  email: 'sosinfante@gmail.com',
   direccionUS: 'Miami, FL, United States',
   horario: 'Monday to Friday, 8:00 am to 5:00 pm',
   color: '#1EB5C4',
@@ -52,7 +52,7 @@ const sedes = [
     resumen:
       'South Florida is where the diaspora, local companies and family foundations meet the work on the ground. Goods collected in Broward County reach families in Ecuador and Venezuela within weeks.',
     programas: ['Protective Adult workshops in bilingual schools', 'Corporate partnerships and matching gifts', 'Regional emergency fund'],
-    contacto: 'accion@sosinfante.org',
+    contacto: 'sosinfante@gmail.com',
     idioma: 'English / Spanish'
   },
   {
@@ -68,7 +68,7 @@ const sedes = [
     resumen:
       'From Quito we run school workshops, counseling for survivors and the public campaigns that put child protection on the national conversation.',
     programas: ['Shungo Heart', 'Todo Posi', 'Protective Adult', 'Child pregnancy: zero tolerance'],
-    contacto: 'accion@sosinfante.org',
+    contacto: 'sosinfante@gmail.com',
     idioma: 'Spanish'
   },
   {
@@ -84,7 +84,7 @@ const sedes = [
     resumen:
       'Valera, in Trujillo state, opens as our Andean base, serving children left vulnerable by migration, malnutrition and violence at home.',
     programas: ['Shungo Heart Venezuela', 'Community medical brigades', 'Protective adult network'],
-    contacto: 'accion@sosinfante.org',
+    contacto: 'sosinfante@gmail.com',
     idioma: 'Spanish'
   }
 ];
@@ -363,7 +363,7 @@ const faqs = [
   },
   {
     q: 'Is my donation tax-deductible?',
-    a: 'Gifts processed through the Florida entity are made to a U.S.-registered nonprofit and receive a deductible receipt. Write to accion@sosinfante.org for the documentation your accountant needs, including the EIN and the acknowledgment letter for gifts over $250.'
+    a: 'Gifts processed through the Florida entity are made to a U.S.-registered nonprofit and receive a deductible receipt. Write to sosinfante@gmail.com for the documentation your accountant needs, including the EIN and the acknowledgment letter for gifts over $250.'
   },
   {
     q: 'How do I donate goods in South Florida?',
@@ -371,7 +371,7 @@ const faqs = [
   },
   {
     q: 'What should I do if I suspect a child is being abused?',
-    a: 'If the child is in immediate danger, call 911. In Florida, report to the Child Abuse Hotline at 1-800-962-2873, which is open 24 hours; teachers, coaches and medical staff are mandatory reporters under state law. Then write to accion@sosinfante.org and we will support the family through the process. Never confront the suspected abuser on your own.'
+    a: 'If the child is in immediate danger, call 911. In Florida, report to the Child Abuse Hotline at 1-800-962-2873, which is open 24 hours; teachers, coaches and medical staff are mandatory reporters under state law. Then write to sosinfante@gmail.com and we will support the family through the process. Never confront the suspected abuser on your own.'
   },
   {
     q: 'How can I volunteer?',
@@ -462,7 +462,7 @@ const legales = [
       ['Cookies', 'We use first-party cookies for basic preferences and analytics cookies to understand how the site is used. You can block them in your browser without losing access to any content.'],
       ['Who we share it with', 'Only the providers we need to operate: payment processor, transactional email, analytics and hosting. We do not sell or trade personal data.'],
       ['Children', 'We do not knowingly collect personal information from minors without the consent of a parent or guardian. Images of children are published only with informed consent, and with their identity protected by default.'],
-      ['Your rights', 'You can request access, correction, deletion or portability of your data by writing to accion@sosinfante.org. We respond within 30 days.']
+      ['Your rights', 'You can request access, correction, deletion or portability of your data by writing to sosinfante@gmail.com. We respond within 30 days.']
     ]
   },
   {
@@ -483,7 +483,7 @@ const legales = [
     resumen: 'Return and refund policy for the SOS Infante shop.',
     secciones: [
       ['Window', 'You have 14 calendar days from delivery to request a return of physical products in original, unused condition.'],
-      ['How to request one', 'Write to accion@sosinfante.org with your order number, the reason and photographs. We answer within 72 business hours with the return label.'],
+      ['How to request one', 'Write to sosinfante@gmail.com with your order number, the reason and photographs. We answer within 72 business hours with the return label.'],
       ['Refunds', 'Once approved, the refund is issued to the original payment method within 10 business days. Shipping costs are not refundable unless the error is ours or the product arrived defective.'],
       ['Exceptions', 'Donations, sponsorships, services already delivered and personalized products are not returnable.'],
       ['Defective products', 'If an item arrives damaged or incorrect, we replace it at no cost or refund it in full — your choice.']
