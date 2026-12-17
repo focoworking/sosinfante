@@ -78,6 +78,13 @@ function foto(nombre, alt, { clase = '', ancho = '100vw', prioridad = false } = 
 </picture>`;
 }
 
+function clip(nombre, poster) {
+  return `<video class="clip" autoplay muted loop playsinline preload="none" poster="/assets/video/${nombre}-poster.jpg" aria-hidden="true">
+<source src="/assets/video/${nombre}.webm" type="video/webm">
+<source src="/assets/video/${nombre}.mp4" type="video/mp4">
+</video>`;
+}
+
 function galeria(items) {
   return `<section class="band sin-tope"><div class="galeria">${items.map(([n, a]) => foto(n, a, { ancho: '(min-width:860px) 33vw, 100vw' })).join('')}</div></section>`;
 }
@@ -388,6 +395,10 @@ ${C.proyectos.map((p) => `<article class="card"><p class="tag">${esc(p.tipo)}</p
 ${foto('ninos-abrazo', P.alt.ninosAbrazo, { clase: 'foto-ancha', ancho: '100vw' })}
 <div class="steps-grid">${C.acopio.flujo.slice(0, 4).map((f) => `<div class="step"><p class="num">${f[0]}</p><h3>${esc(f[1])}</h3><p>${esc(f[2])}</p></div>`).join('')}</div>
 <p class="cta-row" style="margin-top:1.4rem"><a class="btn btn-primary" href="${R('acopio')}">${P.home.acopioCta}</a> <a class="btn btn-ghost" href="${R('tienda')}#impacto">${P.home.catalogoCta}</a></p></section>
+<section class="band"><h2>${esc(P.home.jornadaTitulo)}</h2><p>${esc(P.home.jornadaTexto)}</p>
+<div class="clips">${clip('jornada-1')}${clip('jornada-2')}</div>
+<p class="cta-row" style="margin-top:1.2rem"><a class="btn btn-primary" href="${R('voluntariado')}">${esc(P.home.jornadaCta)}</a></p></section>
+${galeria([['ronda-parque', P.alt.rondaParque], ['juego-pelota', P.alt.juegoPelota], ['baile-grupo', P.alt.baileGrupo]])}
 <section class="band media"><h2>${esc(P.home.videoTitulo)}</h2><p>${esc(P.home.videoTexto)}</p>
 <div class="video-marco"><button class="video-play" type="button" data-video="${VIDEO_YT}" aria-label="${esc(P.home.videoPlay)}">
 <img src="https://i.ytimg.com/vi/${VIDEO_YT}/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
@@ -419,6 +430,7 @@ ${bloqueDonacion}${bloqueBoletin}`
 <section class="band answer"><h2>${P.fundacion.vision}</h2><p class="answer-text">${esc(C.identidad.vision)}</p><p>${esc(C.identidad.creencia)}</p></section>
 <section class="band sin-tope">${foto('equipo-ninos', P.alt.equipoNinos, { clase: 'foto-ancha', ancho: '100vw' })}</section>
 ${galeria([['pintacaritas-nina', P.alt.pintacaritasNina], ['silueta-maternidad', P.alt.siluetaMaternidad], ['retrato-nina', P.alt.retratoNina]])}
+${galeria([['pieza-ronda', P.alt.piezaRonda], ['pieza-pintacaritas', P.alt.piezaPintacaritas]])}
 <section class="band"><h2>${P.fundacion.valores}</h2><div class="grid-3">${C.identidad.valores.map((v) => `<article class="card"><p class="tag">${esc(v.nombre)}</p><h3>${esc(v.frase)}</h3><p>${esc(v.texto)}</p></article>`).join('')}</div></section>
 <section class="band"><h2>${P.fundacion.gobierno}</h2><div class="wrap"><table class="tbl"><caption>${P.fundacion.gobiernoCaption}</caption>
 <thead><tr><th scope="col">${P.fundacion.organo}</th><th scope="col">${P.fundacion.responsabilidad}</th></tr></thead>
@@ -458,6 +470,7 @@ ${C.departamentos.map((d) => `<article class="card" id="${d.slug}"><p class="tag
     hero: `<section class="hero hero-sm"><p class="eyebrow">${P.proyectos.eyebrow}</p><h1>${esc(P.proyectos.h1)}</h1><p class="lead">${esc(P.proyectos.lead)}</p></section>`,
     body: `<section class="band sin-tope">${foto('manos-acompanan', P.alt.manosAcompanan, { clase: 'foto-ancha', ancho: '100vw', prioridad: true })}</section>
 ${galeria([['taller-pintacaritas', P.alt.tallerPintacaritas], ['show-magia', P.alt.showMagia], ['ninos-utiles', P.alt.ninosUtiles]])}
+${galeria([['cromos-mesa', P.alt.cromosMesa], ['nino-pintado', P.alt.ninoPintado], ['dos-amigos', P.alt.dosAmigos]])}
 <section class="band"><div class="grid-2">
 ${C.proyectos.map((p) => `<article class="card"><p class="tag">${esc(p.tipo)}</p><h3><a href="${R('proyecto', p.slug)}">${esc(p.nombre)}</a></h3><p class="claim">${esc(p.claim)}</p><p>${esc(p.resumen)}</p><ul class="mini-list">${p.metricas.map((m) => `<li>${esc(m)}</li>`).join('')}</ul></article>`).join('')}
 </div></section>${bloqueDonacion}`
@@ -598,6 +611,7 @@ ${bloqueDonacion}`
     body: `
 <section class="band sin-tope">${foto('manos-circulo', P.alt.manosCirculo, { clase: 'foto-ancha', ancho: '100vw', prioridad: true })}</section>
 ${galeria([['jornada-globos', P.alt.jornadaGlobos], ['voluntaria-globos', P.alt.voluntariaGlobos], ['equipo-jornada', P.alt.equipoJornada]])}
+${galeria([['mesa-parque', P.alt.mesaParque], ['pintacaritas-dos', P.alt.pintacaritasDos], ['carrera-parque', P.alt.carreraParque]])}
 <section class="band"><h2>${P.voluntariado.comoEs}</h2>
 <div class="steps-grid">${C.embudoVoluntariado.map((e) => `<div class="step"><p class="num">${e.paso}</p><h3>${esc(e.titulo)}</h3><p>${esc(e.texto)}</p></div>`).join('')}</div>
 <p class="mini">${esc(P.voluntariado.entrevistaNota)}</p></section>
@@ -634,6 +648,7 @@ ${faqsVol.map((f) => `<details><summary><h2>${esc(f.q)}</h2></summary><p>${esc(f
     ],
     hero: `<section class="hero hero-big"><p class="eyebrow">${P.campanas.eyebrow}</p><h1>${esc(P.campanas.h1)}</h1><p class="lead">${esc(P.campanas.lead)}</p><p class="cta-row"><a class="btn btn-primary btn-lg" href="${R('voluntariado')}">${P.campanas.sumarme}</a></p></section>`,
     body: `<section class="band sin-tope">${foto('nina-brazos', P.alt.ninaBrazos, { clase: 'foto-ancha', ancho: '100vw', prioridad: true })}</section>
+${galeria([['pieza-voluntario', P.alt.piezaVoluntario], ['pieza-puerta', P.alt.piezaPuerta], ['pieza-pelota', P.alt.piezaPelota], ['pieza-todoposi', P.alt.piezaTodoposi], ['pieza-unoalavez', P.alt.piezaUnoalavez], ['pieza-color', P.alt.piezaColor]])}
 <section class="band"><div class="wrap"><table class="tbl"><caption>${P.campanas.caption}</caption>
 <thead><tr><th scope="col">${P.campanas.mes}</th><th scope="col">${P.campanas.campana}</th><th scope="col">${P.campanas.gancho}</th><th scope="col">${P.campanas.activo}</th><th scope="col">${T.etiquetas.meta}</th></tr></thead>
 <tbody>${C.campanas.map((c) => `<tr><td>${esc(c.mes)}</td><td><strong>${esc(c.nombre)}</strong></td><td>${esc(c.gancho)}</td><td>${esc(c.activo)}</td><td>${esc(c.meta)}</td></tr>`).join('')}</tbody></table></div></section>
@@ -699,6 +714,7 @@ ${bloqueBoletin}`
     hero: `<section class="hero hero-sm"><p class="eyebrow">${P.involucrate.eyebrow}</p><h1>${esc(P.involucrate.h1)}</h1><p class="lead">${esc(P.involucrate.lead)}</p><p class="cta-row"><a class="btn btn-primary btn-lg" href="${R('voluntariado')}">${T.etiquetas.postular}</a></p></section>`,
     body: `<section class="band sin-tope">${foto('nino-pulgar', P.alt.ninoPulgar, { clase: 'foto-ancha', ancho: '100vw', prioridad: true })}</section>
 ${galeria([['entrega-utiles', P.alt.entregaUtiles], ['mano-alto', P.alt.manoAlto], ['nina-calle', P.alt.ninaCalle]])}
+${galeria([['aplausos-nino', P.alt.aplausosNino], ['pasillo-manos', P.alt.pasilloManos], ['ronda-ancha', P.alt.rondaAncha]])}
 <section class="band"><h2>${P.involucrate.otras}</h2><div class="grid-3">
 ${P.involucrate.tarjetas.map((t, i) => `<article class="card"><h3>${esc(t[0])}</h3><p>${esc(t[1])}</p><p><a class="btn btn-ghost" href="${[R('contacto') + '#alianzas', R('contacto'), R('proyecto', 'todo-posi')][i]}">${esc(t[2])}</a></p></article>`).join('')}
 </div></section>${bloqueDonacion}${bloqueBoletin}`

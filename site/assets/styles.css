@@ -748,9 +748,14 @@ body.nav-abierto .lang-float{opacity:0;visibility:hidden;pointer-events:none}
 
 /* ---------- galeria de fotos ---------- */
 .galeria{display:grid;gap:.6rem;grid-template-columns:1fr}
-@media (min-width:720px){.galeria{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:720px){.galeria{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}}
 .galeria .foto{margin:0}
 .galeria .foto img{aspect-ratio:4/5;object-fit:cover;width:100%;height:100%;display:block}
 @media (min-width:720px){.galeria .foto img{aspect-ratio:1/1}}
 .prod .prod-foto{margin:0;display:block;background:#fff}
 .prod .prod-foto img{aspect-ratio:4/3;object-fit:contain;width:100%;display:block;background:#fff}
+
+/* ---------- clips de jornada ---------- */
+.clips{display:grid;gap:.7rem;grid-template-columns:1fr}
+@media (min-width:720px){.clips{grid-template-columns:1fr 1fr}}
+.clip{width:100%;display:block;border-radius:14px;background:#000;aspect-ratio:16/9;object-fit:cover}
