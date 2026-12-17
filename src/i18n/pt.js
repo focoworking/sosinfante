@@ -295,7 +295,7 @@ const tienda = {
   intro:
     'Cada compra sustenta os programas. A loja trabalha sob demanda e envia para Estados Unidos, Equador e Venezuela.',
   categorias: [
-    { slug: 'ropa-y-moda', nombre: 'Roupas', items: 11 },
+    { slug: 'ropa-y-moda', nombre: 'Roupas', items: 15 },
     { slug: 'casa', nombre: 'Casa', items: 11 },
     { slug: 'donar', nombre: 'Doar', items: 7 },
     { slug: 'servicios', nombre: 'Serviços', items: 2 }
@@ -303,9 +303,13 @@ const tienda = {
   productos: [
     { nombre: 'Camiseta One Life One Hope', precio: 25, oferta: 19.99, categoria: 'Roupas' },
     { nombre: 'Camiseta Better Together', precio: 25, oferta: 19.99, categoria: 'Roupas' },
-    { nombre: 'Boné mão SOS', precio: 25, categoria: 'Roupas' },
-    { nombre: 'Boné Uma de cada vez', precio: 25, oferta: 19.99, categoria: 'Roupas' },
-    { nombre: 'Gorro de tricô', precio: 25, oferta: 19.99, categoria: 'Roupas' },
+    { nombre: 'Boné mão SOS', precio: 25, categoria: 'Roupas', foto: 'gorra-malla-negra' },
+    { nombre: 'Boné Uma de cada vez', precio: 25, oferta: 19.99, categoria: 'Roupas', foto: 'gorra-uno-a-la-vez' },
+    { nombre: 'Boné One Life One Hope', precio: 25, categoria: 'Roupas', foto: 'gorra-one-life' },
+    { nombre: 'Boné aba reta mão SOS', precio: 27, categoria: 'Roupas', foto: 'gorra-plana-negra' },
+    { nombre: 'Boné aba reta One Life One Hope', precio: 27, oferta: 22.99, categoria: 'Roupas', foto: 'gorra-plana-celeste' },
+    { nombre: 'Gorro de tricô azul', precio: 25, oferta: 19.99, categoria: 'Roupas', foto: 'gorro-azul' },
+    { nombre: 'Gorro de tricô preto', precio: 25, oferta: 19.99, categoria: 'Roupas', foto: 'gorro-negro' },
     { nombre: 'Manta cinza', precio: 19.99, categoria: 'Casa' },
     { nombre: 'Velas (3 unidades)', precio: 4.99, categoria: 'Casa' },
     { nombre: 'Vela aromática (Morango Silvestre)', precio: 6.99, oferta: 5.99, categoria: 'Casa' },

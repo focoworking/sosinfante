@@ -336,7 +336,7 @@ const tienda = {
   intro:
     'Cada compra en la tienda sostiene los proyectos. El marketplace funciona con producción bajo demanda y envio a Estados Unidos, Ecuador y Venezuela.',
   categorias: [
-    { slug: 'ropa-y-moda', nombre: 'Ropa & Moda', items: 11 },
+    { slug: 'ropa-y-moda', nombre: 'Ropa & Moda', items: 15 },
     { slug: 'casa', nombre: 'Casa', items: 11 },
     { slug: 'donar', nombre: 'Donar', items: 7 },
     { slug: 'servicios', nombre: 'Servicios', items: 2 }
@@ -344,9 +344,13 @@ const tienda = {
   productos: [
     { nombre: 'Camiseta One Life One Hope', precio: 25, oferta: 19.99, categoria: 'Ropa & Moda' },
     { nombre: 'Camiseta Better Together', precio: 25, oferta: 19.99, categoria: 'Ropa & Moda' },
-    { nombre: 'Gorra mano SOS', precio: 25, categoria: 'Ropa & Moda' },
-    { nombre: 'Gorra Uno a la vez', precio: 25, oferta: 19.99, categoria: 'Ropa & Moda' },
-    { nombre: 'Beanie hat', precio: 25, oferta: 19.99, categoria: 'Ropa & Moda' },
+    { nombre: 'Gorra mano SOS', precio: 25, categoria: 'Ropa & Moda', foto: 'gorra-malla-negra' },
+    { nombre: 'Gorra Uno a la vez', precio: 25, oferta: 19.99, categoria: 'Ropa & Moda', foto: 'gorra-uno-a-la-vez' },
+    { nombre: 'Gorra One Life One Hope', precio: 25, categoria: 'Ropa & Moda', foto: 'gorra-one-life' },
+    { nombre: 'Gorra plana mano SOS', precio: 27, categoria: 'Ropa & Moda', foto: 'gorra-plana-negra' },
+    { nombre: 'Gorra plana One Life One Hope', precio: 27, oferta: 22.99, categoria: 'Ropa & Moda', foto: 'gorra-plana-celeste' },
+    { nombre: 'Beanie azul', precio: 25, oferta: 19.99, categoria: 'Ropa & Moda', foto: 'gorro-azul' },
+    { nombre: 'Beanie negro', precio: 25, oferta: 19.99, categoria: 'Ropa & Moda', foto: 'gorro-negro' },
     { nombre: 'Manta gris', precio: 19.99, categoria: 'Casa' },
     { nombre: 'Velas (3 unidades)', precio: 4.99, categoria: 'Casa' },
     { nombre: 'Vela con aroma (Fresa salvaje)', precio: 6.99, oferta: 5.99, categoria: 'Casa' },

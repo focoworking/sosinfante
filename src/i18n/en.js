@@ -295,7 +295,7 @@ const tienda = {
   intro:
     'Every purchase funds the programs. The shop runs on print-on-demand and ships to the United States, Ecuador and Venezuela.',
   categorias: [
-    { slug: 'ropa-y-moda', nombre: 'Apparel', items: 11 },
+    { slug: 'ropa-y-moda', nombre: 'Apparel', items: 15 },
     { slug: 'casa', nombre: 'Home', items: 11 },
     { slug: 'donar', nombre: 'Give', items: 7 },
     { slug: 'servicios', nombre: 'Services', items: 2 }
@@ -303,9 +303,13 @@ const tienda = {
   productos: [
     { nombre: 'One Life One Hope tee', precio: 25, oferta: 19.99, categoria: 'Apparel' },
     { nombre: 'Better Together tee', precio: 25, oferta: 19.99, categoria: 'Apparel' },
-    { nombre: 'SOS hand cap', precio: 25, categoria: 'Apparel' },
-    { nombre: 'One at a Time cap', precio: 25, oferta: 19.99, categoria: 'Apparel' },
-    { nombre: 'Beanie hat', precio: 25, oferta: 19.99, categoria: 'Apparel' },
+    { nombre: 'SOS hand cap', precio: 25, categoria: 'Apparel', foto: 'gorra-malla-negra' },
+    { nombre: 'One at a Time cap', precio: 25, oferta: 19.99, categoria: 'Apparel', foto: 'gorra-uno-a-la-vez' },
+    { nombre: 'One Life One Hope cap', precio: 25, categoria: 'Apparel', foto: 'gorra-one-life' },
+    { nombre: 'SOS hand flat-brim cap', precio: 27, categoria: 'Apparel', foto: 'gorra-plana-negra' },
+    { nombre: 'One Life One Hope flat-brim cap', precio: 27, oferta: 22.99, categoria: 'Apparel', foto: 'gorra-plana-celeste' },
+    { nombre: 'Blue beanie', precio: 25, oferta: 19.99, categoria: 'Apparel', foto: 'gorro-azul' },
+    { nombre: 'Black beanie', precio: 25, oferta: 19.99, categoria: 'Apparel', foto: 'gorro-negro' },
     { nombre: 'Grey blanket', precio: 19.99, categoria: 'Home' },
     { nombre: 'Candles (set of 3)', precio: 4.99, categoria: 'Home' },
     { nombre: 'Scented candle (Wild Strawberry)', precio: 6.99, oferta: 5.99, categoria: 'Home' },

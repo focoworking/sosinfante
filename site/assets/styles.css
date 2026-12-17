@@ -591,6 +591,32 @@ body.nav-abierto .site-head{
   .cinta,.foot-cta,.foot-mark{display:none}
 }
 
+/* ---- fotografía ---- */
+.foto{display:block;margin:0}
+.foto img{
+  display:block;width:100%;height:auto;
+  border-radius:var(--radius);
+  background:var(--gris-soft);
+}
+/* Una foto a lo ancho de la banda, con algo de aire arriba. */
+.foto-ancha{margin-top:1.6rem}
+.foto-ancha img{
+  aspect-ratio:16/9;object-fit:cover;
+  box-shadow:0 14px 38px rgba(8,6,7,.14);
+}
+/* Mosaico de la portada: una grande y dos pequeñas en escritorio,
+   apiladas en móvil sin recortes agresivos. */
+.mosaico{display:grid;gap:.9rem;grid-template-columns:1fr}
+.mosaico .foto img{aspect-ratio:4/3;object-fit:cover;box-shadow:0 12px 32px rgba(8,6,7,.13)}
+@media (min-width:860px){
+  .mosaico{grid-template-columns:2fr 1fr 1fr;align-items:stretch}
+  .mosaico .foto{height:100%}
+  .mosaico .foto img{height:100%;aspect-ratio:auto;min-height:320px}
+}
+/* Bandas que solo llevan una foto: sin la línea superior de separación. */
+.sin-tope{border-top:0;padding-top:0}
+@media print{.foto{break-inside:avoid}}
+
 /* ---- medios incrustados: video y pódcast ---- */
 .media p{max-width:68ch}
 .video-marco{
@@ -719,3 +745,12 @@ body.nav-abierto .lang-float{opacity:0;visibility:hidden;pointer-events:none}
 .accion .inner{max-width:var(--max);margin:0 auto}
 .accion p{font-size:var(--fs-lead);color:var(--ink);max-width:62ch;margin-bottom:1rem}
 .accion .cta-row{margin:0}
+
+/* ---------- galeria de fotos ---------- */
+.galeria{display:grid;gap:.6rem;grid-template-columns:1fr}
+@media (min-width:720px){.galeria{grid-template-columns:repeat(3,1fr)}}
+.galeria .foto{margin:0}
+.galeria .foto img{aspect-ratio:4/5;object-fit:cover;width:100%;height:100%;display:block}
+@media (min-width:720px){.galeria .foto img{aspect-ratio:1/1}}
+.prod .prod-foto{margin:0;display:block;background:#fff}
+.prod .prod-foto img{aspect-ratio:4/3;object-fit:contain;width:100%;display:block;background:#fff}

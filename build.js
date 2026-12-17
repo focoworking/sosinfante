@@ -63,6 +63,25 @@ const EPISODIO_SPOTIFY = 'https://open.spotify.com/episode/' + PODCAST_SPOTIFY;
 // sub_confirmation=1 abre el diálogo de suscripción de YouTube directamente.
 const SUSCRIBIR_YT = CANAL_YT + '?sub_confirmation=1';
 
+/* ---------- fotografía ----------
+   Cada foto existe en tres anchos. El navegador elige según el hueco real que
+   ocupa, de modo que un móvil no descarga la versión de 1600 px. El respaldo
+   en JPEG cubre a quien no tenga WebP. Las caras van cubiertas en origen:
+   es la regla de salvaguarda del proyecto, no un efecto de estilo. */
+function foto(nombre, alt, { clase = '', ancho = '100vw', prioridad = false } = {}) {
+  const w = (n, ext) => `/assets/fotos/${nombre}-${n}.${ext}`;
+  const carga = prioridad ? 'eager' : 'lazy';
+  const prio = prioridad ? ' fetchpriority="high"' : '';
+  return `<picture class="foto${clase ? ' ' + clase : ''}">
+<source type="image/webp" sizes="${ancho}" srcset="${w(640, 'webp')} 640w, ${w(1024, 'webp')} 1024w, ${w(1600, 'webp')} 1600w">
+<img src="${w(1024, 'jpg')}" alt="${esc(alt)}" loading="${carga}" decoding="async"${prio}>
+</picture>`;
+}
+
+function galeria(items) {
+  return `<section class="band sin-tope"><div class="galeria">${items.map(([n, a]) => foto(n, a, { ancho: '(min-width:860px) 33vw, 100vw' })).join('')}</div></section>`;
+}
+
 /* ---------- banderas simbólicas del selector de idioma ---------- */
 // Tres marcas circulares, dibujadas a mano para que se vean iguales en todos
 // los sistemas (los emoji de bandera no existen en Windows).
@@ -352,6 +371,11 @@ function generarIdioma(L) {
     </section>`,
     body: `
 <section class="band answer"><h2>${T.etiquetas.queEs}</h2><p class="answer-text">${esc(C.faqs[0].a)}</p></section>
+<section class="band sin-tope"><div class="mosaico">
+${foto('manos-circulo', P.alt.manosCirculo, { ancho: '(min-width:860px) 50vw, 100vw', prioridad: true })}
+${foto('nino-columpio', P.alt.ninoColumpio, { ancho: '(min-width:860px) 25vw, 50vw' })}
+${foto('manos-pintura', P.alt.manosPintura, { ancho: '(min-width:860px) 25vw, 50vw' })}
+</div></section>
 ${bloqueConfianza}
 <section class="band"><h2>${esc(P.home.sedesTitulo)}</h2><div class="grid-3">
 ${C.sedes.map((s) => `<article class="card"><p class="tag">${s.bandera} ${esc(s.pais)}</p><h3><a href="${R('sede', s.slug)}">${esc(s.ciudad)}</a></h3><p class="mini">${esc(s.apertura)}</p><p>${esc(s.resumen)}</p></article>`).join('')}
@@ -361,6 +385,7 @@ ${bloqueCifras}
 ${C.proyectos.map((p) => `<article class="card"><p class="tag">${esc(p.tipo)}</p><h3><a href="${R('proyecto', p.slug)}">${esc(p.nombre)}</a></h3><p class="claim">${esc(p.claim)}</p><p>${esc(p.resumen)}</p></article>`).join('')}
 </div></section>
 <section class="band"><h2>${esc(P.home.acopioTitulo)}</h2><p>${esc(P.home.acopioTexto)}</p>
+${foto('ninos-abrazo', P.alt.ninosAbrazo, { clase: 'foto-ancha', ancho: '100vw' })}
 <div class="steps-grid">${C.acopio.flujo.slice(0, 4).map((f) => `<div class="step"><p class="num">${f[0]}</p><h3>${esc(f[1])}</h3><p>${esc(f[2])}</p></div>`).join('')}</div>
 <p class="cta-row" style="margin-top:1.4rem"><a class="btn btn-primary" href="${R('acopio')}">${P.home.acopioCta}</a> <a class="btn btn-ghost" href="${R('tienda')}#impacto">${P.home.catalogoCta}</a></p></section>
 <section class="band media"><h2>${esc(P.home.videoTitulo)}</h2><p>${esc(P.home.videoTexto)}</p>
@@ -376,6 +401,7 @@ ${C.proyectos.map((p) => `<article class="card"><p class="tag">${esc(p.tipo)}</p
 ${C.campanas.map((c) => `<article class="card"><p class="tag">${esc(c.mes)}</p><h3>${esc(c.nombre)}</h3><p>${esc(c.gancho)}</p><p class="mini">${T.etiquetas.meta}: ${esc(c.meta)}</p></article>`).join('')}
 </div><p class="cta-row" style="margin-top:1.4rem"><a class="btn btn-ghost" href="${R('campanas')}">${T.etiquetas.verCalendario}</a></p></section>
 <section class="band"><h2>${esc(P.home.voluntariadoTitulo)}</h2><p>${esc(P.home.voluntariadoTexto)}</p>
+${foto('taller-adultos', P.alt.tallerAdultos, { clase: 'foto-ancha', ancho: '100vw' })}
 <div class="steps-grid">${C.embudoVoluntariado.map((e) => `<div class="step"><p class="num">${e.paso}</p><h3>${esc(e.titulo)}</h3><p>${esc(e.texto)}</p></div>`).join('')}</div>
 <p class="cta-row" style="margin-top:1.4rem"><a class="btn btn-primary btn-lg" href="${R('voluntariado')}">${T.etiquetas.postular}</a></p></section>
 ${bloqueDonacion}${bloqueBoletin}`
@@ -391,6 +417,8 @@ ${bloqueDonacion}${bloqueBoletin}`
     body: `
 <section class="band answer"><h2>${P.fundacion.mision}</h2><p class="answer-text">${esc(P.fundacion.misionTexto)}</p></section>
 <section class="band answer"><h2>${P.fundacion.vision}</h2><p class="answer-text">${esc(C.identidad.vision)}</p><p>${esc(C.identidad.creencia)}</p></section>
+<section class="band sin-tope">${foto('equipo-ninos', P.alt.equipoNinos, { clase: 'foto-ancha', ancho: '100vw' })}</section>
+${galeria([['pintacaritas-nina', P.alt.pintacaritasNina], ['silueta-maternidad', P.alt.siluetaMaternidad], ['retrato-nina', P.alt.retratoNina]])}
 <section class="band"><h2>${P.fundacion.valores}</h2><div class="grid-3">${C.identidad.valores.map((v) => `<article class="card"><p class="tag">${esc(v.nombre)}</p><h3>${esc(v.frase)}</h3><p>${esc(v.texto)}</p></article>`).join('')}</div></section>
 <section class="band"><h2>${P.fundacion.gobierno}</h2><div class="wrap"><table class="tbl"><caption>${P.fundacion.gobiernoCaption}</caption>
 <thead><tr><th scope="col">${P.fundacion.organo}</th><th scope="col">${P.fundacion.responsabilidad}</th></tr></thead>
@@ -428,7 +456,9 @@ ${C.departamentos.map((d) => `<article class="card" id="${d.slug}"><p class="tag
     description: `${C.proyectos.map((p) => p.nombre).join(', ')}.`,
     jsonld: [migas([[T.inicio, R('home')], [P.proyectos.h1, R('proyectos')]])],
     hero: `<section class="hero hero-sm"><p class="eyebrow">${P.proyectos.eyebrow}</p><h1>${esc(P.proyectos.h1)}</h1><p class="lead">${esc(P.proyectos.lead)}</p></section>`,
-    body: `<section class="band"><div class="grid-2">
+    body: `<section class="band sin-tope">${foto('manos-acompanan', P.alt.manosAcompanan, { clase: 'foto-ancha', ancho: '100vw', prioridad: true })}</section>
+${galeria([['taller-pintacaritas', P.alt.tallerPintacaritas], ['show-magia', P.alt.showMagia], ['ninos-utiles', P.alt.ninosUtiles]])}
+<section class="band"><div class="grid-2">
 ${C.proyectos.map((p) => `<article class="card"><p class="tag">${esc(p.tipo)}</p><h3><a href="${R('proyecto', p.slug)}">${esc(p.nombre)}</a></h3><p class="claim">${esc(p.claim)}</p><p>${esc(p.resumen)}</p><ul class="mini-list">${p.metricas.map((m) => `<li>${esc(m)}</li>`).join('')}</ul></article>`).join('')}
 </div></section>${bloqueDonacion}`
   });
@@ -461,7 +491,9 @@ ${bloqueDonacion}`
     description: P.sedes.description,
     jsonld: [orgLd, migas([[T.inicio, R('home')], [P.sedes.h1, R('sedes')]])],
     hero: `<section class="hero hero-sm"><p class="eyebrow">${P.sedes.eyebrow}</p><h1>${esc(P.sedes.h1)}</h1><p class="lead">${esc(P.sedes.lead)}</p></section>`,
-    body: `<section class="band"><div class="grid-3">
+    body: `<section class="band sin-tope">${foto('ninos-valla', P.alt.ninosValla, { clase: 'foto-ancha', ancho: '100vw', prioridad: true })}</section>
+${galeria([['bus-jornada', P.alt.busJornada], ['aula-andina', P.alt.aulaAndina], ['tres-ninos', P.alt.tresNinos]])}
+<section class="band"><div class="grid-3">
 ${C.sedes.map((s) => `<article class="card"><p class="tag">${s.bandera} ${esc(s.pais)}</p><h3><a href="${R('sede', s.slug)}">${esc(s.ciudad)}</a></h3><p class="mini">${esc(s.apertura)}</p><p>${esc(s.resumen)}</p><p><a href="mailto:${s.contacto}">${s.contacto}</a></p></article>`).join('')}
 </div></section>${bloqueDonacion}`
   });
@@ -507,6 +539,8 @@ ${bloqueDonacion}`
 <p class="mini">${esc(C.acopio.nota)}</p></section>
 <section class="band" id="entregar"><h2>${esc(P.acopio.comoEntregarTitulo)}</h2>
 <ul class="mini-list big">${P.acopio.entregas.map((e) => `<li><strong>${esc(e[0])}</strong> ${esc(e[1](C.acopio.direccion, C.acopio.horario))}</li>`).join('')}</ul>
+${foto('una-vida', P.alt.unaVida, { clase: 'foto-ancha', ancho: '100vw' })}
+${foto('entrega-pan', P.alt.entregaPan, { clase: 'foto-ancha', ancho: '100vw' })}
 <p class="cta-row"><a class="btn btn-primary btn-lg" href="${R('contacto')}">${P.acopio.agendar}</a> <a class="btn btn-ghost btn-lg" href="${R('contacto')}#alianzas">${P.acopio.colecta}</a></p></section>
 <section class="band answer"><h2>${P.acopio.trazabilidad}</h2><p class="answer-text">${esc(P.acopio.trazabilidadTexto)}</p></section>
 ${bloqueDonacion}${bloqueBoletin}`
@@ -543,7 +577,7 @@ ${bloqueDonacion}${bloqueBoletin}`
 ${C.tienda.categorias.map((c) => `<article class="card"><h3>${esc(c.nombre)}</h3><p class="mini">${c.items} ${P.tienda.unidades}</p></article>`).join('')}
 </div></section>
 <section class="band"><h2>${P.tienda.productos}</h2><div class="grid-4">
-${C.tienda.productos.map((p) => `<article class="prod"><div class="ph" aria-hidden="true">SOS</div><div class="body"><p class="tag">${esc(p.categoria)}</p><h3>${esc(p.nombre)}</h3><p class="price">${p.oferta ? `<s>$${p.precio.toFixed(2)}</s> $${p.oferta.toFixed(2)}` : `$${p.precio.toFixed(2)}`}</p><p><a class="btn btn-primary" href="${R('contacto')}?producto=${encodeURIComponent(p.nombre)}">${P.tienda.pedir}</a></p></div></article>`).join('')}
+${C.tienda.productos.map((p) => `<article class="prod">${p.foto ? foto(p.foto, p.nombre, { clase: 'prod-foto', ancho: '(min-width:860px) 25vw, 50vw' }) : '<div class="ph" aria-hidden="true">SOS</div>'}<div class="body"><p class="tag">${esc(p.categoria)}</p><h3>${esc(p.nombre)}</h3><p class="price">${p.oferta ? `<s>$${p.precio.toFixed(2)}</s> $${p.oferta.toFixed(2)}` : `$${p.precio.toFixed(2)}`}</p><p><a class="btn btn-primary" href="${R('contacto')}?producto=${encodeURIComponent(p.nombre)}">${P.tienda.pedir}</a></p></div></article>`).join('')}
 </div></section>
 <section class="band answer"><h2>${P.tienda.envios}</h2><p class="answer-text">${esc(P.tienda.enviosTexto)}</p><p class="mini">${esc(P.tienda.enviosNota)}</p></section>
 ${bloqueDonacion}`
@@ -562,6 +596,8 @@ ${bloqueDonacion}`
     ],
     hero: `<section class="hero hero-big"><p class="eyebrow">${P.voluntariado.eyebrow}</p><h1>${esc(P.voluntariado.h1)}</h1><p class="lead">${esc(P.voluntariado.lead)}</p><p class="cta-row"><a class="btn btn-primary btn-lg" href="#postular">${T.etiquetas.postular}</a> <a class="btn btn-ghost btn-lg" href="#areas">${P.voluntariado.verAreas}</a></p></section>`,
     body: `
+<section class="band sin-tope">${foto('manos-circulo', P.alt.manosCirculo, { clase: 'foto-ancha', ancho: '100vw', prioridad: true })}</section>
+${galeria([['jornada-globos', P.alt.jornadaGlobos], ['voluntaria-globos', P.alt.voluntariaGlobos], ['equipo-jornada', P.alt.equipoJornada]])}
 <section class="band"><h2>${P.voluntariado.comoEs}</h2>
 <div class="steps-grid">${C.embudoVoluntariado.map((e) => `<div class="step"><p class="num">${e.paso}</p><h3>${esc(e.titulo)}</h3><p>${esc(e.texto)}</p></div>`).join('')}</div>
 <p class="mini">${esc(P.voluntariado.entrevistaNota)}</p></section>
@@ -597,7 +633,8 @@ ${faqsVol.map((f) => `<details><summary><h2>${esc(f.q)}</h2></summary><p>${esc(f
       { '@context': 'https://schema.org', '@type': 'ItemList', name: P.campanas.h1, itemListElement: C.campanas.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.nombre, description: c.gancho })) }
     ],
     hero: `<section class="hero hero-big"><p class="eyebrow">${P.campanas.eyebrow}</p><h1>${esc(P.campanas.h1)}</h1><p class="lead">${esc(P.campanas.lead)}</p><p class="cta-row"><a class="btn btn-primary btn-lg" href="${R('voluntariado')}">${P.campanas.sumarme}</a></p></section>`,
-    body: `<section class="band"><div class="wrap"><table class="tbl"><caption>${P.campanas.caption}</caption>
+    body: `<section class="band sin-tope">${foto('nina-brazos', P.alt.ninaBrazos, { clase: 'foto-ancha', ancho: '100vw', prioridad: true })}</section>
+<section class="band"><div class="wrap"><table class="tbl"><caption>${P.campanas.caption}</caption>
 <thead><tr><th scope="col">${P.campanas.mes}</th><th scope="col">${P.campanas.campana}</th><th scope="col">${P.campanas.gancho}</th><th scope="col">${P.campanas.activo}</th><th scope="col">${T.etiquetas.meta}</th></tr></thead>
 <tbody>${C.campanas.map((c) => `<tr><td>${esc(c.mes)}</td><td><strong>${esc(c.nombre)}</strong></td><td>${esc(c.gancho)}</td><td>${esc(c.activo)}</td><td>${esc(c.meta)}</td></tr>`).join('')}</tbody></table></div></section>
 <section class="band"><h2>${P.campanas.comoFunciona}</h2><div class="steps-grid">
@@ -660,7 +697,9 @@ ${bloqueBoletin}`
     description: P.involucrate.description,
     jsonld: [migas([[T.inicio, R('home')], [P.involucrate.eyebrow, R('involucrate')]])],
     hero: `<section class="hero hero-sm"><p class="eyebrow">${P.involucrate.eyebrow}</p><h1>${esc(P.involucrate.h1)}</h1><p class="lead">${esc(P.involucrate.lead)}</p><p class="cta-row"><a class="btn btn-primary btn-lg" href="${R('voluntariado')}">${T.etiquetas.postular}</a></p></section>`,
-    body: `<section class="band"><h2>${P.involucrate.otras}</h2><div class="grid-3">
+    body: `<section class="band sin-tope">${foto('nino-pulgar', P.alt.ninoPulgar, { clase: 'foto-ancha', ancho: '100vw', prioridad: true })}</section>
+${galeria([['entrega-utiles', P.alt.entregaUtiles], ['mano-alto', P.alt.manoAlto], ['nina-calle', P.alt.ninaCalle]])}
+<section class="band"><h2>${P.involucrate.otras}</h2><div class="grid-3">
 ${P.involucrate.tarjetas.map((t, i) => `<article class="card"><h3>${esc(t[0])}</h3><p>${esc(t[1])}</p><p><a class="btn btn-ghost" href="${[R('contacto') + '#alianzas', R('contacto'), R('proyecto', 'todo-posi')][i]}">${esc(t[2])}</a></p></article>`).join('')}
 </div></section>${bloqueDonacion}${bloqueBoletin}`
   });
@@ -812,6 +851,7 @@ ${C.blog.map((b) => `<article class="card"><p class="tag"><time datetime="${b.fe
       hero: `<section class="hero hero-big"><p class="eyebrow">${esc(M.titulo)}</p><h1>${esc(M.titulo)}</h1><p class="lead">${esc(M.intro)}</p></section>`,
       body: `
 <section class="band aviso"><p>${esc(M.aviso)}</p></section>
+<section class="band sin-tope">${foto('retrato-nino', P.alt.retratoNino, { clase: 'foto-ancha', ancho: '100vw' })}</section>
 ${M.categorias
   .map((cat) => {
     const lista = CASOS.casos.filter((c) => c.categoria === cat.slug);
@@ -996,8 +1036,13 @@ escribir('site.webmanifest', JSON.stringify({
 /* --- recursos estáticos --- */
 fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
 for (const f of fs.readdirSync(path.join(__dirname, 'src/assets'))) {
+  const origen = path.join(__dirname, 'src/assets', f);
+  if (fs.statSync(origen).isDirectory()) {
+    fs.cpSync(origen, path.join(OUT, 'assets', f), { recursive: true });
+    continue;
+  }
   const destino = f === '.htaccess' ? path.join(OUT, f) : path.join(OUT, 'assets', f);
-  fs.copyFileSync(path.join(__dirname, 'src/assets', f), destino);
+  fs.copyFileSync(origen, destino);
 }
 
 const porIdioma = IDIOMAS.map((i) => `${i.codigo}: ${paginas.filter((p) => p.idioma === i.codigo).length}`).join(' · ');
