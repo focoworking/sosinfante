@@ -591,81 +591,6 @@ body.nav-abierto .site-head{
   .cinta,.foot-cta,.foot-mark{display:none}
 }
 
-/* ---- fotografía ---- */
-.foto{display:block;margin:0}
-.foto img{
-  display:block;width:100%;height:auto;
-  border-radius:var(--radius);
-  background:var(--gris-soft);
-}
-/* Una foto a lo ancho de la banda, con algo de aire arriba. */
-.foto-ancha{margin-top:1.6rem}
-.foto-ancha img{
-  aspect-ratio:16/9;object-fit:cover;
-  box-shadow:0 14px 38px rgba(8,6,7,.14);
-}
-/* Mosaico de la portada: una grande y dos pequeñas en escritorio,
-   apiladas en móvil sin recortes agresivos. */
-.mosaico{display:grid;gap:.9rem;grid-template-columns:1fr}
-.mosaico .foto img{aspect-ratio:4/3;object-fit:cover;box-shadow:0 12px 32px rgba(8,6,7,.13)}
-@media (min-width:860px){
-  .mosaico{grid-template-columns:2fr 1fr 1fr;align-items:stretch}
-  .mosaico .foto{height:100%}
-  .mosaico .foto img{height:100%;aspect-ratio:auto;min-height:320px}
-}
-/* Bandas que solo llevan una foto: sin la línea superior de separación. */
-.sin-tope{border-top:0;padding-top:0}
-@media print{.foto{break-inside:avoid}}
-
-/* ---- medios incrustados: video y pódcast ---- */
-.media p{max-width:68ch}
-.video-marco{
-  position:relative;width:100%;aspect-ratio:16/9;margin-top:1.4rem;
-  border-radius:var(--radius);overflow:hidden;background:var(--negro);
-  box-shadow:0 14px 38px rgba(8,6,7,.16);
-}
-.video-marco iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-
-/* Portada con botón de reproducción: evita cargar el reproductor hasta que
-   alguien decide verlo, y da un objetivo de pulsación grande y evidente. */
-.video-play{
-  position:absolute;inset:0;width:100%;height:100%;
-  padding:0;border:0;background:var(--negro);cursor:pointer;
-  display:grid;place-items:center;
-}
-.video-play img{
-  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
-  transition:opacity .3s ease,transform .5s ease;
-}
-.video-play:hover img,.video-play:focus-visible img{opacity:.82;transform:scale(1.02)}
-.video-icono{
-  position:relative;width:88px;max-width:22%;
-  filter:drop-shadow(0 4px 14px rgba(8,6,7,.45));
-  transition:transform .25s ease;
-}
-.video-icono svg{display:block;width:100%;height:auto}
-.video-icono-fondo{fill:#212121;fill-opacity:.82;transition:fill .25s ease,fill-opacity .25s ease}
-.video-play:hover .video-icono{transform:scale(1.08)}
-.video-play:hover .video-icono-fondo{fill:#FF0000;fill-opacity:1}
-.video-play:focus-visible{outline:3px solid var(--celeste);outline-offset:3px}
-@media (prefers-reduced-motion:reduce){
-  .video-play img,.video-icono,.video-icono-fondo{transition:none}
-  .video-play:hover img{transform:none}
-  .video-play:hover .video-icono{transform:none}
-}
-.podcast-marco{
-  margin-top:1.4rem;border-radius:12px;overflow:hidden;
-  box-shadow:0 10px 28px rgba(8,6,7,.12);
-}
-/* 152px es la altura del reproductor compacto de Spotify; 352px el expandido. */
-.podcast-marco iframe{display:block;width:100%;height:232px;border:0}
-@media (min-width:720px){
-  .podcast-marco iframe{height:352px}
-}
-@media print{
-  .video-marco,.podcast-marco{display:none}
-}
-
 /* ---- selector de idioma: ventana flotante a media altura, lado izquierdo ---- */
 .lang-float{
   position:fixed;left:1rem;top:50%;transform:translateY(-50%);
@@ -746,11 +671,27 @@ body.nav-abierto .lang-float{opacity:0;visibility:hidden;pointer-events:none}
 .accion p{font-size:var(--fs-lead);color:var(--ink);max-width:62ch;margin-bottom:1rem}
 .accion .cta-row{margin:0}
 
-/* ---------- galeria de fotos ---------- */
-.galeria{display:grid;gap:.6rem;grid-template-columns:1fr}
-@media (min-width:720px){.galeria{grid-template-columns:repeat(3,1fr)}}
-.galeria .foto{margin:0}
-.galeria .foto img{aspect-ratio:4/5;object-fit:cover;width:100%;height:100%;display:block}
-@media (min-width:720px){.galeria .foto img{aspect-ratio:1/1}}
-.prod .prod-foto{margin:0;display:block;background:#fff}
-.prod .prod-foto img{aspect-ratio:4/3;object-fit:contain;width:100%;display:block;background:#fff}
+/* ---------- Podcast Adulto Protector ---------- */
+.pod-hero{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(1.2rem,4vw,3rem);align-items:center}
+.pod-hero-arte{width:clamp(180px,28vw,400px);height:auto;border-radius:var(--radius);box-shadow:0 18px 40px rgba(8,6,7,.18)}
+.pod-hero-arte-sm{width:clamp(140px,20vw,240px)}
+.pod-player{display:flex;gap:1rem;align-items:center;padding:1rem;border:1px solid var(--celeste-line);background:var(--celeste-soft);border-radius:12px;max-width:760px}
+.pod-player img{width:96px;height:96px;border-radius:var(--radius);flex:none}
+.pod-player p{margin:.15rem 0}
+.pod-card{display:grid;grid-template-columns:112px minmax(0,1fr);gap:1rem;align-items:start}
+.pod-card-arte img{width:112px;height:112px;border-radius:var(--radius);display:block}
+.pod-capitulos{list-style:none;padding:0;margin:0;columns:2 18rem;column-gap:2rem}
+.pod-capitulos li{break-inside:avoid;padding:.35rem 0;border-bottom:1px solid var(--line)}
+.pod-t{font-variant-numeric:tabular-nums;font-weight:700;color:var(--celeste-ink);margin-right:.5rem}
+.pod-transcripcion h3{margin-top:2rem}
+.pod-transcripcion ol,.pod-transcripcion ul{max-width:68ch;font-size:var(--fs-lead);line-height:1.55}
+.pod-aviso-linea{font-style:italic;color:var(--celeste-ink)}
+.pod-hueco{background:#FFF3C4;padding:0 .2em;border-radius:3px}
+.pod-nav{display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+.pod-escucha{background:var(--celeste-soft)}
+@media (max-width:720px){
+  .pod-hero{grid-template-columns:1fr}
+  .pod-hero-arte{order:-1;width:min(70vw,280px)}
+  .pod-card{grid-template-columns:80px minmax(0,1fr)}
+  .pod-card-arte img{width:80px;height:80px}
+}
