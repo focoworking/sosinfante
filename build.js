@@ -888,8 +888,7 @@ ${C.cifras.map((c) => `- ${c.dato}: ${c.texto} ${T.etiquetas.fuente}: ${c.fuente
 ${C.proyectos.map((p) => `- [${p.nombre}](${DOMINIO}${R('proyecto', p.slug)}): ${p.resumen}`).join('\n')}
 
 ## FAQ
-${C.faqs.map((f) => `- ${f.q} ${f.a}`).join('\n')}
-${POD.llms || ''}
+${C.faqs.map((f) => `- ${f.q} ${f.a}`).join('\n')}${POD.llms || ''}
 `);
 
   escribir(`${prefijo}feed.xml`, `<?xml version="1.0" encoding="UTF-8"?>

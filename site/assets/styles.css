@@ -670,3 +670,28 @@ body.nav-abierto .lang-float{opacity:0;visibility:hidden;pointer-events:none}
 .accion .inner{max-width:var(--max);margin:0 auto}
 .accion p{font-size:var(--fs-lead);color:var(--ink);max-width:62ch;margin-bottom:1rem}
 .accion .cta-row{margin:0}
+
+/* ---------- Podcast Adulto Protector ---------- */
+.pod-hero{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(1.2rem,4vw,3rem);align-items:center}
+.pod-hero-arte{width:clamp(180px,28vw,400px);height:auto;border-radius:var(--radius);box-shadow:0 18px 40px rgba(8,6,7,.18)}
+.pod-hero-arte-sm{width:clamp(140px,20vw,240px)}
+.pod-player{display:flex;gap:1rem;align-items:center;padding:1rem;border:1px solid var(--celeste-line);background:var(--celeste-soft);border-radius:12px;max-width:760px}
+.pod-player img{width:96px;height:96px;border-radius:var(--radius);flex:none}
+.pod-player p{margin:.15rem 0}
+.pod-card{display:grid;grid-template-columns:112px minmax(0,1fr);gap:1rem;align-items:start}
+.pod-card-arte img{width:112px;height:112px;border-radius:var(--radius);display:block}
+.pod-capitulos{list-style:none;padding:0;margin:0;columns:2 18rem;column-gap:2rem}
+.pod-capitulos li{break-inside:avoid;padding:.35rem 0;border-bottom:1px solid var(--line)}
+.pod-t{font-variant-numeric:tabular-nums;font-weight:700;color:var(--celeste-ink);margin-right:.5rem}
+.pod-transcripcion h3{margin-top:2rem}
+.pod-transcripcion ol,.pod-transcripcion ul{max-width:68ch;font-size:var(--fs-lead);line-height:1.55}
+.pod-aviso-linea{font-style:italic;color:var(--celeste-ink)}
+.pod-hueco{background:#FFF3C4;padding:0 .2em;border-radius:3px}
+.pod-nav{display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+.pod-escucha{background:var(--celeste-soft)}
+@media (max-width:720px){
+  .pod-hero{grid-template-columns:1fr}
+  .pod-hero-arte{order:-1;width:min(70vw,280px)}
+  .pod-card{grid-template-columns:80px minmax(0,1fr)}
+  .pod-card-arte img{width:80px;height:80px}
+}
