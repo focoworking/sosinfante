@@ -31,7 +31,13 @@ const paginas = []; // {url, idioma} de todo lo publicado, para sitemap y feeds
 // Prefija las rutas absolutas cuando el sitio se publica en una subcarpeta.
 const rebase = (html) =>
   BASE
-    ? html.replace(/(href|src)="\/(?!\/)/g, `$1="${BASE}/`).replace(/(content=")\/(?!\/)/g, `$1${BASE}/`)
+    ? html
+        .replace(/(href|src|poster)="\/(?!\/)/g, `$1="${BASE}/`)
+        // el selector de idioma lleva las rutas dentro de un JSON en data-idiomas.
+        .replace(/"u":"\/(?!\/)/g, `"u":"${BASE}/`)
+        .replace(/(content=")\/(?!\/)/g, `$1${BASE}/`)
+        // srcset lleva varias rutas separadas por comas; hay que prefijarlas todas.
+        .replace(/srcset="([^"]*)"/g, (_, lista) => `srcset="${lista.replace(/(^|,\s*)\/(?!\/)/g, `$1${BASE}/`)}"`)
     : html;
 
 // Marca los bloques que aparecen al desplazar. Sin JS siguen visibles.
