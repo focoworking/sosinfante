@@ -13,6 +13,12 @@ const es = {
     acopioCta: 'Cómo donar en especie',
     catalogoCta: 'Catálogo de impacto',
     campanasTitulo: 'Campañas del año',
+    videoTitulo: 'Míranos en video',
+    videoTexto: 'Un vistazo a lo que hacemos en Miami, Quito y Valera, contado por quienes lo sostienen.',
+    videoCta: 'Ver el canal',
+    podcastTitulo: '#TienesQueCreerme',
+    podcastTexto: 'Nuestro pódcast sobre protección de la niñez: historias, cifras y conversaciones con quienes trabajan en terreno.',
+    podcastCta: 'Escuchar en Spotify',
     voluntariadoTitulo: 'Súmate como voluntario',
     voluntariadoTexto:
       'Cuatro pasos, sin CV obligatorio. Áreas: psicología, medicina, trabajo social, editorial, social media, diseño, datos, traducción y logística.'
@@ -360,6 +366,12 @@ const en = {
     acopioCta: 'How to donate goods',
     catalogoCta: 'Impact catalog',
     campanasTitulo: 'This year’s campaigns',
+    videoTitulo: 'See us on video',
+    videoTexto: 'A look at what we do in Miami, Quito and Valera, told by the people who keep it running.',
+    videoCta: 'Visit the channel',
+    podcastTitulo: '#TienesQueCreerme',
+    podcastTexto: 'Our podcast on child protection: stories, figures and conversations with people working on the ground.',
+    podcastCta: 'Listen on Spotify',
     voluntariadoTitulo: 'Join as a volunteer',
     voluntariadoTexto:
       'Four steps, no résumé required. Areas: psychology, medicine, social work, editorial, social media, design, data, translation and logistics.'
@@ -706,6 +718,12 @@ const pt = {
     acopioCta: 'Como doar materiais',
     catalogoCta: 'Catálogo de impacto',
     campanasTitulo: 'Campanhas do ano',
+    videoTitulo: 'Veja em vídeo',
+    videoTexto: 'Um olhar sobre o que fazemos em Miami, Quito e Valera, contado por quem sustenta o trabalho.',
+    videoCta: 'Ver o canal',
+    podcastTitulo: '#TienesQueCreerme',
+    podcastTexto: 'Nosso podcast sobre proteção da infância: histórias, números e conversas com quem trabalha em campo.',
+    podcastCta: 'Ouvir no Spotify',
     voluntariadoTitulo: 'Entre como voluntário',
     voluntariadoTexto:
       'Quatro passos, sem currículo obrigatório. Áreas: psicologia, medicina, serviço social, editorial, redes sociais, design, dados, tradução e logística.'
