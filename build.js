@@ -60,6 +60,8 @@ const VIDEO_YT = 'lZEqxV7_GbM';
 const PODCAST_SPOTIFY = '2JHpE3X8ECUab0CNxzURZv';
 const CANAL_YT = 'https://www.youtube.com/@sosinfante';
 const EPISODIO_SPOTIFY = 'https://open.spotify.com/episode/' + PODCAST_SPOTIFY;
+// sub_confirmation=1 abre el diálogo de suscripción de YouTube directamente.
+const SUSCRIBIR_YT = CANAL_YT + '?sub_confirmation=1';
 
 /* ---------- banderas simbólicas del selector de idioma ---------- */
 // Tres marcas circulares, dibujadas a mano para que se vean iguales en todos
@@ -362,11 +364,14 @@ ${C.proyectos.map((p) => `<article class="card"><p class="tag">${esc(p.tipo)}</p
 <div class="steps-grid">${C.acopio.flujo.slice(0, 4).map((f) => `<div class="step"><p class="num">${f[0]}</p><h3>${esc(f[1])}</h3><p>${esc(f[2])}</p></div>`).join('')}</div>
 <p class="cta-row" style="margin-top:1.4rem"><a class="btn btn-primary" href="${R('acopio')}">${P.home.acopioCta}</a> <a class="btn btn-ghost" href="${R('tienda')}#impacto">${P.home.catalogoCta}</a></p></section>
 <section class="band media"><h2>${esc(P.home.videoTitulo)}</h2><p>${esc(P.home.videoTexto)}</p>
-<div class="video-marco"><iframe src="https://www.youtube-nocookie.com/embed/${VIDEO_YT}" title="${esc(P.home.videoTitulo)}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-<p class="cta-row" style="margin-top:1.2rem"><a class="btn btn-ghost" href="${CANAL_YT}" rel="noopener">${esc(P.home.videoCta)}</a></p></section>
+<div class="video-marco"><button class="video-play" type="button" data-video="${VIDEO_YT}" aria-label="${esc(P.home.videoPlay)}">
+<img src="https://i.ytimg.com/vi/${VIDEO_YT}/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
+<span class="video-icono" aria-hidden="true"><svg viewBox="0 0 68 48" focusable="false"><path class="video-icono-fondo" d="M66.5 7.7a8.6 8.6 0 0 0-6-6C55.2 0 34 0 34 0S12.8 0 7.5 1.7a8.6 8.6 0 0 0-6 6A89.6 89.6 0 0 0 0 24a89.6 89.6 0 0 0 1.5 16.3 8.6 8.6 0 0 0 6 6C12.8 48 34 48 34 48s21.2 0 26.5-1.7a8.6 8.6 0 0 0 6-6A89.6 89.6 0 0 0 68 24a89.6 89.6 0 0 0-1.5-16.3z"/><path d="M45 24 27 14v20z" fill="#fff"/></svg></span>
+</button></div>
+<p class="cta-row" style="margin-top:1.2rem"><a class="btn btn-primary" href="${SUSCRIBIR_YT}" rel="noopener">${esc(P.home.videoSuscribir)}</a> <a class="btn btn-ghost" href="${CANAL_YT}" rel="noopener">${esc(P.home.videoCta)}</a></p></section>
 <section class="band media"><h2>${esc(P.home.podcastTitulo)}</h2><p>${esc(P.home.podcastTexto)}</p>
 <div class="podcast-marco"><iframe src="https://open.spotify.com/embed/episode/${PODCAST_SPOTIFY}" title="${esc(P.home.podcastTitulo)}" loading="lazy" allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe></div>
-<p class="cta-row" style="margin-top:1.2rem"><a class="btn btn-ghost" href="${EPISODIO_SPOTIFY}" rel="noopener">${esc(P.home.podcastCta)}</a></p></section>
+<p class="cta-row" style="margin-top:1.2rem"><a class="btn btn-primary" href="${EPISODIO_SPOTIFY}" rel="noopener">${esc(P.home.podcastSeguir)}</a> <a class="btn btn-ghost" href="${EPISODIO_SPOTIFY}" rel="noopener">${esc(P.home.podcastCta)}</a></p></section>
 <section class="band"><h2>${esc(P.home.campanasTitulo)}</h2><div class="grid-3">
 ${C.campanas.map((c) => `<article class="card"><p class="tag">${esc(c.mes)}</p><h3>${esc(c.nombre)}</h3><p>${esc(c.gancho)}</p><p class="mini">${T.etiquetas.meta}: ${esc(c.meta)}</p></article>`).join('')}
 </div><p class="cta-row" style="margin-top:1.4rem"><a class="btn btn-ghost" href="${R('campanas')}">${T.etiquetas.verCalendario}</a></p></section>
