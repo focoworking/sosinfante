@@ -9,6 +9,7 @@ const path = require('path');
 const { IDIOMAS, ruta, alternativas } = require('./src/i18n/rutas.js');
 const UI = require('./src/i18n/ui.js');
 const PAGINAS = require('./src/i18n/paginas.js');
+const PODCAST = require('./src/podcast.js');
 
 const OUT = path.join(__dirname, 'site');
 const BASE = (process.env.BASE_PATH || '').replace(/\/+$/, '');
@@ -72,6 +73,7 @@ const archivoDe = (url) => url.replace(/^\//, '').replace(/\/$/, '') + (url === 
 
 // Una página solo declara alternativa en los idiomas donde realmente existe.
 function idiomasCon(clave, slug) {
+  if (clave === 'podcast' || clave === 'episodio') return ['es'];
   if (clave !== 'casos' && clave !== 'caso') return null;
   return IDIOMAS.filter((i) => {
     try {
@@ -113,6 +115,8 @@ function plantilla({ L, C, T, P, url, clave, slug, title, description, body, her
     require(`./src/i18n/casos-${L}.js`);
     nav.push(['casos', T.nav.casos]);
   } catch (e) { /* ese idioma aún no tiene la sección */ }
+  // El podcast es solo en español y entra al menú desde su primera entrega.
+  if (L === 'es' && PODCAST.activo()) nav.push(['podcast', 'Podcast']);
 
   return `<!doctype html>
 <html lang="${T.htmlLang}">
@@ -769,6 +773,18 @@ ${C.blog.map((b) => `<article class="card"><p class="tag"><time datetime="${b.fe
     });
   });
 
+  /* --- podcast (solo español) --- */
+  const POD = L === 'es'
+    ? PODCAST.generarPodcast({ C, T, CASOS, pagina, R, esc, DOMINIO, migas, bloqueBoletin })
+    : { activo: false, porCaso: {} };
+  const bloquePodcast = (id) => {
+    const eps = POD.porCaso[id];
+    if (!eps) return '';
+    return `<section class="band pod-escucha"><p class="eyebrow">Escúchalo en el podcast · #TienesQueCreerme</p><h2>Este caso, contado en Adulto Protector</h2><p class="cta-row">${eps
+      .map((e) => `<a class="btn btn-primary" href="${e.url}">${esc(e.codigo)} · ${esc(e.corto)}</a>`)
+      .join(' ')}</p></section>`;
+  };
+
   /* --- casos reales --- */
   if (CASOS && CASOS.casos.length) {
     const M = CASOS.META;
@@ -837,7 +853,7 @@ ${c.accion ? `<section class="band accion"><div class="inner"><p>${esc(c.accion.
 <section class="band fuentes"><h2>${T.etiquetas.fuente}</h2><ul class="mini-list big">
 ${c.fuentes.map((f) => `<li><a href="${f.url}" rel="noopener nofollow">${esc(f.nombre)}</a></li>`).join('')}
 </ul><p class="mini">${esc(M.aviso)}</p></section>
-${bloqueDonacion}${bloqueBoletin}`
+${bloquePodcast(c.id)}${bloqueDonacion}${bloqueBoletin}`
       });
     });
   }
@@ -873,6 +889,7 @@ ${C.proyectos.map((p) => `- [${p.nombre}](${DOMINIO}${R('proyecto', p.slug)}): $
 
 ## FAQ
 ${C.faqs.map((f) => `- ${f.q} ${f.a}`).join('\n')}
+${POD.llms || ''}
 `);
 
   escribir(`${prefijo}feed.xml`, `<?xml version="1.0" encoding="UTF-8"?>

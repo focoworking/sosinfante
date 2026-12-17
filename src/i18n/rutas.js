@@ -24,6 +24,8 @@ const RUTAS = {
     contacto: '/contacto/',
     casos: '/casos-reales/',
     caso: '/casos-reales/{slug}/',
+    podcast: '/podcast/',
+    episodio: '/podcast/{slug}/',
     blog: '/blog/',
     nota: '/blog/{slug}/',
     legal: '/legal/{slug}/'
@@ -50,6 +52,8 @@ const RUTAS = {
     contacto: '/en/contact/',
     casos: '/en/real-cases/',
     caso: '/en/real-cases/{slug}/',
+    podcast: '/en/podcast/',
+    episodio: '/en/podcast/{slug}/',
     blog: '/en/stories/',
     nota: '/en/stories/{slug}/',
     legal: '/en/legal/{slug}/'
@@ -76,6 +80,8 @@ const RUTAS = {
     contacto: '/pt/contato/',
     casos: '/pt/casos-reais/',
     caso: '/pt/casos-reais/{slug}/',
+    podcast: '/pt/podcast/',
+    episodio: '/pt/podcast/{slug}/',
     blog: '/pt/historias/',
     nota: '/pt/historias/{slug}/',
     legal: '/pt/legal/{slug}/'
