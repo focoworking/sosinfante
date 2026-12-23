@@ -21,6 +21,7 @@ module.exports = {
       tienda: 'tienda',
       voluntariado: 'voluntariado',
       campanas: 'campañas',
+      podcast: 'pódcast',
       casos: 'casos reales'
     },
     topbar: 'Reapertura 2026 · Miami 🇺🇸 · Quito 🇪🇨 · Valera 🇻🇪 —',
@@ -36,6 +37,7 @@ module.exports = {
       aliados: 'Aliados y empresas',
       prensa: 'Prensa',
       blog: 'Blog',
+      podcast: 'Pódcast',
       casos: 'Casos reales',
       faq: 'Preguntas frecuentes',
       contactoEnlace: 'Contacto',
@@ -102,6 +104,7 @@ module.exports = {
       tienda: 'shop',
       voluntariado: 'volunteer',
       campanas: 'campaigns',
+      podcast: 'podcast',
       casos: 'real cases'
     },
     topbar: 'Reopening 2026 · Miami 🇺🇸 · Quito 🇪🇨 · Valera 🇻🇪 —',
@@ -117,6 +120,7 @@ module.exports = {
       aliados: 'Corporate partners',
       prensa: 'Press',
       blog: 'Stories',
+      podcast: 'Podcast',
       casos: 'Real cases',
       faq: 'Frequently asked questions',
       contactoEnlace: 'Contact',
@@ -183,6 +187,7 @@ module.exports = {
       tienda: 'loja',
       voluntariado: 'voluntariado',
       campanas: 'campanhas',
+      podcast: 'podcast',
       casos: 'casos reais'
     },
     topbar: 'Reabertura 2026 · Miami 🇺🇸 · Quito 🇪🇨 · Valera 🇻🇪 —',
@@ -198,6 +203,7 @@ module.exports = {
       aliados: 'Parceiros e empresas',
       prensa: 'Imprensa',
       blog: 'Histórias',
+      podcast: 'Podcast',
       casos: 'Casos reais',
       faq: 'Perguntas frequentes',
       contactoEnlace: 'Contato',

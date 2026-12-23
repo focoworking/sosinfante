@@ -759,3 +759,47 @@ body.nav-abierto .lang-float{opacity:0;visibility:hidden;pointer-events:none}
 .clips{display:grid;gap:.7rem;grid-template-columns:1fr}
 @media (min-width:720px){.clips{grid-template-columns:1fr 1fr}}
 .clip{width:100%;display:block;border-radius:14px;background:#000;aspect-ratio:16/9;object-fit:cover}
+
+/* ---------- pódcast #TienesQueCreerme ---------- */
+.btn-spotify{background:#1DB954;color:#06281A;border:1px solid #1DB954}
+.btn-spotify:hover,.btn-spotify:focus-visible{background:#19a34a;border-color:#19a34a;color:#fff}
+.plataformas{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+
+.episodios{display:grid;gap:1.4rem;grid-template-columns:1fr}
+@media (min-width:860px){.episodios{grid-template-columns:repeat(3,1fr)}}
+.episodio{border:1px solid var(--gris-line);border-radius:18px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.episodio-foto{position:relative;display:block}
+.episodio-foto .foto{margin:0}
+.episodio-foto img{aspect-ratio:16/10;object-fit:cover;width:100%;display:block}
+.episodio-num{position:absolute;left:.9rem;bottom:.9rem;background:var(--negro);color:#fff;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding:.35rem .7rem;border-radius:999px}
+.episodio-cuerpo{padding:1.2rem 1.2rem 1.4rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.episodio-cuerpo h3{margin:0;font-size:1.3rem;line-height:1.2}
+.episodio-cuerpo h3 a{color:inherit;text-decoration:none}
+.episodio-cuerpo h3 a:hover{color:var(--celeste-ink)}
+.episodio-cuerpo .cta-row{margin-top:auto}
+
+.episodio-hero .firma{color:var(--gris-ink);font-size:.95rem;margin:.2rem 0 1rem}
+.articulo{max-width:46rem}
+.articulo .entrada{font-size:clamp(1.15rem,2.4vw,1.45rem);line-height:1.5;font-weight:500}
+.articulo h2{margin-top:2.2rem}
+.articulo p{line-height:1.7}
+
+.destacado{padding-top:0}
+.frase{margin:0;border:0;border-left:4px solid var(--celeste);padding:1.2rem 0 1.2rem 1.4rem}
+.frase p{font-size:clamp(1.3rem,3.4vw,2rem);line-height:1.25;font-weight:600;margin:0}
+
+.cifras .cifra{border-top:3px solid var(--celeste);padding-top:1rem}
+.cifra-dato{font-size:clamp(2.2rem,6vw,3.2rem);line-height:1;font-weight:700;color:var(--celeste-ink);margin:0 0 .5rem}
+
+.voces .voz{margin:0;background:var(--gris-soft);border-radius:16px;padding:1.3rem}
+.voces blockquote{margin:0;border:0;padding:0}
+.voces blockquote p{font-size:1.15rem;line-height:1.45;font-style:italic;margin:0}
+.voces figcaption{margin-top:.8rem;font-size:.82rem;color:var(--gris-ink)}
+
+.aclaratoria{background:var(--celeste-soft);border-radius:18px;padding:1.6rem}
+.aclaratoria p{max-width:48rem;line-height:1.65}
+.aclaratoria .mini-list{margin-top:1rem}
+.ayuda{border:1px solid var(--gris-line);border-radius:18px;padding:1.6rem}
+.fuentes a{word-break:break-word}
+.episodio-foto img{filter:grayscale(1) contrast(1.05)}
+.episodio:hover .episodio-foto img{filter:grayscale(0)}

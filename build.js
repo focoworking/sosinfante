@@ -150,6 +150,7 @@ function plantilla({ L, C, T, P, url, clave, slug, title, description, body, her
     ['campanas', T.nav.campanas]
   ];
   // Casos reales entra al menú solo en los idiomas donde la sección existe.
+  try { require(`./src/i18n/podcast-${L}.js`); nav.push(['podcast', T.nav.podcast]); } catch (e) {}
   try {
     require(`./src/i18n/casos-${L}.js`);
     nav.push(['casos', T.nav.casos]);
@@ -243,6 +244,7 @@ ${body}
         <li><a href="${R('aliados')}">${T.pie.aliados}</a></li>
         <li><a href="${R('prensa')}">${T.pie.prensa}</a></li>
         <li><a href="${R('blog')}">${T.pie.blog}</a></li>
+        ${(() => { try { require(`./src/i18n/podcast-${L}.js`); return `<li><a href="${R('podcast')}">${UI[L].pie.podcast}</a></li>`; } catch (e) { return ''; } })()}
         ${(() => { try { require(`./src/i18n/casos-${L}.js`); return `<li><a href="${R('casos')}">${UI[L].pie.casos}</a></li>`; } catch (e) { return ''; } })()}
         <li><a href="${R('faq')}">${T.pie.faq}</a></li>
         <li><a href="${R('contacto')}">${T.pie.contactoEnlace}</a></li>
@@ -292,6 +294,8 @@ function generarIdioma(L) {
   const C = require(`./src/i18n/${L}.js`);
   let CASOS = null;
   try { CASOS = require(`./src/i18n/casos-${L}.js`); } catch (e) { /* ese idioma aún no tiene la sección */ }
+  let POD = null;
+  try { POD = require(`./src/i18n/podcast-${L}.js`); } catch (e) { /* el pódcast aún no está en ese idioma */ }
   const T = UI[L];
   const P = PAGINAS[L];
   const R = (c, s) => ruta(c, L, s);
@@ -847,6 +851,124 @@ ${C.blog.map((b) => `<article class="card"><p class="tag"><time datetime="${b.fe
       body: `<section class="band article">${b.cuerpo.map((p) => `<p>${esc(p)}</p>`).join('')}</section>${bloqueDonacion}`
     });
   });
+
+  /* --- pódcast #TienesQueCreerme --- */
+  if (POD && POD.episodios.length) {
+    const PM = POD.META;
+    const ytId = (u) => (String(u).match(/[?&]v=([\w-]{6,})/) || [])[1] || null;
+    const spId = (u) => (String(u).match(/episode\/([\w]{6,})/) || [])[1] || null;
+
+    const aclaratoria = `<section class="band aclaratoria" id="aclaratoria"><h2>${esc(PM.aclaratoria)}</h2>
+${PM.aclaratoriaTexto.map((t) => `<p>${esc(t)}</p>`).join('')}
+<ul class="mini-list">${PM.protocolo.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></section>`;
+
+    const ayuda = `<section class="band ayuda"><h2>${esc(PM.ayuda)}</h2>
+<ul class="mini-list big">${PM.lineas.map(([p, t]) => `<li><strong>${esc(p)}</strong> · ${esc(t)}</li>`).join('')}</ul></section>`;
+
+    const botones = (e, grandes) => {
+      const k = grandes ? ' btn-lg' : '';
+      return `<p class="cta-row plataformas"><a class="btn btn-primary${k}" href="${e.youtube}" rel="noopener">${esc(PM.youtube)}</a> <a class="btn btn-spotify${k}" href="${e.spotify}" rel="noopener">${esc(PM.spotify)}</a></p>`;
+    };
+
+    pagina({
+      clave: 'podcast',
+      title: PM.title,
+      description: PM.description,
+      jsonld: [
+        migas([[T.inicio, R('home')], [PM.titulo, R('podcast')]]),
+        {
+          '@context': 'https://schema.org',
+          '@type': 'PodcastSeries',
+          name: PM.titulo,
+          description: PM.description,
+          url: DOMINIO + R('podcast'),
+          inLanguage: 'es',
+          publisher: { '@id': DOMINIO + '/#organization' },
+          hasPart: POD.episodios.map((e) => ({ '@type': 'PodcastEpisode', name: e.titulo, episodeNumber: e.numero, url: DOMINIO + R('episodio', e.slug), datePublished: e.fecha }))
+        }
+      ],
+      hero: `<section class="hero hero-big"><p class="eyebrow">${esc(PM.eyebrow)}</p><h1>${esc(PM.h1)}</h1><p class="lead">${esc(PM.lead)}</p>
+<p class="cta-row plataformas"><a class="btn btn-primary btn-lg" href="${PM.canalYoutube}" rel="noopener">${esc(PM.youtube)}</a> <a class="btn btn-spotify btn-lg" href="${PM.canalSpotify}" rel="noopener">${esc(PM.spotify)}</a></p></section>`,
+      body: `
+<section class="band sin-tope"><div class="episodios">
+${POD.episodios.map((e) => `<article class="episodio">
+<a class="episodio-foto" href="${R('episodio', e.slug)}" aria-hidden="true" tabindex="-1">${foto(e.foto, '', { ancho: '(min-width:860px) 33vw, 100vw' })}<span class="episodio-num">${PM.episodio} ${e.numero}</span></a>
+<div class="episodio-cuerpo">
+<p class="tag">${PM.episodio} ${e.numero} · ${esc(e.duracion)}</p>
+<h3><a href="${R('episodio', e.slug)}">${esc(e.titulo)}</a></h3>
+<p>${esc(e.bajada)}</p>
+<p class="mini">${esc(PM.redaccion)} · ${esc(PM.voz)}</p>
+<p class="cta-row"><a class="btn btn-primary" href="${R('episodio', e.slug)}">${esc(PM.leer)}</a></p>
+</div></article>`).join('')}
+</div></section>
+${aclaratoria}
+${ayuda}
+${bloqueDonacion}${bloqueBoletin}`
+    });
+
+    POD.episodios.forEach((e) => {
+      const otros = POD.episodios.filter((o) => o.slug !== e.slug);
+      const yt = ytId(e.youtube);
+      const sp = spId(e.spotify);
+      pagina({
+        clave: 'episodio',
+        slug: e.slug,
+        title: `${e.titulo} · ${PM.h1}`,
+        description: e.bajada,
+        jsonld: [
+          migas([[T.inicio, R('home')], [PM.titulo, R('podcast')], [e.titulo, R('episodio', e.slug)]]),
+          {
+            '@context': 'https://schema.org',
+            '@type': 'PodcastEpisode',
+            name: e.titulo,
+            episodeNumber: e.numero,
+            abstract: e.bajada,
+            url: DOMINIO + R('episodio', e.slug),
+            datePublished: e.fecha,
+            inLanguage: 'es',
+            timeRequired: 'PT24M',
+            partOfSeries: { '@type': 'PodcastSeries', name: PM.titulo, url: DOMINIO + R('podcast') },
+            author: { '@type': 'Organization', name: C.site.name },
+            publisher: { '@id': DOMINIO + '/#organization' },
+            citation: e.fuentes.map((f) => ({ '@type': 'CreativeWork', name: f.nombre, url: f.url }))
+          }
+        ],
+        hero: `<section class="hero hero-sm episodio-hero"><p class="eyebrow">${PM.episodio} ${e.numero} · ${esc(e.duracion)}</p><h1>${esc(e.titulo)}</h1><p class="lead">${esc(e.bajada)}</p>
+<p class="firma">${esc(PM.redaccion)} · ${esc(PM.voz)}</p>
+${botones(e, true)}</section>`,
+        body: `
+<section class="band sin-tope">${foto(e.foto, esc(e.titulo), { clase: 'foto-ancha', ancho: '100vw', prioridad: true })}</section>
+<section class="band aviso"><p>${esc(PM.avisoContenido)}</p></section>
+<section class="band articulo">
+<p class="entrada">${esc(e.entrada)}</p>
+${e.cuerpo.map(([h, ps]) => `${h ? `<h2>${esc(h)}</h2>` : ''}${ps.map((t) => `<p>${esc(t)}</p>`).join('')}`).join('')}
+</section>
+<section class="band destacado"><blockquote class="frase"><p>${esc(e.frase)}</p></blockquote></section>
+<section class="band"><h2>${esc(PM.lasCifras)}</h2><div class="grid-3 cifras">
+${e.cifras.map((c) => `<article class="cifra"><p class="cifra-dato">${esc(c.dato)}</p><p>${esc(c.texto)}</p><p class="mini">${esc(c.fuente)}</p></article>`).join('')}
+</div></section>
+<section class="band"><h2>${esc(PM.lasVoces)}</h2><div class="grid-2 voces">
+${e.voces.map((v) => `<figure class="voz"><blockquote><p>«${esc(v.texto)}»</p></blockquote><figcaption>${esc(v.nota)}</figcaption></figure>`).join('')}
+</div></section>
+<section class="band"><h2>${esc(PM.queHago)}</h2><div class="steps-grid">
+${e.acciones.map((t, i) => `<div class="step"><p class="num">${i + 1}</p><p>${esc(t)}</p></div>`).join('')}
+</div></section>
+<section class="band"><h2>${esc(PM.escuchar)}</h2>
+${yt ? `<div class="video-marco"><button class="video-play" type="button" data-video="${yt}" aria-label="${esc(PM.youtube)}"><img src="https://i.ytimg.com/vi/${yt}/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"><span class="video-icono" aria-hidden="true"><svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.5 7.7a8.6 8.6 0 0 0-6-6C55.2 0 34 0 34 0S12.8 0 7.5 1.7a8.6 8.6 0 0 0-6 6A90 90 0 0 0 0 24a90 90 0 0 0 1.5 16.3 8.6 8.6 0 0 0 6 6C12.8 48 34 48 34 48s21.2 0 26.5-1.7a8.6 8.6 0 0 0 6-6A90 90 0 0 0 68 24a90 90 0 0 0-1.5-16.3z" fill="#f00"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg></span></button></div>` : ''}
+${sp ? `<div class="podcast-marco"><iframe src="https://open.spotify.com/embed/episode/${sp}" title="${esc(e.titulo)}" loading="lazy" allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe></div>` : ''}
+${botones(e, true)}</section>
+<section class="band"><h2>${esc(PM.fuentes)}</h2><ul class="mini-list big fuentes">
+${e.fuentes.map((f) => `<li><a href="${f.url}" rel="noopener nofollow">${esc(f.nombre)}</a></li>`).join('')}
+</ul></section>
+${aclaratoria}
+${ayuda}
+<section class="band"><h2>${esc(PM.todosLos)}</h2><div class="grid-2">
+${otros.map((o) => `<article class="card"><p class="tag">${PM.episodio} ${o.numero}</p><h3><a href="${R('episodio', o.slug)}">${esc(o.titulo)}</a></h3><p>${esc(o.bajada)}</p></article>`).join('')}
+</div><p class="cta-row"><a class="btn btn-ghost" href="${R('podcast')}">${esc(PM.volver)}</a></p></section>
+${bloqueDonacion}${bloqueBoletin}`
+      });
+    });
+  }
 
   /* --- casos reales --- */
   if (CASOS && CASOS.casos.length) {
