@@ -113,6 +113,17 @@ const archivoDe = (url) => url.replace(/^\//, '').replace(/\/$/, '') + (url === 
 
 // Una página solo declara alternativa en los idiomas donde realmente existe.
 function idiomasCon(clave, slug) {
+  if (clave === 'podcast' || clave === 'episodio') {
+    return IDIOMAS.filter((i) => {
+      try {
+        const m = require(`./src/i18n/podcast-${i.codigo}.js`);
+        if (!m.episodios.length) return false;
+        return clave === 'podcast' || m.episodios.some((e) => e.slug === slug);
+      } catch (e) {
+        return false;
+      }
+    }).map((i) => i.codigo);
+  }
   if (clave !== 'casos' && clave !== 'caso') return null;
   return IDIOMAS.filter((i) => {
     try {
@@ -199,7 +210,7 @@ ${ld}
     </div>
   </nav>
 </header>
-${menuIdiomas.length > 1 ? `<div class="lang-float" data-idiomas='${JSON.stringify(alts.map((a) => ({ c: a.idioma.codigo, u: a.url })))}' data-actual="${L}">
+${menuIdiomas.length > 1 ? `<div class="lang-float" data-idiomas='${JSON.stringify(menuIdiomas.map((a) => ({ c: a.idioma.codigo, u: a.url })))}' data-actual="${L}">
   <button class="lang-chip" type="button" aria-expanded="false" aria-controls="lang-menu" aria-label="${T.elegirIdioma}">
     ${BANDERAS[L]}<span class="lang-code">${IDIOMAS.find((i) => i.codigo === L).etiqueta}</span>
   </button>
