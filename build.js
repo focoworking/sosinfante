@@ -389,7 +389,6 @@ function generarIdioma(L) {
       <p class="eyebrow">${P.home.eyebrow}</p>
       <h1>${esc(P.home.h1)}</h1>
       <p class="lead">${esc(C.site.description)}</p>
-      <p class="cta-row"><a class="btn btn-primary btn-lg" href="${R('dona')}">${T.cta.donar}</a> <a class="btn btn-ghost btn-lg" href="${R('voluntariado')}">${T.cta.voluntario}</a></p>
       <div class="hero-stats">${C.impacto
         .map((i) => {
           const n = Number(String(i.n).replace(/\./g, ''));
