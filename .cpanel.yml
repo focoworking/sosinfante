@@ -22,7 +22,6 @@ deployment:
     - /bin/cp -R legal $DEPLOYPATH
     - /bin/cp -R llms.txt $DEPLOYPATH
     - /bin/cp -R nosotros $DEPLOYPATH
-    - /bin/cp -R podcast $DEPLOYPATH
     - /bin/cp -R prensa $DEPLOYPATH
     - /bin/cp -R proyectos $DEPLOYPATH
     - /bin/cp -R pt $DEPLOYPATH

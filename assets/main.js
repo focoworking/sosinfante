@@ -232,25 +232,4 @@
       if (primero.focus) primero.focus({ preventScroll: true });
     });
   })();
-  /* ---------- 8. Reproducir el video al pulsar la portada ----------
-     La página carga solo la miniatura. Al pulsar se inserta el reproductor
-     con autoplay, de modo que un solo clic reproduce de verdad. */
-  (function () {
-    var boton = document.querySelector('.video-play');
-    if (!boton) return;
-
-    boton.addEventListener('click', function () {
-      var id = boton.getAttribute('data-video');
-      if (!id) return;
-      var marco = boton.parentNode;
-      var iframe = document.createElement('iframe');
-      iframe.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0';
-      iframe.title = boton.getAttribute('aria-label') || '';
-      iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-      iframe.referrerPolicy = 'strict-origin-when-cross-origin';
-      iframe.setAttribute('allowfullscreen', '');
-      marco.replaceChild(iframe, boton);
-      iframe.focus();
-    });
-  })();
 })();
