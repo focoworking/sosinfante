@@ -6,7 +6,7 @@
 | Serie | Adulto Protector · Temporada 1 · #TienesQueCreerme |
 | Producción | Focow para SOS Infante |
 | Herramienta | ElevenLabs (voz + Avatars / lip-sync) · edición final en el editor de Focow |
-| Avatar | **VINCIUS** (librería de ElevenLabs de la cuenta de Focow) |
+| Avatar | **VINICIUS** (librería de ElevenLabs de la cuenta de Focow) |
 | Entregables | 2 videos: **vertical 9:16** (1080×1920) y **horizontal 16:9** (1920×1080), ~80 s cada uno |
 | Destino | Vertical: Reels, TikTok, YouTube Shorts, Stories. Horizontal: YouTube, LinkedIn, web `/podcast/las-primeras-24-horas/` |
 | Tope de créditos | **5.000 créditos** para todo el piloto, repeticiones incluidas |
@@ -29,7 +29,7 @@ Las reglas editoriales del podcast prohíben voces sintéticas en los episodios.
 1. El avatar es **un presentador**, nunca un testimonio, una víctima, un niño ni un familiar. Habla en tercera persona y en segunda («tú»), nunca en primera persona de un caso.
 2. Rótulo visible durante todo el video: **«Presentador generado con IA · Contenido revisado por SOS Infante»**.
 3. Marcar el contenido como sintético o alterado en cada plataforma (YouTube: «contenido alterado o sintético»; Meta y TikTok: etiqueta de IA).
-4. Solo un avatar **de librería con licencia comercial**. Si VINCIUS fuera la réplica de una persona real, se necesita su consentimiento escrito antes de generar.
+4. Solo un avatar **de librería con licencia comercial**. Si VINICIUS fuera la réplica de una persona real, se necesita su consentimiento escrito antes de generar.
 5. Los episodios de audio siguen grabándose con voz humana. Nada de este piloto cambia eso.
 6. Aviso de contenido al inicio y números de emergencia al final, como en toda pieza.
 
@@ -68,7 +68,7 @@ La tarifa de lip-sync **depende del modelo elegido y se confirma en la app antes
 
 ## 4. Guion con tiempos
 
-Lectura a ~150 palabras por minuto. **A** = avatar en cámara. **G** = gráfico con voz en off (misma voz de VINCIUS, sin avatar).
+Lectura a ~150 palabras por minuto. **A** = avatar en cámara. **G** = gráfico con voz en off (misma voz de VINICIUS, sin avatar).
 
 | Bloque | Tiempo | Imagen | Texto en pantalla |
 |---|---|---|---|
@@ -104,7 +104,7 @@ Un niño te dice «tienes que creerme». Tu respuesta es «te creo». Escucha el
 **Cierre · sin voz** (audio logo corto)
 Texto: «Si hay riesgo inmediato: 911 en EE. UU. y Venezuela · ECU 911 en Ecuador» · «sosinfante.org/podcast» · «Una producción de Focow».
 
-**Pronunciación:** «ECU 911» = «e-ce-u nueve once». «SOS Infante» = «ese-o-ese infante». «Focow» = «fo-cau». Acento latino neutro. Si la voz de VINCIUS tiene acento portugués o no es español latino, se usa una voz de español latino de la librería y se mantiene el avatar.
+**Pronunciación:** «ECU 911» = «e-ce-u nueve once». «SOS Infante» = «ese-o-ese infante». «Focow» = «fo-cau». Acento latino neutro. Si la voz de VINICIUS tiene acento portugués o no es español latino, se usa una voz de español latino de la librería y se mantiene el avatar.
 
 ---
 
@@ -138,7 +138,7 @@ Texto: «Si hay riesgo inmediato: 911 en EE. UU. y Venezuela · ECU 911 en Ecuad
 | Paso | Quién | Salida | Créditos |
 |---|---|---|---|
 | 1. Aprobar el guion de la sección 4 | SOS Infante (psicología y legal) | Guion firmado | 0 |
-| 2. Confirmar VINCIUS: licencia comercial, voz en español latino | Focow | Nota en la ficha | 0 |
+| 2. Confirmar VINICIUS: licencia comercial, voz en español latino | Focow | Nota en la ficha | 0 |
 | 3. Generar la voz de los 6 bloques | Focow | 6 audios | ~900 |
 | 4. Escuchar y corregir pronunciación | Focow + SOS Infante | Audios aprobados | ~900 |
 | 5. Prueba del avatar de 5 s | Focow | Clip de prueba | ~335 |
