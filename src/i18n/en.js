@@ -347,14 +347,6 @@ const gobernanza = [
   ['Advisory council', 'Volunteer experts in child protection, mental health, logistics and technology.']
 ];
 
-const lineasIngreso = [
-  { linea: 'Monthly donors', margen: '≈ 95%', rol: 'Predictable income that covers payroll and core programs.', meta: '$120,000 / year' },
-  { linea: 'Impact catalog', margen: '≈ 85%', rol: 'A purchase with a destination: food kit, school kit, counseling session.', meta: '$90,000 / year' },
-  { linea: 'Resale of donated goods (Miami)', margen: '≈ 70%', rol: 'Donated inventory at no cost; pays the freight to Ecuador and Venezuela.', meta: '$150,000 / year' },
-  { linea: 'Print-on-demand merchandise', margen: '20–40%', rol: 'Belonging more than revenue; no inventory, no risk.', meta: '$30,000 / year' },
-  { linea: 'Corporate partnerships and grants', margen: '≈ 90%', rol: 'Sponsored cohorts and funding for the logistics operation.', meta: '$180,000 / year' },
-  { linea: 'Paid training for companies and schools', margen: '≈ 60%', rol: 'Subsidizes the free workshops in public schools.', meta: '$60,000 / year' }
-];
 
 const faqs = [
   {
@@ -498,5 +490,5 @@ const legales = [
 module.exports = {
   site, sedes, proyectos, cifras, formasDeApoyo, faqs, blog, identidad, voluntariado,
   tienda, legales, LEGAL_ACTUALIZADO, embudoVoluntariado, confianza, impacto,
-  departamentos, gobernanza, acopio, lineasIngreso, catalogoImpacto, campanas
+  departamentos, gobernanza, acopio, catalogoImpacto, campanas
 };

@@ -455,11 +455,6 @@ ${galeria([['pieza-ronda', P.alt.piezaRonda], ['pieza-pintacaritas', P.alt.pieza
 <section class="band"><h2>${P.fundacion.gobierno}</h2><div class="wrap"><table class="tbl"><caption>${P.fundacion.gobiernoCaption}</caption>
 <thead><tr><th scope="col">${P.fundacion.organo}</th><th scope="col">${P.fundacion.responsabilidad}</th></tr></thead>
 <tbody>${C.gobernanza.map((g) => `<tr><td><strong>${esc(g[0])}</strong></td><td>${esc(g[1])}</td></tr>`).join('')}</tbody></table></div></section>
-<section class="band"><h2>${P.fundacion.sostenibilidad}</h2><p>${esc(P.fundacion.sostenibilidadTexto)}</p>
-<div class="wrap"><table class="tbl"><caption>${P.fundacion.ingresosCaption}</caption>
-<thead><tr><th scope="col">${P.fundacion.linea}</th><th scope="col">${P.fundacion.margen}</th><th scope="col">${P.fundacion.rol}</th><th scope="col">${P.fundacion.metaAnual}</th></tr></thead>
-<tbody>${C.lineasIngreso.map((l) => `<tr><td><strong>${esc(l.linea)}</strong></td><td>${esc(l.margen)}</td><td>${esc(l.rol)}</td><td>${esc(l.meta)}</td></tr>`).join('')}</tbody></table></div>
-<p class="mini">${esc(P.fundacion.ingresosNota)}</p></section>
 <section class="band"><h2>${P.fundacion.comoTrabajamos}</h2><ol class="steps">${P.fundacion.pasos.map((p) => `<li><strong>${esc(p[0])}</strong> ${esc(p[1])}</li>`).join('')}</ol></section>
 ${bloqueDonacion}${bloqueBoletin}`
   });

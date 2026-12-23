@@ -519,15 +519,6 @@ const acopio = {
     'En Ecuador, las donaciones del exterior a favor de instituciones privadas sin fines de lucro están exentas de tributos al comercio exterior (salvo tasas por servicios aduaneros) cuando la entidad esta registrada en el RUC y presenta la solicitud en Ecuapass; el marco exige convenio de cooperación con institución del sector publico. Fuente: SENAE.'
 };
 
-/* ===== Modelo de ingresos ===== */
-const lineasIngreso = [
-  { linea: 'Donantes mensuales', margen: '≈ 95 %', rol: 'Ingreso predecible que cubre nomina y programas base.', meta: 'USD 120.000 / año' },
-  { linea: 'Catalogo de impacto (tienda)', margen: '≈ 85 %', rol: 'Compra con destino concreto: kit alimentario, kit escolar, sesión de terapia.', meta: 'USD 90.000 / año' },
-  { linea: 'Reventa de donaciones en especie (Miami)', margen: '≈ 70 %', rol: 'Inventario donado, sin costo de mercaderia; financia el flete a Ecuador y Venezuela.', meta: 'USD 150.000 / año' },
-  { linea: 'Merchandising bajo demanda', margen: '20–40 %', rol: 'Marca y pertenencia mas que caja; cero inventario, cero riesgo.', meta: 'USD 30.000 / año' },
-  { linea: 'Alianzas corporativas y grants', margen: '≈ 90 %', rol: 'Patrocinio de cohortes completas y de la operación logística.', meta: 'USD 180.000 / año' },
-  { linea: 'Servicios de formación a empresas y escuelas', margen: '≈ 60 %', rol: 'Talleres Adulto Protector pagados que subsidian los gratuitos.', meta: 'USD 60.000 / año' }
-];
 
 const catalogoImpacto = [
   { nombre: 'Kit alimentario familiar (1 mes)', precio: 35, entrega: 'Quito y Valera', detalle: 'Arroz, legumbres, aceite, atun, avena y leche en polvo para una familia de cuatro.' },
@@ -548,4 +539,4 @@ const campanas = [
   { mes: 'Diciembre', nombre: 'Giving Tuesday + Navidad Shungo', gancho: 'El cierre del año y el momento de mayor donación del calendario.', activo: 'Matching de empresas + peer to peer', meta: '30 % de la recaudación anual' }
 ];
 
-module.exports = { site, sedes, proyectos, cifras, formasDeApoyo, faqs, blog, identidad, voluntariado, tienda, legales, LEGAL_ACTUALIZADO, embudoVoluntariado, confianza, impacto, departamentos, gobernanza, acopio, lineasIngreso, catalogoImpacto, campanas };
+module.exports = { site, sedes, proyectos, cifras, formasDeApoyo, faqs, blog, identidad, voluntariado, tienda, legales, LEGAL_ACTUALIZADO, embudoVoluntariado, confianza, impacto, departamentos, gobernanza, acopio, catalogoImpacto, campanas };

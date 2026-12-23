@@ -82,7 +82,7 @@ const es = {
   fundacion: {
     title: 'La fundación: misión, visión y gobierno · SOS Infante',
     description:
-      'Misión, visión, valores, estructura de gobierno y modelo de sostenibilidad de SOS Infante, con operación en Miami, Quito y Valera.',
+      'Misión, visión, valores y estructura de gobierno de SOS Infante, con operación en Miami, Quito y Valera.',
     eyebrow: 'La fundación',
     verDepartamentos: 'Ver departamentos',
     mision: 'Misión',
@@ -94,16 +94,6 @@ const es = {
     gobiernoCaption: 'Órganos y responsabilidades',
     organo: 'Órgano',
     responsabilidad: 'Responsabilidad',
-    sostenibilidad: 'Cómo nos sostenemos',
-    sostenibilidadTexto:
-      'Seis líneas de ingreso, ninguna por encima del 35 % del total. Una fundación que depende de una sola fuente no es una fundación: es un proyecto con fecha de caducidad.',
-    ingresosCaption: 'Modelo de ingresos 2026',
-    linea: 'Línea',
-    margen: 'Margen',
-    rol: 'Rol',
-    metaAnual: 'Meta anual',
-    ingresosNota:
-      'Metas de referencia del primer año de reapertura; se actualizan con el avance real en la página de transparencia.',
     comoTrabajamos: 'Cómo trabajamos',
     pasos: [
       ['Detectar.', 'Formamos adultos protectores en escuelas y comunidades.'],
@@ -491,7 +481,7 @@ const en = {
   fundacion: {
     title: 'About us: mission, vision and governance · SOS Infante',
     description:
-      'Mission, vision, values, governance and funding model of SOS Infante, working in Miami, Quito and Valera.',
+      'Mission, vision, values and governance of SOS Infante, working in Miami, Quito and Valera.',
     eyebrow: 'About us',
     verDepartamentos: 'See our teams',
     mision: 'Mission',
@@ -503,16 +493,6 @@ const en = {
     gobiernoCaption: 'Bodies and responsibilities',
     organo: 'Body',
     responsabilidad: 'Responsibility',
-    sostenibilidad: 'How we fund the work',
-    sostenibilidadTexto:
-      'Six revenue lines, none above 35% of the total. An organization that depends on a single source is not an organization: it is a project with an expiration date.',
-    ingresosCaption: 'Revenue model 2026',
-    linea: 'Line',
-    margen: 'Margin',
-    rol: 'Role',
-    metaAnual: 'Annual goal',
-    ingresosNota:
-      'Reference goals for the first year of the reopening; actual progress is published on the accountability page.',
     comoTrabajamos: 'How we work',
     pasos: [
       ['Detect.', 'We train protective adults in schools and communities.'],
@@ -899,7 +879,7 @@ const pt = {
   fundacion: {
     title: 'O instituto: missão, visão e governança · SOS Infante',
     description:
-      'Missão, visão, valores, governança e modelo de sustentabilidade do SOS Infante, com atuação em Miami, Quito e Valera.',
+      'Missão, visão, valores e governança do SOS Infante, com atuação em Miami, Quito e Valera.',
     eyebrow: 'O instituto',
     verDepartamentos: 'Ver as equipes',
     mision: 'Missão',
@@ -911,16 +891,6 @@ const pt = {
     gobiernoCaption: 'Instâncias e responsabilidades',
     organo: 'Instância',
     responsabilidad: 'Responsabilidade',
-    sostenibilidad: 'Como nos sustentamos',
-    sostenibilidadTexto:
-      'Seis linhas de receita, nenhuma acima de 35% do total. Uma organização que depende de uma única fonte não é uma organização: é um projeto com prazo de validade.',
-    ingresosCaption: 'Modelo de receita 2026',
-    linea: 'Linha',
-    margen: 'Margem',
-    rol: 'Papel',
-    metaAnual: 'Meta anual',
-    ingresosNota:
-      'Metas de referência do primeiro ano de reabertura; o avanço real é publicado na página de transparência.',
     comoTrabajamos: 'Como trabalhamos',
     pasos: [
       ['Detectar.', 'Formamos adultos protetores em escolas e comunidades.'],

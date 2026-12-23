@@ -347,14 +347,6 @@ const gobernanza = [
   ['Conselho consultivo', 'Especialistas voluntários em infância, saúde mental, logística e tecnologia.']
 ];
 
-const lineasIngreso = [
-  { linea: 'Doadores mensais', margen: '≈ 95%', rol: 'Receita previsível que cobre equipe e programas básicos.', meta: 'US$ 120.000 / ano' },
-  { linea: 'Catálogo de impacto', margen: '≈ 85%', rol: 'Compra com destino definido: cesta, kit escolar, sessão de terapia.', meta: 'US$ 90.000 / ano' },
-  { linea: 'Revenda de doações (Miami)', margen: '≈ 70%', rol: 'Estoque doado, sem custo de mercadoria; paga o frete.', meta: 'US$ 150.000 / ano' },
-  { linea: 'Produtos sob demanda', margen: '20–40%', rol: 'Pertencimento mais do que caixa; sem estoque, sem risco.', meta: 'US$ 30.000 / ano' },
-  { linea: 'Parcerias e editais', margen: '≈ 90%', rol: 'Turmas patrocinadas e financiamento da operação logística.', meta: 'US$ 180.000 / ano' },
-  { linea: 'Formação paga para empresas e escolas', margen: '≈ 60%', rol: 'Subsidia as oficinas gratuitas na rede pública.', meta: 'US$ 60.000 / ano' }
-];
 
 const faqs = [
   {
@@ -498,5 +490,5 @@ const legales = [
 module.exports = {
   site, sedes, proyectos, cifras, formasDeApoyo, faqs, blog, identidad, voluntariado,
   tienda, legales, LEGAL_ACTUALIZADO, embudoVoluntariado, confianza, impacto,
-  departamentos, gobernanza, acopio, lineasIngreso, catalogoImpacto, campanas
+  departamentos, gobernanza, acopio, catalogoImpacto, campanas
 };
