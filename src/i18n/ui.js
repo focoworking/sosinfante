@@ -61,7 +61,7 @@ module.exports = {
       titulo: '#SOSInfante en tu correo',
       texto: 'Una vez al mes: avances reales por sede, historias y cómo ayudar. Nada más.',
       campo: 'Correo',
-      marcador: 'tu@correo.com',
+      marcador: 'Escribe tu correo',
       boton: 'Suscribirme',
       nota: 'Conecta este formulario a tu plataforma de correo antes de publicar.'
     },
@@ -144,7 +144,7 @@ module.exports = {
       titulo: '#SOSInfante in your inbox',
       texto: 'Once a month: real progress by city, stories, and ways to help. Nothing else.',
       campo: 'Email',
-      marcador: 'you@email.com',
+      marcador: 'Enter your email',
       boton: 'Subscribe',
       nota: 'Connect this form to your email platform before going live.'
     },
@@ -227,7 +227,7 @@ module.exports = {
       titulo: '#SOSInfante no seu e-mail',
       texto: 'Uma vez por mês: avanços reais de cada unidade, histórias e como ajudar. Só isso.',
       campo: 'E-mail',
-      marcador: 'voce@email.com',
+      marcador: 'Escreva seu e-mail',
       boton: 'Quero receber',
       nota: 'Conecte este formulário à sua plataforma de e-mail antes de publicar.'
     },
