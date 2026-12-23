@@ -11,6 +11,7 @@ docs/podcast/
 ├── ganchos-y-promos.md          ganchos alternativos, promos 30/15 s, avances y kit de conexión
 ├── audio/                       identidad sonora: audio logo, cortinillas, camas, separadores, promos, maqueta
 ├── arte/                        portada, YouTube, arte por episodio, plantilla y demo de audiograma
+├── video/                       piloto de video con avatar (memoria de producción en .md y PDF)
 ├── herramientas/generar-manual.py                 regenera el PDF desde los .md (python3 generar-manual.py <repo> <salida.pdf>)
 ├── herramientas/generar-episodios-json.js         regenera episodios.json y schema-podcast.jsonld (node generar-episodios-json.js . .)
 ├── metadatos-serie.md           ficha del show: títulos, descripciones, categorías, keywords, arte
@@ -111,7 +112,7 @@ El arco va de **mirar** (1–2) a **actuar** (3–4), a **entornos** (5–9: pan
 ### LLM (uso interno en Focow)
 - Guiones derivados de los casos reales y revisados por humano contra la fuente antes de grabar. Ningún dato entra al guion si no está en la web con fuente.
 - Generación asistida de: notas del episodio, 3 FAQs, 5 clips, versión en inglés de metadatos. Revisión humana obligatoria.
-- Prohibido: voces clonadas, testimonios sintéticos, voces de menores generadas.
+- Prohibido: voces clonadas, testimonios sintéticos, voces de menores generadas. Excepción piloto: avatar de librería como presentador en videos promocionales, rotulado como IA (regla 10 de `salvaguarda-y-produccion.md`).
 
 ### AI operativa
 - Limpieza de voz y nivelado (p. ej. Adobe Podcast Enhance Speech) y transcripción automática.

@@ -11,6 +11,7 @@
 7. **Lenguaje preciso.** «Violación», no «abuso» cuando la figura es violación. «Niña embarazada por violación», no «embarazo adolescente» para menores de 14. El agresor como sujeto de la frase.
 8. **Toda pieza tiene salida.** Aviso de contenido al inicio, números de emergencia al final, en cada episodio y en cada clip.
 9. **Sin consejo clínico ni legal individual.** El podcast orienta y deriva.
+10. **IA en video promocional (piloto, dic. 2026).** Solo se permite un avatar de librería con licencia comercial como presentador de piezas promocionales de video. Nunca como testimonio, víctima, niño ni familiar. Lleva el rótulo «Presentador generado con IA» y la etiqueta de contenido sintético de cada plataforma. Los episodios de audio se graban siempre con voz humana. Ver `video/piloto-avatar-T01E03-memoria.md`.
 
 ## 2. Protocolo de comunidad
 
