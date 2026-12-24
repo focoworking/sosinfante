@@ -5,7 +5,10 @@ name: Publicar por FTP
 # sitio listo para que cPanel lo despliegue por Git.
 on:
   push:
-    branches: [main, 'claude/**']
+    # Solo la rama de la web publica. Las ramas de contenido (pódcast,
+    # campañas) trabajan aparte y se integran aquí con un merge, para que
+    # dos sesiones no se pisen el despliegue.
+    branches: [main, 'claude/reapertura-website-proyecto-social-tjyc91']
   workflow_dispatch:
     inputs:
       destino:

@@ -8,6 +8,23 @@ node build.js          # genera ./site
 npx serve site         # o cualquier servidor estático
 ```
 
+## Quién publica y quién produce
+
+El proyecto se trabaja desde dos sesiones distintas, a propósito:
+
+- **Web** — rama `claude/reapertura-website-proyecto-social-tjyc91`. Es la única
+  que despliega: al recibir un push regenera la rama `publish` (de donde baja el
+  cPanel de GoDaddy) y el sitio de pruebas en GitHub Pages.
+- **Contenido de campañas y pódcast** — rama `claude/exciting-allen-7z3bup` y las
+  que vengan. Producen guiones, audio, arte y documentación en `docs/`. No
+  despliegan.
+
+Para que algo producido en una rama de contenido llegue al sitio, se fusiona en
+la rama de la web y se sube desde ahí. Así dos sesiones no se pisan el
+despliegue, que fue lo que pasó el 23 de diciembre: la rama de contenido
+regeneró `publish` con una versión del sitio sin fotos, sin videos y sin las
+traducciones.
+
 ## Estructura
 
 - `src/content.js` — única fuente de verdad: sedes, proyectos, cifras, FAQ, blog, tienda, legales, voluntariado.
