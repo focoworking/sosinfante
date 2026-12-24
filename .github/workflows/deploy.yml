@@ -78,8 +78,21 @@ jobs:
       - if: steps.pages.outcome == 'success'
         run: sleep 20
 
+      # Primer intento. Si el indice de GitHub se retrasa mas de la cuenta no
+      # se marca el run en rojo: se reintenta abajo. Solo si el segundo intento
+      # tambien falla hay un problema real y el run avisa.
       - id: deploy
         if: steps.pages.outcome == 'success'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - if: steps.pages.outcome == 'success' && steps.deploy.outcome == 'failure'
+        run: |
+          echo "Primer intento fallido; esperando al indice de artefactos." >> "$GITHUB_STEP_SUMMARY"
+          sleep 45
+
+      - id: deploy-reintento
+        if: steps.pages.outcome == 'success' && steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
 
   # Comprueba que el sitio compila, esté o no activado Pages.
