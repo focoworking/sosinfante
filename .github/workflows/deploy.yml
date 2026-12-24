@@ -72,6 +72,12 @@ jobs:
         with:
           path: site
 
+      # El indice de artefactos de GitHub tarda en verse: sin esta pausa,
+      # deploy-pages consulta la metadata antes de tiempo, encuentra cero y
+      # falla aunque la subida haya terminado bien.
+      - if: steps.pages.outcome == 'success'
+        run: sleep 20
+
       - id: deploy
         if: steps.pages.outcome == 'success'
         uses: actions/deploy-pages@v4
